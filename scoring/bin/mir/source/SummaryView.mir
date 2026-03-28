@@ -1,0 +1,914 @@
+[ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Graphics,1,14,22]; ]
+import Toybox.Graphics;
+[ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [WatchUi,2,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [Lang,3,14,18]; ]
+import Toybox.Lang;
+[ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc"; @line = 9; @symbol_classdef = [SummaryView,9,6,17]; @symbol_extends<0> = [WatchUi,9,26,33]; @symbol_extends<1> = [View,9,34,38]; ]
+class SummaryView extends WatchUi.View {
+    [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc"; @line = 9; ]
+    <init> {
+    }
+    [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc"; @line = 9; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc"; @line = 10; @position = 8; @symbol_vardef = [game,10,8,12]; @symbol_type<0> = [PadelGame,10,16,25]; ]
+    var game as PadelGame;
+    [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc"; @line = 11; @position = 8; @symbol_vardef = [scrollOffset,11,8,20]; @symbol_type<0> = [Number,11,24,30]; ]
+    var scrollOffset as Number = 0;
+    [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc"; @line = 13; @symbol_functiondef = [initialize,13,13,23]; @symbol_param<0> = [g,13,24,25]; @symbol_param<0>_type<0> = [PadelGame,13,29,38]; ]
+    function initialize(g as PadelGame) as Void {
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_13_40_16_4_start:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 14 8 ]
+        symbol [ View %tmp.2 14 8 12 ];
+        %tmp.2 = getv ? :View;
+        symbol [ initialize %tmp.3 14 13 23 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 15 8 ]
+        %tmp.4 = lgetv %g;
+        symbol [ g %tmp.4 15 15 16 ];
+        symbol [ game ? 15 8 12 ];
+        putv self :game %tmp.4;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_13_40_16_4_stop:
+    }
+    [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc"; @line = 18; @symbol_functiondef = [onUpdate,18,13,21]; @symbol_param<0> = [dc,18,22,24]; @symbol_param<0>_type<0> = [Dc,18,28,30]; ]
+    function onUpdate(dc as Dc) as Void {
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_18_40_102_4_start:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 19 8 ]
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 19 8 10 ];
+        symbol [ setColor %tmp.2 19 11 19 ];
+        %tmp.2 = getv function %tmp.1 :setColor;
+        symbol [ Graphics %tmp.3 19 20 28 ];
+        %tmp.3 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.4 19 29 40 ];
+        %tmp.4 = getv %tmp.3 :COLOR_BLACK;
+        symbol [ Graphics %tmp.5 19 42 50 ];
+        %tmp.5 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.6 19 51 62 ];
+        %tmp.6 = getv %tmp.5 :COLOR_BLACK;
+        invoke %tmp.1 %tmp.2(%tmp.4, %tmp.6);
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 20 8 ]
+        %tmp.7 = lgetv %dc;
+        symbol [ dc %tmp.7 20 8 10 ];
+        symbol [ clear %tmp.8 20 11 16 ];
+        %tmp.8 = getv function %tmp.7 :clear;
+        invoke %tmp.7 %tmp.8();
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 22 8 ]
+        [ "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_18_40_102_4_start" "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_18_40_102_4_stop" ]
+        %w.1 = local;
+        symbol [ w %w.1 22 12 13 ];
+        %tmp.9 = lgetv %dc;
+        symbol [ dc %tmp.9 22 16 18 ];
+        symbol [ getWidth %tmp.10 22 19 27 ];
+        %tmp.10 = getv function %tmp.9 :getWidth;
+        %tmp.11 = invoke %tmp.9 %tmp.10();
+        lputv %w.1 %tmp.11;
+        symbol [ w %w.1 22 12 13 ];
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 23 8 ]
+        [ "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_18_40_102_4_start" "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_18_40_102_4_stop" ]
+        %h.2 = local;
+        symbol [ h %h.2 23 12 13 ];
+        %tmp.12 = lgetv %dc;
+        symbol [ dc %tmp.12 23 16 18 ];
+        symbol [ getHeight %tmp.13 23 19 28 ];
+        %tmp.13 = getv function %tmp.12 :getHeight;
+        %tmp.14 = invoke %tmp.12 %tmp.13();
+        lputv %h.2 %tmp.14;
+        symbol [ h %h.2 23 12 13 ];
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 24 8 ]
+        [ "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_18_40_102_4_start" "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_18_40_102_4_stop" ]
+        %cx.3 = local;
+        symbol [ cx %cx.3 24 12 14 ];
+        %tmp.15 = lgetv %w.1;
+        symbol [ w %tmp.15 24 17 18 ];
+        %tmp.16 = 2;
+        %tmp.17 = div %tmp.15 %tmp.16;
+        lputv %cx.3 %tmp.17;
+        symbol [ cx %cx.3 24 12 14 ];
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 25 8 ]
+        [ "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_18_40_102_4_start" "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_18_40_102_4_stop" ]
+        %y.4 = local;
+        symbol [ y %y.4 25 12 13 ];
+        %tmp.18 = 8;
+        symbol [ scrollOffset %tmp.20 25 20 32 ];
+        %tmp.20 = getv ? :scrollOffset;
+        %tmp.21 = sub %tmp.18 %tmp.20;
+        lputv %y.4 %tmp.21;
+        symbol [ y %y.4 25 12 13 ];
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 28 8 ]
+        %tmp.22 = lgetv %dc;
+        symbol [ dc %tmp.22 28 8 10 ];
+        symbol [ setColor %tmp.23 28 11 19 ];
+        %tmp.23 = getv function %tmp.22 :setColor;
+        symbol [ Graphics %tmp.24 28 20 28 ];
+        %tmp.24 = getm $.Toybox.Graphics;
+        symbol [ COLOR_YELLOW %tmp.25 28 29 41 ];
+        %tmp.25 = getv %tmp.24 :COLOR_YELLOW;
+        symbol [ Graphics %tmp.26 28 43 51 ];
+        %tmp.26 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.27 28 52 69 ];
+        %tmp.27 = getv %tmp.26 :COLOR_TRANSPARENT;
+        invoke %tmp.22 %tmp.23(%tmp.25, %tmp.27);
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 29 8 ]
+        %tmp.28 = lgetv %dc;
+        symbol [ dc %tmp.28 29 8 10 ];
+        symbol [ drawText %tmp.29 29 11 19 ];
+        %tmp.29 = getv function %tmp.28 :drawText;
+        %tmp.30 = lgetv %cx.3;
+        symbol [ cx %tmp.30 29 20 22 ];
+        %tmp.31 = lgetv %y.4;
+        symbol [ y %tmp.31 29 24 25 ];
+        symbol [ Graphics %tmp.32 29 27 35 ];
+        %tmp.32 = getm $.Toybox.Graphics;
+        symbol [ FONT_MEDIUM %tmp.33 29 36 47 ];
+        %tmp.33 = getv %tmp.32 :FONT_MEDIUM;
+        %tmp.34 = "MATCH SUMMARY";
+        symbol [ Graphics %tmp.35 29 66 74 ];
+        %tmp.35 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.36 29 75 94 ];
+        %tmp.36 = getv %tmp.35 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.28 %tmp.29(%tmp.30, %tmp.31, %tmp.33, %tmp.34, %tmp.36);
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 30 8 ]
+        %tmp.37 = lgetv %y.4;
+        symbol [ y %tmp.37 30 8 9 ];
+        %tmp.38 = 32;
+        %tmp.39 = add %tmp.37 %tmp.38;
+        lputv %y.4 %tmp.39;
+        symbol [ y %y.4 30 8 9 ];
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 33 8 ]
+        %tmp.40 = lgetv %dc;
+        symbol [ dc %tmp.40 33 8 10 ];
+        symbol [ setColor %tmp.41 33 11 19 ];
+        %tmp.41 = getv function %tmp.40 :setColor;
+        symbol [ Graphics %tmp.42 33 20 28 ];
+        %tmp.42 = getm $.Toybox.Graphics;
+        symbol [ COLOR_LT_GRAY %tmp.43 33 29 42 ];
+        %tmp.43 = getv %tmp.42 :COLOR_LT_GRAY;
+        symbol [ Graphics %tmp.44 33 44 52 ];
+        %tmp.44 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.45 33 53 70 ];
+        %tmp.45 = getv %tmp.44 :COLOR_TRANSPARENT;
+        invoke %tmp.40 %tmp.41(%tmp.43, %tmp.45);
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 34 8 ]
+        [ "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_18_40_102_4_start" "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_18_40_102_4_stop" ]
+        %totalStr.5 = local;
+        symbol [ totalStr %totalStr.5 34 12 20 ];
+        %tmp.46 = "Total: ";
+        symbol [ PadelGame %tmp.48 34 35 44 ];
+        %tmp.48 = getv ? :PadelGame;
+        symbol [ formatDuration %tmp.49 34 45 59 ];
+        %tmp.49 = getv function %tmp.48 :formatDuration;
+        symbol [ game %tmp.51 34 60 64 ];
+        %tmp.51 = getv ? :game;
+        symbol [ getTotalSeconds %tmp.52 34 65 80 ];
+        %tmp.52 = getv function %tmp.51 :getTotalSeconds;
+        %tmp.53 = invoke %tmp.51 %tmp.52();
+        %tmp.54 = invoke %tmp.48 %tmp.49(%tmp.53);
+        %tmp.55 = add %tmp.46 %tmp.54;
+        lputv %totalStr.5 %tmp.55;
+        symbol [ totalStr %totalStr.5 34 12 20 ];
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 35 8 ]
+        %tmp.56 = lgetv %dc;
+        symbol [ dc %tmp.56 35 8 10 ];
+        symbol [ drawText %tmp.57 35 11 19 ];
+        %tmp.57 = getv function %tmp.56 :drawText;
+        %tmp.58 = lgetv %cx.3;
+        symbol [ cx %tmp.58 35 20 22 ];
+        %tmp.59 = lgetv %y.4;
+        symbol [ y %tmp.59 35 24 25 ];
+        symbol [ Graphics %tmp.60 35 27 35 ];
+        %tmp.60 = getm $.Toybox.Graphics;
+        symbol [ FONT_SMALL %tmp.61 35 36 46 ];
+        %tmp.61 = getv %tmp.60 :FONT_SMALL;
+        %tmp.62 = lgetv %totalStr.5;
+        symbol [ totalStr %tmp.62 35 48 56 ];
+        symbol [ Graphics %tmp.63 35 58 66 ];
+        %tmp.63 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.64 35 67 86 ];
+        %tmp.64 = getv %tmp.63 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.56 %tmp.57(%tmp.58, %tmp.59, %tmp.61, %tmp.62, %tmp.64);
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 36 8 ]
+        %tmp.65 = lgetv %y.4;
+        symbol [ y %tmp.65 36 8 9 ];
+        %tmp.66 = 28;
+        %tmp.67 = add %tmp.65 %tmp.66;
+        lputv %y.4 %tmp.67;
+        symbol [ y %y.4 36 8 9 ];
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 39 8 ]
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_39_8_45_8_if_stmt:
+        symbol [ game %tmp.69 39 12 16 ];
+        %tmp.69 = getv ? :game;
+        symbol [ matchWinner %tmp.70 39 17 28 ];
+        %tmp.70 = getv %tmp.69 :matchWinner;
+        %tmp.71 = 1;
+        %tmp.72 = eq %tmp.70 %tmp.71;
+        bf %tmp.72 @_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_39_8_45_8_if_false;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_39_8_45_8_if_true:
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_39_35_42_8_start:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 40 12 ]
+        %tmp.73 = lgetv %dc;
+        symbol [ dc %tmp.73 40 12 14 ];
+        symbol [ setColor %tmp.74 40 15 23 ];
+        %tmp.74 = getv function %tmp.73 :setColor;
+        symbol [ Graphics %tmp.75 40 24 32 ];
+        %tmp.75 = getm $.Toybox.Graphics;
+        symbol [ COLOR_GREEN %tmp.76 40 33 44 ];
+        %tmp.76 = getv %tmp.75 :COLOR_GREEN;
+        symbol [ Graphics %tmp.77 40 46 54 ];
+        %tmp.77 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.78 40 55 72 ];
+        %tmp.78 = getv %tmp.77 :COLOR_TRANSPARENT;
+        invoke %tmp.73 %tmp.74(%tmp.76, %tmp.78);
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 41 12 ]
+        %tmp.79 = lgetv %dc;
+        symbol [ dc %tmp.79 41 12 14 ];
+        symbol [ drawText %tmp.80 41 15 23 ];
+        %tmp.80 = getv function %tmp.79 :drawText;
+        %tmp.81 = lgetv %cx.3;
+        symbol [ cx %tmp.81 41 24 26 ];
+        %tmp.82 = lgetv %y.4;
+        symbol [ y %tmp.82 41 28 29 ];
+        symbol [ Graphics %tmp.83 41 31 39 ];
+        %tmp.83 = getm $.Toybox.Graphics;
+        symbol [ FONT_SMALL %tmp.84 41 40 50 ];
+        %tmp.84 = getv %tmp.83 :FONT_SMALL;
+        %tmp.85 = "Winner: US";
+        symbol [ Graphics %tmp.86 41 66 74 ];
+        %tmp.86 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.87 41 75 94 ];
+        %tmp.87 = getv %tmp.86 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.79 %tmp.80(%tmp.81, %tmp.82, %tmp.84, %tmp.85, %tmp.87);
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_39_35_42_8_stop:
+        goto @_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_39_8_45_8_if_end;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_39_8_45_8_if_false:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 42 15 ]
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_42_15_45_8_if_stmt:
+        symbol [ game %tmp.89 42 19 23 ];
+        %tmp.89 = getv ? :game;
+        symbol [ matchWinner %tmp.90 42 24 35 ];
+        %tmp.90 = getv %tmp.89 :matchWinner;
+        %tmp.91 = 2;
+        %tmp.92 = eq %tmp.90 %tmp.91;
+        bf %tmp.92 @_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_42_15_45_8_if_end;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_42_15_45_8_if_true:
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_42_42_45_8_start:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 43 12 ]
+        %tmp.93 = lgetv %dc;
+        symbol [ dc %tmp.93 43 12 14 ];
+        symbol [ setColor %tmp.94 43 15 23 ];
+        %tmp.94 = getv function %tmp.93 :setColor;
+        symbol [ Graphics %tmp.95 43 24 32 ];
+        %tmp.95 = getm $.Toybox.Graphics;
+        symbol [ COLOR_RED %tmp.96 43 33 42 ];
+        %tmp.96 = getv %tmp.95 :COLOR_RED;
+        symbol [ Graphics %tmp.97 43 44 52 ];
+        %tmp.97 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.98 43 53 70 ];
+        %tmp.98 = getv %tmp.97 :COLOR_TRANSPARENT;
+        invoke %tmp.93 %tmp.94(%tmp.96, %tmp.98);
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 44 12 ]
+        %tmp.99 = lgetv %dc;
+        symbol [ dc %tmp.99 44 12 14 ];
+        symbol [ drawText %tmp.100 44 15 23 ];
+        %tmp.100 = getv function %tmp.99 :drawText;
+        %tmp.101 = lgetv %cx.3;
+        symbol [ cx %tmp.101 44 24 26 ];
+        %tmp.102 = lgetv %y.4;
+        symbol [ y %tmp.102 44 28 29 ];
+        symbol [ Graphics %tmp.103 44 31 39 ];
+        %tmp.103 = getm $.Toybox.Graphics;
+        symbol [ FONT_SMALL %tmp.104 44 40 50 ];
+        %tmp.104 = getv %tmp.103 :FONT_SMALL;
+        %tmp.105 = "Winner: THEM";
+        symbol [ Graphics %tmp.106 44 68 76 ];
+        %tmp.106 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.107 44 77 96 ];
+        %tmp.107 = getv %tmp.106 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.99 %tmp.100(%tmp.101, %tmp.102, %tmp.104, %tmp.105, %tmp.107);
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_42_42_45_8_stop:
+        goto @_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_42_15_45_8_if_end;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_42_15_45_8_if_end:
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_39_8_45_8_if_end:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 46 8 ]
+        %tmp.108 = lgetv %y.4;
+        symbol [ y %tmp.108 46 8 9 ];
+        %tmp.109 = 32;
+        %tmp.110 = add %tmp.108 %tmp.109;
+        lputv %y.4 %tmp.110;
+        symbol [ y %y.4 46 8 9 ];
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 49 8 ]
+        %tmp.111 = lgetv %dc;
+        symbol [ dc %tmp.111 49 8 10 ];
+        symbol [ setColor %tmp.112 49 11 19 ];
+        %tmp.112 = getv function %tmp.111 :setColor;
+        symbol [ Graphics %tmp.113 49 20 28 ];
+        %tmp.113 = getm $.Toybox.Graphics;
+        symbol [ COLOR_DK_GRAY %tmp.114 49 29 42 ];
+        %tmp.114 = getv %tmp.113 :COLOR_DK_GRAY;
+        symbol [ Graphics %tmp.115 49 44 52 ];
+        %tmp.115 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.116 49 53 70 ];
+        %tmp.116 = getv %tmp.115 :COLOR_TRANSPARENT;
+        invoke %tmp.111 %tmp.112(%tmp.114, %tmp.116);
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 50 8 ]
+        %tmp.117 = lgetv %dc;
+        symbol [ dc %tmp.117 50 8 10 ];
+        symbol [ drawLine %tmp.118 50 11 19 ];
+        %tmp.118 = getv function %tmp.117 :drawLine;
+        %tmp.119 = lgetv %cx.3;
+        symbol [ cx %tmp.119 50 20 22 ];
+        %tmp.120 = 80;
+        %tmp.121 = sub %tmp.119 %tmp.120;
+        %tmp.122 = lgetv %y.4;
+        symbol [ y %tmp.122 50 29 30 ];
+        %tmp.123 = lgetv %cx.3;
+        symbol [ cx %tmp.123 50 32 34 ];
+        %tmp.124 = 80;
+        %tmp.125 = add %tmp.123 %tmp.124;
+        %tmp.126 = lgetv %y.4;
+        symbol [ y %tmp.126 50 41 42 ];
+        invoke %tmp.117 %tmp.118(%tmp.121, %tmp.122, %tmp.125, %tmp.126);
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 51 8 ]
+        %tmp.127 = lgetv %y.4;
+        symbol [ y %tmp.127 51 8 9 ];
+        %tmp.128 = 8;
+        %tmp.129 = add %tmp.127 %tmp.128;
+        lputv %y.4 %tmp.129;
+        symbol [ y %y.4 51 8 9 ];
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 54 8 ]
+        [ "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_18_40_102_4_start" "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_18_40_102_4_stop" ]
+        %lastSet.6 = local;
+        symbol [ lastSet %lastSet.6 54 12 19 ];
+        symbol [ game %tmp.131 54 22 26 ];
+        %tmp.131 = getv ? :game;
+        symbol [ currentSet %tmp.132 54 27 37 ];
+        %tmp.132 = getv %tmp.131 :currentSet;
+        lputv %lastSet.6 %tmp.132;
+        symbol [ lastSet %lastSet.6 54 12 19 ];
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 55 8 ]
+        for @_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_55_8_91_8_for_test @_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_55_8_91_8_for_incr @_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_55_8_91_8_for_end;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_55_8_91_8_for_init:
+        [ "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_55_8_91_8_for_begin" "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_55_8_91_8_for_end" ]
+        %s.7 = local;
+        symbol [ s %s.7 55 17 18 ];
+        %tmp.133 = 0;
+        lputv %s.7 %tmp.133;
+        symbol [ s %s.7 55 17 18 ];
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_55_8_91_8_for_test:
+        %tmp.134 = lgetv %s.7;
+        symbol [ s %tmp.134 55 24 25 ];
+        %tmp.135 = lgetv %lastSet.6;
+        symbol [ lastSet %tmp.135 55 29 36 ];
+        %tmp.136 = lte %tmp.134 %tmp.135;
+        bf %tmp.136 @_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_55_8_91_8_for_end;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_55_8_91_8_for_begin:
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_55_43_91_8_start:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 56 12 ]
+        %tmp.137 = lgetv %dc;
+        symbol [ dc %tmp.137 56 12 14 ];
+        symbol [ setColor %tmp.138 56 15 23 ];
+        %tmp.138 = getv function %tmp.137 :setColor;
+        symbol [ Graphics %tmp.139 56 24 32 ];
+        %tmp.139 = getm $.Toybox.Graphics;
+        symbol [ COLOR_YELLOW %tmp.140 56 33 45 ];
+        %tmp.140 = getv %tmp.139 :COLOR_YELLOW;
+        symbol [ Graphics %tmp.141 56 47 55 ];
+        %tmp.141 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.142 56 56 73 ];
+        %tmp.142 = getv %tmp.141 :COLOR_TRANSPARENT;
+        invoke %tmp.137 %tmp.138(%tmp.140, %tmp.142);
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 57 12 ]
+        [ "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_55_43_91_8_start" "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_55_43_91_8_stop" ]
+        %setScore.8 = local;
+        symbol [ setScore %setScore.8 57 16 24 ];
+        symbol [ Lang %tmp.143 57 27 31 ];
+        %tmp.143 = getm $.Toybox.Lang;
+        symbol [ format %tmp.144 57 32 38 ];
+        %tmp.144 = getv function %tmp.143 :format;
+        %tmp.145 = "Set $1$: $2$ - $3$";
+        %tmp.146 = newa 3;
+        %tmp.147 = lgetv %s.7;
+        symbol [ s %tmp.147 57 63 64 ];
+        %tmp.148 = 1;
+        %tmp.149 = add %tmp.147 %tmp.148;
+        %tmp.150 = dup %tmp.146;
+        %tmp.151 = aputv %tmp.150 0 %tmp.149;
+        symbol [ game %tmp.153 57 71 75 ];
+        %tmp.153 = getv ? :game;
+        symbol [ myGames %tmp.154 57 76 83 ];
+        %tmp.154 = getv %tmp.153 :myGames;
+        %tmp.155 = lgetv %s.7;
+        symbol [ s %tmp.155 57 84 85 ];
+        %tmp.156 = agetv %tmp.154 %tmp.155;
+        %tmp.157 = dup %tmp.151;
+        %tmp.158 = aputv %tmp.157 1 %tmp.156;
+        symbol [ game %tmp.160 57 88 92 ];
+        %tmp.160 = getv ? :game;
+        symbol [ theirGames %tmp.161 57 93 103 ];
+        %tmp.161 = getv %tmp.160 :theirGames;
+        %tmp.162 = lgetv %s.7;
+        symbol [ s %tmp.162 57 104 105 ];
+        %tmp.163 = agetv %tmp.161 %tmp.162;
+        %tmp.164 = dup %tmp.158;
+        %tmp.165 = aputv %tmp.164 2 %tmp.163;
+        %tmp.166 = invoke %tmp.143 %tmp.144(%tmp.145, %tmp.165);
+        lputv %setScore.8 %tmp.166;
+        symbol [ setScore %setScore.8 57 16 24 ];
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 58 12 ]
+        %tmp.167 = lgetv %dc;
+        symbol [ dc %tmp.167 58 12 14 ];
+        symbol [ drawText %tmp.168 58 15 23 ];
+        %tmp.168 = getv function %tmp.167 :drawText;
+        %tmp.169 = lgetv %cx.3;
+        symbol [ cx %tmp.169 58 24 26 ];
+        %tmp.170 = lgetv %y.4;
+        symbol [ y %tmp.170 58 28 29 ];
+        symbol [ Graphics %tmp.171 58 31 39 ];
+        %tmp.171 = getm $.Toybox.Graphics;
+        symbol [ FONT_SMALL %tmp.172 58 40 50 ];
+        %tmp.172 = getv %tmp.171 :FONT_SMALL;
+        %tmp.173 = lgetv %setScore.8;
+        symbol [ setScore %tmp.173 58 52 60 ];
+        symbol [ Graphics %tmp.174 58 62 70 ];
+        %tmp.174 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.175 58 71 90 ];
+        %tmp.175 = getv %tmp.174 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.167 %tmp.168(%tmp.169, %tmp.170, %tmp.172, %tmp.173, %tmp.175);
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 59 12 ]
+        %tmp.176 = lgetv %y.4;
+        symbol [ y %tmp.176 59 12 13 ];
+        %tmp.177 = 22;
+        %tmp.178 = add %tmp.176 %tmp.177;
+        lputv %y.4 %tmp.178;
+        symbol [ y %y.4 59 12 13 ];
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 62 12 ]
+        [ "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_55_43_91_8_start" "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_55_43_91_8_stop" ]
+        %sd.9 = local;
+        symbol [ sd %sd.9 62 16 18 ];
+        symbol [ game %tmp.180 62 21 25 ];
+        %tmp.180 = getv ? :game;
+        symbol [ setDurations %tmp.181 62 26 38 ];
+        %tmp.181 = getv %tmp.180 :setDurations;
+        %tmp.182 = lgetv %s.7;
+        symbol [ s %tmp.182 62 39 40 ];
+        %tmp.183 = agetv %tmp.181 %tmp.182;
+        %tmp.184 = as %tmp.183 Number;
+        symbol [ Number %tmp.184 62 45 51 ];
+        lputv %sd.9 %tmp.184;
+        symbol [ sd %sd.9 62 16 18 ];
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 63 12 ]
+        %tmp.185 = lgetv %dc;
+        symbol [ dc %tmp.185 63 12 14 ];
+        symbol [ setColor %tmp.186 63 15 23 ];
+        %tmp.186 = getv function %tmp.185 :setColor;
+        symbol [ Graphics %tmp.187 63 24 32 ];
+        %tmp.187 = getm $.Toybox.Graphics;
+        symbol [ COLOR_LT_GRAY %tmp.188 63 33 46 ];
+        %tmp.188 = getv %tmp.187 :COLOR_LT_GRAY;
+        symbol [ Graphics %tmp.189 63 48 56 ];
+        %tmp.189 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.190 63 57 74 ];
+        %tmp.190 = getv %tmp.189 :COLOR_TRANSPARENT;
+        invoke %tmp.185 %tmp.186(%tmp.188, %tmp.190);
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 64 12 ]
+        %tmp.191 = lgetv %dc;
+        symbol [ dc %tmp.191 64 12 14 ];
+        symbol [ drawText %tmp.192 64 15 23 ];
+        %tmp.192 = getv function %tmp.191 :drawText;
+        %tmp.193 = lgetv %cx.3;
+        symbol [ cx %tmp.193 64 24 26 ];
+        %tmp.194 = lgetv %y.4;
+        symbol [ y %tmp.194 64 28 29 ];
+        symbol [ Graphics %tmp.195 64 31 39 ];
+        %tmp.195 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.196 64 40 50 ];
+        %tmp.196 = getv %tmp.195 :FONT_XTINY;
+        %tmp.197 = "Duration: ";
+        symbol [ PadelGame %tmp.199 64 67 76 ];
+        %tmp.199 = getv ? :PadelGame;
+        symbol [ formatDuration %tmp.200 64 77 91 ];
+        %tmp.200 = getv function %tmp.199 :formatDuration;
+        %tmp.201 = lgetv %sd.9;
+        symbol [ sd %tmp.201 64 92 94 ];
+        %tmp.202 = invoke %tmp.199 %tmp.200(%tmp.201);
+        %tmp.203 = add %tmp.197 %tmp.202;
+        symbol [ Graphics %tmp.204 64 97 105 ];
+        %tmp.204 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.205 64 106 125 ];
+        %tmp.205 = getv %tmp.204 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.191 %tmp.192(%tmp.193, %tmp.194, %tmp.196, %tmp.203, %tmp.205);
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 65 12 ]
+        %tmp.206 = lgetv %y.4;
+        symbol [ y %tmp.206 65 12 13 ];
+        %tmp.207 = 20;
+        %tmp.208 = add %tmp.206 %tmp.207;
+        lputv %y.4 %tmp.208;
+        symbol [ y %y.4 65 12 13 ];
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 68 12 ]
+        [ "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_55_43_91_8_start" "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_55_43_91_8_stop" ]
+        %gameNum.10 = local;
+        symbol [ gameNum %gameNum.10 68 16 23 ];
+        %tmp.209 = 0;
+        lputv %gameNum.10 %tmp.209;
+        symbol [ gameNum %gameNum.10 68 16 23 ];
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 69 12 ]
+        for @_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_69_12_89_12_for_test @_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_69_12_89_12_for_incr @_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_69_12_89_12_for_end;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_69_12_89_12_for_init:
+        [ "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_69_12_89_12_for_begin" "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_69_12_89_12_for_end" ]
+        %g.11 = local;
+        symbol [ g %g.11 69 21 22 ];
+        %tmp.210 = 0;
+        lputv %g.11 %tmp.210;
+        symbol [ g %g.11 69 21 22 ];
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_69_12_89_12_for_test:
+        %tmp.211 = lgetv %g.11;
+        symbol [ g %tmp.211 69 28 29 ];
+        symbol [ game %tmp.213 69 32 36 ];
+        %tmp.213 = getv ? :game;
+        symbol [ gameLog %tmp.214 69 37 44 ];
+        %tmp.214 = getv %tmp.213 :gameLog;
+        symbol [ size %tmp.215 69 45 49 ];
+        %tmp.215 = getv function %tmp.214 :size;
+        %tmp.216 = invoke %tmp.214 %tmp.215();
+        %tmp.217 = lt %tmp.211 %tmp.216;
+        bf %tmp.217 @_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_69_12_89_12_for_end;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_69_12_89_12_for_begin:
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_69_58_89_12_start:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 70 16 ]
+        [ "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_69_58_89_12_start" "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_69_58_89_12_stop" ]
+        %entry.12 = local;
+        symbol [ entry %entry.12 70 20 25 ];
+        symbol [ game %tmp.219 70 28 32 ];
+        %tmp.219 = getv ? :game;
+        symbol [ gameLog %tmp.220 70 33 40 ];
+        %tmp.220 = getv %tmp.219 :gameLog;
+        %tmp.221 = lgetv %g.11;
+        symbol [ g %tmp.221 70 41 42 ];
+        %tmp.222 = agetv %tmp.220 %tmp.221;
+        %tmp.223 = as %tmp.222 Dictionary;
+        symbol [ Dictionary %tmp.223 70 47 57 ];
+        lputv %entry.12 %tmp.223;
+        symbol [ entry %entry.12 70 20 25 ];
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 71 16 ]
+        [ "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_69_58_89_12_start" "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_69_58_89_12_stop" ]
+        %entrySet.13 = local;
+        symbol [ entrySet %entrySet.13 71 20 28 ];
+        %tmp.224 = lgetv %entry.12;
+        symbol [ entry %tmp.224 71 31 36 ];
+        %tmp.225 = "set";
+        %tmp.226 = agetv %tmp.224 %tmp.225;
+        %tmp.227 = as %tmp.226 Number;
+        symbol [ Number %tmp.227 71 47 53 ];
+        lputv %entrySet.13 %tmp.227;
+        symbol [ entrySet %entrySet.13 71 20 28 ];
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 72 16 ]
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_72_16_88_16_if_stmt:
+        %tmp.228 = lgetv %entrySet.13;
+        symbol [ entrySet %tmp.228 72 20 28 ];
+        %tmp.229 = lgetv %s.7;
+        symbol [ s %tmp.229 72 32 33 ];
+        %tmp.230 = eq %tmp.228 %tmp.229;
+        bf %tmp.230 @_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_72_16_88_16_if_end;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_72_16_88_16_if_true:
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_72_35_88_16_start:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 73 20 ]
+        %tmp.233 = lgetv %gameNum.10;
+        symbol [ gameNum %tmp.233 73 20 27 ];
+        %tmp.234 = add %tmp.233 1;
+        lputv %gameNum.10 %tmp.234;
+        symbol [ gameNum %gameNum.10 73 20 27 ];
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 74 20 ]
+        [ "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_72_35_88_16_start" "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_72_35_88_16_stop" ]
+        %my.14 = local;
+        symbol [ my %my.14 74 24 26 ];
+        %tmp.235 = lgetv %entry.12;
+        symbol [ entry %tmp.235 74 29 34 ];
+        %tmp.236 = "my";
+        %tmp.237 = agetv %tmp.235 %tmp.236;
+        %tmp.238 = as %tmp.237 Number;
+        symbol [ Number %tmp.238 74 44 50 ];
+        lputv %my.14 %tmp.238;
+        symbol [ my %my.14 74 24 26 ];
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 75 20 ]
+        [ "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_72_35_88_16_start" "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_72_35_88_16_stop" ]
+        %their.15 = local;
+        symbol [ their %their.15 75 24 29 ];
+        %tmp.239 = lgetv %entry.12;
+        symbol [ entry %tmp.239 75 32 37 ];
+        %tmp.240 = "their";
+        %tmp.241 = agetv %tmp.239 %tmp.240;
+        %tmp.242 = as %tmp.241 Number;
+        symbol [ Number %tmp.242 75 50 56 ];
+        lputv %their.15 %tmp.242;
+        symbol [ their %their.15 75 24 29 ];
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 76 20 ]
+        [ "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_72_35_88_16_start" "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_72_35_88_16_stop" ]
+        %dur.16 = local;
+        symbol [ dur %dur.16 76 24 27 ];
+        %tmp.243 = lgetv %entry.12;
+        symbol [ entry %tmp.243 76 30 35 ];
+        %tmp.244 = "duration";
+        %tmp.245 = agetv %tmp.243 %tmp.244;
+        %tmp.246 = as %tmp.245 Number;
+        symbol [ Number %tmp.246 76 51 57 ];
+        lputv %dur.16 %tmp.246;
+        symbol [ dur %dur.16 76 24 27 ];
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 77 20 ]
+        [ "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_72_35_88_16_start" "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_72_35_88_16_stop" ]
+        %winner.17 = local;
+        symbol [ winner %winner.17 77 24 30 ];
+        %tmp.247 = lgetv %entry.12;
+        symbol [ entry %tmp.247 77 33 38 ];
+        %tmp.248 = "winner";
+        %tmp.249 = agetv %tmp.247 %tmp.248;
+        %tmp.250 = as %tmp.249 Number;
+        symbol [ Number %tmp.250 77 52 58 ];
+        lputv %winner.17 %tmp.250;
+        symbol [ winner %winner.17 77 24 30 ];
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 79 20 ]
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_79_20_83_20_if_stmt:
+        %tmp.251 = lgetv %winner.17;
+        symbol [ winner %tmp.251 79 24 30 ];
+        %tmp.252 = 1;
+        %tmp.253 = eq %tmp.251 %tmp.252;
+        bf %tmp.253 @_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_79_20_83_20_if_else_false;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_79_20_83_20_if_true:
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_79_37_81_20_start:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 80 24 ]
+        %tmp.254 = lgetv %dc;
+        symbol [ dc %tmp.254 80 24 26 ];
+        symbol [ setColor %tmp.255 80 27 35 ];
+        %tmp.255 = getv function %tmp.254 :setColor;
+        symbol [ Graphics %tmp.256 80 36 44 ];
+        %tmp.256 = getm $.Toybox.Graphics;
+        symbol [ COLOR_GREEN %tmp.257 80 45 56 ];
+        %tmp.257 = getv %tmp.256 :COLOR_GREEN;
+        symbol [ Graphics %tmp.258 80 58 66 ];
+        %tmp.258 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.259 80 67 84 ];
+        %tmp.259 = getv %tmp.258 :COLOR_TRANSPARENT;
+        invoke %tmp.254 %tmp.255(%tmp.257, %tmp.259);
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_79_37_81_20_stop:
+        goto @_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_79_20_83_20_if_end;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_79_20_83_20_if_else_false:
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_81_27_83_20_start:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 82 24 ]
+        %tmp.260 = lgetv %dc;
+        symbol [ dc %tmp.260 82 24 26 ];
+        symbol [ setColor %tmp.261 82 27 35 ];
+        %tmp.261 = getv function %tmp.260 :setColor;
+        symbol [ Graphics %tmp.262 82 36 44 ];
+        %tmp.262 = getm $.Toybox.Graphics;
+        symbol [ COLOR_RED %tmp.263 82 45 54 ];
+        %tmp.263 = getv %tmp.262 :COLOR_RED;
+        symbol [ Graphics %tmp.264 82 56 64 ];
+        %tmp.264 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.265 82 65 82 ];
+        %tmp.265 = getv %tmp.264 :COLOR_TRANSPARENT;
+        invoke %tmp.260 %tmp.261(%tmp.263, %tmp.265);
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_81_27_83_20_stop:
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_79_20_83_20_if_end:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 85 20 ]
+        [ "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_72_35_88_16_start" "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_72_35_88_16_stop" ]
+        %line.18 = local;
+        symbol [ line %line.18 85 24 28 ];
+        symbol [ Lang %tmp.266 85 31 35 ];
+        %tmp.266 = getm $.Toybox.Lang;
+        symbol [ format %tmp.267 85 36 42 ];
+        %tmp.267 = getv function %tmp.266 :format;
+        %tmp.268 = "  G$1$: $2$-$3$ ($4$)";
+        %tmp.269 = newa 4;
+        %tmp.270 = lgetv %gameNum.10;
+        symbol [ gameNum %tmp.270 85 69 76 ];
+        %tmp.271 = dup %tmp.269;
+        %tmp.272 = aputv %tmp.271 0 %tmp.270;
+        %tmp.273 = lgetv %my.14;
+        symbol [ my %tmp.273 85 78 80 ];
+        %tmp.274 = dup %tmp.272;
+        %tmp.275 = aputv %tmp.274 1 %tmp.273;
+        %tmp.276 = lgetv %their.15;
+        symbol [ their %tmp.276 85 82 87 ];
+        %tmp.277 = dup %tmp.275;
+        %tmp.278 = aputv %tmp.277 2 %tmp.276;
+        symbol [ PadelGame %tmp.280 85 89 98 ];
+        %tmp.280 = getv ? :PadelGame;
+        symbol [ formatDuration %tmp.281 85 99 113 ];
+        %tmp.281 = getv function %tmp.280 :formatDuration;
+        %tmp.282 = lgetv %dur.16;
+        symbol [ dur %tmp.282 85 114 117 ];
+        %tmp.283 = invoke %tmp.280 %tmp.281(%tmp.282);
+        %tmp.284 = dup %tmp.278;
+        %tmp.285 = aputv %tmp.284 3 %tmp.283;
+        %tmp.286 = invoke %tmp.266 %tmp.267(%tmp.268, %tmp.285);
+        lputv %line.18 %tmp.286;
+        symbol [ line %line.18 85 24 28 ];
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 86 20 ]
+        %tmp.287 = lgetv %dc;
+        symbol [ dc %tmp.287 86 20 22 ];
+        symbol [ drawText %tmp.288 86 23 31 ];
+        %tmp.288 = getv function %tmp.287 :drawText;
+        %tmp.289 = 20;
+        %tmp.290 = lgetv %y.4;
+        symbol [ y %tmp.290 86 36 37 ];
+        symbol [ Graphics %tmp.291 86 39 47 ];
+        %tmp.291 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.292 86 48 58 ];
+        %tmp.292 = getv %tmp.291 :FONT_XTINY;
+        %tmp.293 = lgetv %line.18;
+        symbol [ line %tmp.293 86 60 64 ];
+        symbol [ Graphics %tmp.294 86 66 74 ];
+        %tmp.294 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_LEFT %tmp.295 86 75 92 ];
+        %tmp.295 = getv %tmp.294 :TEXT_JUSTIFY_LEFT;
+        invoke %tmp.287 %tmp.288(%tmp.289, %tmp.290, %tmp.292, %tmp.293, %tmp.295);
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 87 20 ]
+        %tmp.296 = lgetv %y.4;
+        symbol [ y %tmp.296 87 20 21 ];
+        %tmp.297 = 18;
+        %tmp.298 = add %tmp.296 %tmp.297;
+        lputv %y.4 %tmp.298;
+        symbol [ y %y.4 87 20 21 ];
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_72_35_88_16_stop:
+        goto @_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_72_16_88_16_if_end;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_72_16_88_16_if_end:
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_69_58_89_12_stop:
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_69_12_89_12_for_incr:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 69 ]
+        %tmp.301 = lgetv %g.11;
+        symbol [ g %tmp.301 69 53 54 ];
+        %tmp.302 = add %tmp.301 1;
+        lputv %g.11 %tmp.302;
+        symbol [ g %g.11 69 53 54 ];
+        goto @_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_69_12_89_12_for_test;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_69_12_89_12_for_end:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 90 12 ]
+        %tmp.303 = lgetv %y.4;
+        symbol [ y %tmp.303 90 12 13 ];
+        %tmp.304 = 8;
+        %tmp.305 = add %tmp.303 %tmp.304;
+        lputv %y.4 %tmp.305;
+        symbol [ y %y.4 90 12 13 ];
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_55_43_91_8_stop:
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_55_8_91_8_for_incr:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 55 ]
+        %tmp.308 = lgetv %s.7;
+        symbol [ s %tmp.308 55 38 39 ];
+        %tmp.309 = add %tmp.308 1;
+        lputv %s.7 %tmp.309;
+        symbol [ s %s.7 55 38 39 ];
+        goto @_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_55_8_91_8_for_test;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_55_8_91_8_for_end:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 94 8 ]
+        %tmp.310 = lgetv %dc;
+        symbol [ dc %tmp.310 94 8 10 ];
+        symbol [ setColor %tmp.311 94 11 19 ];
+        %tmp.311 = getv function %tmp.310 :setColor;
+        symbol [ Graphics %tmp.312 94 20 28 ];
+        %tmp.312 = getm $.Toybox.Graphics;
+        symbol [ COLOR_DK_GRAY %tmp.313 94 29 42 ];
+        %tmp.313 = getv %tmp.312 :COLOR_DK_GRAY;
+        symbol [ Graphics %tmp.314 94 44 52 ];
+        %tmp.314 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.315 94 53 70 ];
+        %tmp.315 = getv %tmp.314 :COLOR_TRANSPARENT;
+        invoke %tmp.310 %tmp.311(%tmp.313, %tmp.315);
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 95 8 ]
+        %tmp.316 = lgetv %dc;
+        symbol [ dc %tmp.316 95 8 10 ];
+        symbol [ drawLine %tmp.317 95 11 19 ];
+        %tmp.317 = getv function %tmp.316 :drawLine;
+        %tmp.318 = lgetv %cx.3;
+        symbol [ cx %tmp.318 95 20 22 ];
+        %tmp.319 = 80;
+        %tmp.320 = sub %tmp.318 %tmp.319;
+        %tmp.321 = lgetv %y.4;
+        symbol [ y %tmp.321 95 29 30 ];
+        %tmp.322 = lgetv %cx.3;
+        symbol [ cx %tmp.322 95 32 34 ];
+        %tmp.323 = 80;
+        %tmp.324 = add %tmp.322 %tmp.323;
+        %tmp.325 = lgetv %y.4;
+        symbol [ y %tmp.325 95 41 42 ];
+        invoke %tmp.316 %tmp.317(%tmp.320, %tmp.321, %tmp.324, %tmp.325);
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 96 8 ]
+        %tmp.326 = lgetv %y.4;
+        symbol [ y %tmp.326 96 8 9 ];
+        %tmp.327 = 12;
+        %tmp.328 = add %tmp.326 %tmp.327;
+        lputv %y.4 %tmp.328;
+        symbol [ y %y.4 96 8 9 ];
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 99 8 ]
+        %tmp.329 = lgetv %dc;
+        symbol [ dc %tmp.329 99 8 10 ];
+        symbol [ setColor %tmp.330 99 11 19 ];
+        %tmp.330 = getv function %tmp.329 :setColor;
+        symbol [ Graphics %tmp.331 99 20 28 ];
+        %tmp.331 = getm $.Toybox.Graphics;
+        symbol [ COLOR_DK_GRAY %tmp.332 99 29 42 ];
+        %tmp.332 = getv %tmp.331 :COLOR_DK_GRAY;
+        symbol [ Graphics %tmp.333 99 44 52 ];
+        %tmp.333 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.334 99 53 70 ];
+        %tmp.334 = getv %tmp.333 :COLOR_TRANSPARENT;
+        invoke %tmp.329 %tmp.330(%tmp.332, %tmp.334);
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 100 8 ]
+        %tmp.335 = lgetv %dc;
+        symbol [ dc %tmp.335 100 8 10 ];
+        symbol [ drawText %tmp.336 100 11 19 ];
+        %tmp.336 = getv function %tmp.335 :drawText;
+        %tmp.337 = lgetv %cx.3;
+        symbol [ cx %tmp.337 100 20 22 ];
+        %tmp.338 = lgetv %y.4;
+        symbol [ y %tmp.338 100 24 25 ];
+        symbol [ Graphics %tmp.339 100 27 35 ];
+        %tmp.339 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.340 100 36 46 ];
+        %tmp.340 = getv %tmp.339 :FONT_XTINY;
+        %tmp.341 = "Swipe up/down to scroll";
+        symbol [ Graphics %tmp.342 100 75 83 ];
+        %tmp.342 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.343 100 84 103 ];
+        %tmp.343 = getv %tmp.342 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.335 %tmp.336(%tmp.337, %tmp.338, %tmp.340, %tmp.341, %tmp.343);
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 101 8 ]
+        %tmp.344 = lgetv %dc;
+        symbol [ dc %tmp.344 101 8 10 ];
+        symbol [ drawText %tmp.345 101 11 19 ];
+        %tmp.345 = getv function %tmp.344 :drawText;
+        %tmp.346 = lgetv %cx.3;
+        symbol [ cx %tmp.346 101 20 22 ];
+        %tmp.347 = lgetv %y.4;
+        symbol [ y %tmp.347 101 24 25 ];
+        %tmp.348 = 16;
+        %tmp.349 = add %tmp.347 %tmp.348;
+        symbol [ Graphics %tmp.350 101 32 40 ];
+        %tmp.350 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.351 101 41 51 ];
+        %tmp.351 = getv %tmp.350 :FONT_XTINY;
+        %tmp.352 = "Back to exit";
+        symbol [ Graphics %tmp.353 101 69 77 ];
+        %tmp.353 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.354 101 78 97 ];
+        %tmp.354 = getv %tmp.353 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.344 %tmp.345(%tmp.346, %tmp.349, %tmp.351, %tmp.352, %tmp.354);
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_18_40_102_4_stop:
+    }
+    [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc"; @line = 104; @symbol_functiondef = [scrollUp,104,13,21]; ]
+    function scrollUp() as Void {
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_104_32_108_4_start:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 105 8 ]
+        symbol [ scrollOffset %tmp.1 105 8 20 ];
+        %tmp.1 = getv self :scrollOffset;
+        %tmp.2 = 40;
+        %tmp.3 = sub %tmp.1 %tmp.2;
+        symbol [ scrollOffset ? 105 8 20 ];
+        putv self :scrollOffset dup %tmp.3;
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 106 8 ]
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_106_8_106_50_if_stmt:
+        symbol [ scrollOffset %tmp.5 106 12 24 ];
+        %tmp.5 = getv ? :scrollOffset;
+        %tmp.6 = 0;
+        %tmp.7 = lt %tmp.5 %tmp.6;
+        bf %tmp.7 @_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_106_8_106_50_if_end;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_106_8_106_50_if_true:
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_106_30_106_50_start:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 106 32 ]
+        %tmp.8 = 0;
+        symbol [ scrollOffset ? 106 32 44 ];
+        putv self :scrollOffset %tmp.8;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_106_30_106_50_stop:
+        goto @_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_106_8_106_50_if_end;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_106_8_106_50_if_end:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 107 8 ]
+        symbol [ WatchUi %tmp.9 107 8 15 ];
+        %tmp.9 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.10 107 16 29 ];
+        %tmp.10 = getv function %tmp.9 :requestUpdate;
+        invoke %tmp.9 %tmp.10();
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_104_32_108_4_stop:
+    }
+    [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc"; @line = 110; @symbol_functiondef = [scrollDown,110,13,23]; ]
+    function scrollDown() as Void {
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_110_34_113_4_start:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 111 8 ]
+        symbol [ scrollOffset %tmp.1 111 8 20 ];
+        %tmp.1 = getv self :scrollOffset;
+        %tmp.2 = 40;
+        %tmp.3 = add %tmp.1 %tmp.2;
+        symbol [ scrollOffset ? 111 8 20 ];
+        putv self :scrollOffset dup %tmp.3;
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" 112 8 ]
+        symbol [ WatchUi %tmp.4 112 8 15 ];
+        %tmp.4 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.5 112 16 29 ];
+        %tmp.5 = getv function %tmp.4 :requestUpdate;
+        invoke %tmp.4 %tmp.5();
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryView_mc_110_34_113_4_stop:
+    }
+}
+[ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc"; @line = 1; ]
+<init> {
+}

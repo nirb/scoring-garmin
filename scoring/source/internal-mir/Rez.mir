@@ -1,0 +1,1629 @@
+[ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Lang,1,14,18]; ]
+import Toybox.Lang;
+[ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 2; @symbol_usingdef<0> = [Toybox,2,6,12]; @symbol_usingdef<1> = [WatchUi,2,13,20]; ]
+using Toybox.WatchUi;
+[ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 3; @symbol_usingdef<0> = [Toybox,3,6,12]; @symbol_usingdef<1> = [WatchUi,3,13,20]; @symbol_usingAlias = [Ui,3,24,26]; ]
+using Toybox.WatchUi as :Ui;
+[ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 4; @symbol_usingdef<0> = [Toybox,4,6,12]; @symbol_usingdef<1> = [Graphics,4,13,21]; ]
+using Toybox.Graphics;
+[ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 5; @symbol_usingdef<0> = [Toybox,5,6,12]; @symbol_usingdef<1> = [Graphics,5,13,21]; @symbol_usingAlias = [Gfx,5,25,28]; ]
+using Toybox.Graphics as :Gfx;
+[ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 7; @symbol_moduledef = [Rez,7,7,10]; ]
+module Rez {
+    [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 7; ]
+    <init> {
+    }
+    [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 8; @symbol_moduledef = [Drawables,8,11,20]; ]
+    module Drawables {
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 8; ]
+        <init> {
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 9; @position = 27; initialized = true; @symbol_vardef = [LauncherIcon,9,27,39]; @symbol_type<0> = [ResourceId,9,43,53]; ]
+        var LauncherIcon as ResourceId;
+    }
+    [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 12; @symbol_moduledef = [Layouts,12,11,18]; ]
+    module Layouts {
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 12; ]
+        <init> {
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 13; @symbol_functiondef = [MainLayout,13,17,27]; @symbol_param<0> = [dc,13,28,30]; @symbol_param<0>_type<0> = [Graphics,13,34,42]; @symbol_param<0>_type<1> = [Dc,13,43,45]; @symbol_return<0> = [Array,13,50,55]; @symbol_return<1> = [WatchUi,13,56,63]; @symbol_return<2> = [Drawable,13,64,72]; ]
+        function MainLayout(dc as Graphics.Dc) as Array<WatchUi.Drawable> {
+_Users_nirbejerano_development_scoring_garmin_scoring_source_gen_006_B4603_00_source_Rez_mcgen_13_74_15_8_start:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 14 12 ]
+            %tmp.1 = newa 0 Array<WatchUi.Drawable>;
+            symbol [ Array %tmp.1 14 25 30 ];
+            symbol [ WatchUi %tmp.1 14 31 38 ];
+            symbol [ Drawable %tmp.1 14 39 47 ];
+            ret %tmp.1;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_gen_006_B4603_00_source_Rez_mcgen_13_74_15_8_stop:
+        }
+    }
+    [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 18; @symbol_moduledef = [Menus,18,11,16]; ]
+    module Menus {
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 18; ]
+        <init> {
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 19; @symbol_classdef = [MainMenu,19,14,22]; @symbol_extends<0> = [WatchUi,19,31,38]; @symbol_extends<1> = [Menu,19,39,43]; ]
+        class MainMenu extends WatchUi.Menu {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 19; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 19; ]
+            static
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 20; @symbol_functiondef = [initialize,20,21,31]; ]
+            function initialize() as Void {
+_Users_nirbejerano_development_scoring_garmin_scoring_source_gen_006_B4603_00_source_Rez_mcgen_20_34_23_12_start:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 21 16 ]
+                symbol [ Menu %tmp.2 21 16 20 ];
+                %tmp.2 = getv ? :Menu;
+                symbol [ initialize %tmp.3 21 21 31 ];
+                %tmp.3 = getv function %tmp.2 :initialize;
+                invoke %tmp.2 %tmp.3();
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 22 16 ]
+                %tmp.4 = self;
+                symbol [ addItem %tmp.5 22 16 23 ];
+                %tmp.5 = getv function %tmp.4 :addItem;
+                %tmp.6 = "Reset";
+                %tmp.8 = const :item_reset;
+                symbol [ item_reset %tmp.8 22 34 44 const ];
+                invoke %tmp.4 %tmp.5(%tmp.6, %tmp.8);
+_Users_nirbejerano_development_scoring_garmin_scoring_source_gen_006_B4603_00_source_Rez_mcgen_20_34_23_12_stop:
+            }
+        }
+    }
+    [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 27; @symbol_moduledef = [Strings,27,11,18]; ]
+    module Strings {
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 27; ]
+        <init> {
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 28; @position = 27; initialized = true; @symbol_vardef = [AppName,28,27,34]; @symbol_type<0> = [ResourceId,28,38,48]; ]
+        var AppName as ResourceId;
+    }
+    [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 31; @symbol_moduledef = [Styles,31,11,17]; ]
+    module Styles {
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 31; ]
+        <init> {
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 32; @symbol_moduledef = [prompt_font_enhanced_readability__body_with_title,32,15,64]; ]
+        module prompt_font_enhanced_readability__body_with_title {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 32; ]
+            <init> {
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 33 18 ]
+                symbol [ Graphics %tmp.9 33 34 42 ];
+                %tmp.9 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.10 33 43 62 ];
+                %tmp.10 = getv %tmp.9 :TEXT_JUSTIFY_CENTER;
+                putv self :justification %tmp.10;
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 34 18 ]
+                symbol [ Graphics %tmp.11 34 25 33 ];
+                %tmp.11 = getm $.Toybox.Graphics;
+                symbol [ FONT_SMALL %tmp.12 34 34 44 ];
+                %tmp.12 = getv %tmp.11 :FONT_SMALL;
+                putv self :font %tmp.12;
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 33; @position = 18; @symbol_constdef = [justification,33,18,31]; ]
+            const justification;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 34; @position = 18; @symbol_constdef = [font,34,18,22]; ]
+            const font;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 37; @symbol_moduledef = [system_size__menu_header,37,15,39]; ]
+        module system_size__menu_header {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 37; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 38; @position = 18; @symbol_constdef = [width,38,18,23]; @symbol_type<0> = [Number,38,27,33]; ]
+            const width as Number = 448;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 39; @position = 18; @symbol_constdef = [height,39,18,24]; @symbol_type<0> = [Number,39,28,34]; ]
+            const height as Number = 105;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 42; @symbol_moduledef = [system_loc__hint_button_left_bottom,42,15,50]; ]
+        module system_loc__hint_button_left_bottom {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 42; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 43; @position = 18; @symbol_constdef = [exclude,43,18,25]; @symbol_type<0> = [Boolean,43,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 46; @symbol_moduledef = [prompt_font_enhanced_readability__body_no_title,46,15,62]; ]
+        module prompt_font_enhanced_readability__body_no_title {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 46; ]
+            <init> {
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 47 18 ]
+                symbol [ Graphics %tmp.13 47 34 42 ];
+                %tmp.13 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.14 47 43 62 ];
+                %tmp.14 = getv %tmp.13 :TEXT_JUSTIFY_CENTER;
+                symbol [ Graphics %tmp.15 47 63 71 ];
+                %tmp.15 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_VCENTER %tmp.16 47 72 92 ];
+                %tmp.16 = getv %tmp.15 :TEXT_JUSTIFY_VCENTER;
+                %tmp.17 = bitor %tmp.14 %tmp.16;
+                putv self :justification %tmp.17;
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 48 18 ]
+                symbol [ Graphics %tmp.18 48 25 33 ];
+                %tmp.18 = getm $.Toybox.Graphics;
+                symbol [ FONT_SMALL %tmp.19 48 34 44 ];
+                %tmp.19 = getv %tmp.18 :FONT_SMALL;
+                putv self :font %tmp.19;
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 47; @position = 18; @symbol_constdef = [justification,47,18,31]; ]
+            const justification;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 48; @position = 18; @symbol_constdef = [font,48,18,22]; ]
+            const font;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 51; @symbol_moduledef = [prompt_loc__body_no_title,51,15,40]; ]
+        module prompt_loc__body_no_title {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 51; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 52; @position = 18; @symbol_constdef = [x,52,18,19]; @symbol_type<0> = [Number,52,23,29]; ]
+            const x as Number = 45;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 53; @position = 18; @symbol_constdef = [y,53,18,19]; @symbol_type<0> = [Number,53,23,29]; ]
+            const y as Number = 68;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 56; @symbol_moduledef = [system_icon_dark__about,56,15,38]; ]
+        module system_icon_dark__about {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 56; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 57; @position = 18; @symbol_constdef = [filename,57,18,26]; @symbol_type<0> = [String,57,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/system_icon_dark__about.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 58; @position = 18; @symbol_constdef = [compress,58,18,26]; @symbol_type<0> = [String,58,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 59; @position = 18; @symbol_constdef = [dithering,59,18,27]; @symbol_type<0> = [String,59,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 60; @position = 18; @symbol_constdef = [automaticPalette,60,18,34]; @symbol_type<0> = [String,60,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 61; @position = 18; @symbol_constdef = [packingFormat,61,18,31]; @symbol_type<0> = [String,61,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 64; @symbol_moduledef = [system_icon_light__question,64,15,42]; ]
+        module system_icon_light__question {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 64; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 65; @position = 18; @symbol_constdef = [filename,65,18,26]; @symbol_type<0> = [String,65,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/system_icon_light__question.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 66; @position = 18; @symbol_constdef = [compress,66,18,26]; @symbol_type<0> = [String,66,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 67; @position = 18; @symbol_constdef = [dithering,67,18,27]; @symbol_type<0> = [String,67,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 68; @position = 18; @symbol_constdef = [automaticPalette,68,18,34]; @symbol_type<0> = [String,68,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 69; @position = 18; @symbol_constdef = [packingFormat,69,18,31]; @symbol_type<0> = [String,69,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 72; @symbol_moduledef = [system_loc__hint_button_left_top,72,15,47]; ]
+        module system_loc__hint_button_left_top {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 72; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 73; @position = 18; @symbol_constdef = [exclude,73,18,25]; @symbol_type<0> = [Boolean,73,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 76; @symbol_moduledef = [prompt_font__title,76,15,33]; ]
+        module prompt_font__title {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 76; ]
+            <init> {
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 77 18 ]
+                symbol [ Graphics %tmp.20 77 34 42 ];
+                %tmp.20 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.21 77 43 62 ];
+                %tmp.21 = getv %tmp.20 :TEXT_JUSTIFY_CENTER;
+                symbol [ Graphics %tmp.22 77 63 71 ];
+                %tmp.22 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_VCENTER %tmp.23 77 72 92 ];
+                %tmp.23 = getv %tmp.22 :TEXT_JUSTIFY_VCENTER;
+                %tmp.24 = bitor %tmp.21 %tmp.23;
+                putv self :justification %tmp.24;
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 78 18 ]
+                symbol [ Graphics %tmp.25 78 25 33 ];
+                %tmp.25 = getm $.Toybox.Graphics;
+                symbol [ FONT_XTINY %tmp.26 78 34 44 ];
+                %tmp.26 = getv %tmp.25 :FONT_XTINY;
+                putv self :font %tmp.26;
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 77; @position = 18; @symbol_constdef = [justification,77,18,31]; ]
+            const justification;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 78; @position = 18; @symbol_constdef = [font,78,18,22]; ]
+            const font;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 81; @symbol_moduledef = [system_icon_dark__discard,81,15,40]; ]
+        module system_icon_dark__discard {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 81; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 82; @position = 18; @symbol_constdef = [filename,82,18,26]; @symbol_type<0> = [String,82,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/system_icon_dark__discard.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 83; @position = 18; @symbol_constdef = [compress,83,18,26]; @symbol_type<0> = [String,83,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 84; @position = 18; @symbol_constdef = [dithering,84,18,27]; @symbol_type<0> = [String,84,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 85; @position = 18; @symbol_constdef = [automaticPalette,85,18,34]; @symbol_type<0> = [String,85,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 86; @position = 18; @symbol_constdef = [packingFormat,86,18,31]; @symbol_type<0> = [String,86,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 89; @symbol_moduledef = [system_size__menu_item,89,15,37]; ]
+        module system_size__menu_item {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 89; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 90; @position = 18; @symbol_constdef = [width,90,18,23]; @symbol_type<0> = [Number,90,27,33]; ]
+            const width as Number = 448;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 91; @position = 18; @symbol_constdef = [height,91,18,24]; @symbol_type<0> = [Number,91,28,34]; ]
+            const height as Number = 116;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 94; @symbol_moduledef = [system_color_dark__text,94,15,38]; ]
+        module system_color_dark__text {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 94; ]
+            <init> {
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 96 18 ]
+                symbol [ Graphics %tmp.27 96 31 39 ];
+                %tmp.27 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.28 96 40 57 ];
+                %tmp.28 = getv %tmp.27 :COLOR_TRANSPARENT;
+                putv self :background %tmp.28;
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 95; @position = 18; @symbol_constdef = [color,95,18,23]; @symbol_type<0> = [Number,95,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 96; @position = 18; @symbol_constdef = [background,96,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 99; @symbol_moduledef = [system_icon_destructive__discard,99,15,47]; ]
+        module system_icon_destructive__discard {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 99; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 100; @position = 18; @symbol_constdef = [filename,100,18,26]; @symbol_type<0> = [String,100,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/system_icon_destructive__discard.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 101; @position = 18; @symbol_constdef = [dithering,101,18,27]; @symbol_type<0> = [String,101,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 102; @position = 18; @symbol_constdef = [packingFormat,102,18,31]; @symbol_type<0> = [String,102,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 105; @symbol_moduledef = [system_icon_dark__hint_action_menu,105,15,49]; ]
+        module system_icon_dark__hint_action_menu {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 105; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 106; @position = 18; @symbol_constdef = [exclude,106,18,25]; @symbol_type<0> = [Boolean,106,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 109; @symbol_moduledef = [prompt_size__title,109,15,33]; ]
+        module prompt_size__title {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 109; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 110; @position = 18; @symbol_constdef = [width,110,18,23]; @symbol_type<0> = [Number,110,27,33]; ]
+            const width as Number = 192;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 111; @position = 18; @symbol_constdef = [height,111,18,24]; @symbol_type<0> = [Number,111,28,34]; ]
+            const height as Number = 81;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 114; @symbol_moduledef = [confirmation_font__body,114,15,38]; ]
+        module confirmation_font__body {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 114; ]
+            <init> {
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 115 18 ]
+                symbol [ Graphics %tmp.29 115 34 42 ];
+                %tmp.29 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.30 115 43 62 ];
+                %tmp.30 = getv %tmp.29 :TEXT_JUSTIFY_CENTER;
+                symbol [ Graphics %tmp.31 115 63 71 ];
+                %tmp.31 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_VCENTER %tmp.32 115 72 92 ];
+                %tmp.32 = getv %tmp.31 :TEXT_JUSTIFY_VCENTER;
+                %tmp.33 = bitor %tmp.30 %tmp.32;
+                putv self :justification %tmp.33;
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 116 18 ]
+                symbol [ Graphics %tmp.34 116 25 33 ];
+                %tmp.34 = getm $.Toybox.Graphics;
+                symbol [ FONT_TINY %tmp.35 116 34 43 ];
+                %tmp.35 = getv %tmp.34 :FONT_TINY;
+                putv self :font %tmp.35;
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 115; @position = 18; @symbol_constdef = [justification,115,18,31]; ]
+            const justification;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 116; @position = 18; @symbol_constdef = [font,116,18,22]; ]
+            const font;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 119; @symbol_moduledef = [system_color_dark__background,119,15,44]; ]
+        module system_color_dark__background {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 119; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 120; @position = 18; @symbol_constdef = [color,120,18,23]; @symbol_type<0> = [Number,120,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 121; @position = 18; @symbol_constdef = [background,121,18,28]; @symbol_type<0> = [Number,121,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 124; @symbol_moduledef = [system_icon_destructive__hint_button_left_top,124,15,60]; ]
+        module system_icon_destructive__hint_button_left_top {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 124; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 125; @position = 18; @symbol_constdef = [exclude,125,18,25]; @symbol_type<0> = [Boolean,125,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 128; @symbol_moduledef = [system_size__launch_icon,128,15,39]; ]
+        module system_size__launch_icon {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 128; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 129; @position = 18; @symbol_constdef = [scaleX,129,18,24]; @symbol_type<0> = [Number,129,28,34]; ]
+            const scaleX as Number = 65;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 130; @position = 18; @symbol_constdef = [scaleY,130,18,24]; @symbol_type<0> = [Number,130,28,34]; ]
+            const scaleY as Number = 65;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 131; @position = 18; @symbol_constdef = [scaleRelativeTo,131,18,33]; @symbol_type<0> = [String,131,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 134; @symbol_moduledef = [confirmation_input__confirm,134,15,42]; ]
+        module confirmation_input__confirm {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 134; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 135; @position = 18; @symbol_constdef = [y1,135,18,20]; @symbol_type<0> = [Number,135,24,30]; ]
+            const y1 as Number = 345;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 136; @position = 18; @symbol_constdef = [x1,136,18,20]; @symbol_type<0> = [Number,136,24,30]; ]
+            const x1 as Number = 84;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 137; @position = 18; @symbol_constdef = [y2,137,18,20]; @symbol_type<0> = [Number,137,24,30]; ]
+            const y2 as Number = 454;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 138; @position = 18; @symbol_constdef = [x2,138,18,20]; @symbol_type<0> = [Number,138,24,30]; ]
+            const x2 as Number = 370;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 141; @symbol_moduledef = [prompt_font__body_with_title,141,15,43]; ]
+        module prompt_font__body_with_title {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 141; ]
+            <init> {
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 142 18 ]
+                symbol [ Graphics %tmp.36 142 34 42 ];
+                %tmp.36 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.37 142 43 62 ];
+                %tmp.37 = getv %tmp.36 :TEXT_JUSTIFY_CENTER;
+                putv self :justification %tmp.37;
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 143 18 ]
+                symbol [ Graphics %tmp.38 143 25 33 ];
+                %tmp.38 = getm $.Toybox.Graphics;
+                symbol [ FONT_TINY %tmp.39 143 34 43 ];
+                %tmp.39 = getv %tmp.38 :FONT_TINY;
+                putv self :font %tmp.39;
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 142; @position = 18; @symbol_constdef = [justification,142,18,31]; ]
+            const justification;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 143; @position = 18; @symbol_constdef = [font,143,18,22]; ]
+            const font;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 146; @symbol_moduledef = [confirmation_loc__body,146,15,37]; ]
+        module confirmation_loc__body {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 146; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 147; @position = 18; @symbol_constdef = [x,147,18,19]; @symbol_type<0> = [Number,147,23,29]; ]
+            const x as Number = 93;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 148; @position = 18; @symbol_constdef = [y,148,18,19]; @symbol_type<0> = [Number,148,23,29]; ]
+            const y as Number = 91;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 151; @symbol_moduledef = [system_icon_destructive__hint_button_left_bottom,151,15,63]; ]
+        module system_icon_destructive__hint_button_left_bottom {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 151; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 152; @position = 18; @symbol_constdef = [exclude,152,18,25]; @symbol_type<0> = [Boolean,152,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 155; @symbol_moduledef = [prompt_color_dark__background,155,15,44]; ]
+        module prompt_color_dark__background {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 155; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 156; @position = 18; @symbol_constdef = [color,156,18,23]; @symbol_type<0> = [Number,156,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 157; @position = 18; @symbol_constdef = [background,157,18,28]; @symbol_type<0> = [Number,157,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 160; @symbol_moduledef = [system_icon_destructive__hint_action_menu,160,15,56]; ]
+        module system_icon_destructive__hint_action_menu {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 160; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 161; @position = 18; @symbol_constdef = [exclude,161,18,25]; @symbol_type<0> = [Boolean,161,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 164; @symbol_moduledef = [system_loc__hint_action_menu,164,15,43]; ]
+        module system_loc__hint_action_menu {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 164; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 165; @position = 18; @symbol_constdef = [x,165,18,19]; @symbol_type<0> = [Number,165,23,29]; ]
+            const x as Number = 422;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 166; @position = 18; @symbol_constdef = [y,166,18,19]; @symbol_type<0> = [Number,166,23,29]; ]
+            const y as Number = 190;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 169; @symbol_moduledef = [confirmation_icon__hint_confirm,169,15,46]; ]
+        module confirmation_icon__hint_confirm {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 169; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 170; @position = 18; @symbol_constdef = [filename,170,18,26]; @symbol_type<0> = [String,170,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/confirmation_icon__hint_completion.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 171; @position = 18; @symbol_constdef = [dithering,171,18,27]; @symbol_type<0> = [String,171,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 172; @position = 18; @symbol_constdef = [packingFormat,172,18,31]; @symbol_type<0> = [String,172,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 175; @symbol_moduledef = [system_loc__hint_button_left_middle,175,15,50]; ]
+        module system_loc__hint_button_left_middle {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 175; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 176; @position = 18; @symbol_constdef = [exclude,176,18,25]; @symbol_type<0> = [Boolean,176,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 179; @symbol_moduledef = [prompt_size__body_no_title,179,15,41]; ]
+        module prompt_size__body_no_title {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 179; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 180; @position = 18; @symbol_constdef = [width,180,18,23]; @symbol_type<0> = [Number,180,27,33]; ]
+            const width as Number = 363;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 181; @position = 18; @symbol_constdef = [height,181,18,24]; @symbol_type<0> = [Number,181,28,34]; ]
+            const height as Number = 295;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 184; @symbol_moduledef = [system_icon_light__hint_button_left_top,184,15,54]; ]
+        module system_icon_light__hint_button_left_top {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 184; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 185; @position = 18; @symbol_constdef = [exclude,185,18,25]; @symbol_type<0> = [Boolean,185,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 188; @symbol_moduledef = [prompt_color_light__background,188,15,45]; ]
+        module prompt_color_light__background {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 188; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 189; @position = 18; @symbol_constdef = [color,189,18,23]; @symbol_type<0> = [Number,189,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 190; @position = 18; @symbol_constdef = [background,190,18,28]; @symbol_type<0> = [Number,190,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 193; @symbol_moduledef = [confirmation_input__delete,193,15,41]; ]
+        module confirmation_input__delete {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 193; ]
+            <init> {
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 194 18 ]
+                symbol [ WatchUi %tmp.40 194 27 34 ];
+                %tmp.40 = getm $.Toybox.WatchUi;
+                symbol [ KEY_ENTER %tmp.41 194 35 44 ];
+                %tmp.41 = getv %tmp.40 :KEY_ENTER;
+                putv self :button %tmp.41;
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 194; @position = 18; @symbol_constdef = [button,194,18,24]; ]
+            const button;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 197; @symbol_moduledef = [system_icon_dark__hint_button_left_top,197,15,53]; ]
+        module system_icon_dark__hint_button_left_top {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 197; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 198; @position = 18; @symbol_constdef = [exclude,198,18,25]; @symbol_type<0> = [Boolean,198,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 201; @symbol_moduledef = [system_input__action_menu,201,15,40]; ]
+        module system_input__action_menu {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 201; ]
+            <init> {
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 202 18 ]
+                symbol [ WatchUi %tmp.42 202 27 34 ];
+                %tmp.42 = getm $.Toybox.WatchUi;
+                symbol [ KEY_ACTION_MENU %tmp.43 202 35 50 ];
+                %tmp.43 = getv %tmp.42 :KEY_ACTION_MENU;
+                putv self :button %tmp.43;
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 202; @position = 18; @symbol_constdef = [button,202,18,24]; ]
+            const button;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 205; @symbol_moduledef = [system_icon_light__save,205,15,38]; ]
+        module system_icon_light__save {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 205; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 206; @position = 18; @symbol_constdef = [filename,206,18,26]; @symbol_type<0> = [String,206,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/system_icon_light__save.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 207; @position = 18; @symbol_constdef = [compress,207,18,26]; @symbol_type<0> = [String,207,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 208; @position = 18; @symbol_constdef = [dithering,208,18,27]; @symbol_type<0> = [String,208,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 209; @position = 18; @symbol_constdef = [automaticPalette,209,18,34]; @symbol_type<0> = [String,209,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 210; @position = 18; @symbol_constdef = [packingFormat,210,18,31]; @symbol_type<0> = [String,210,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 213; @symbol_moduledef = [prompt_color_light__body,213,15,39]; ]
+        module prompt_color_light__body {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 213; ]
+            <init> {
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 215 18 ]
+                symbol [ Graphics %tmp.44 215 31 39 ];
+                %tmp.44 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.45 215 40 57 ];
+                %tmp.45 = getv %tmp.44 :COLOR_TRANSPARENT;
+                putv self :background %tmp.45;
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 214; @position = 18; @symbol_constdef = [color,214,18,23]; @symbol_type<0> = [Number,214,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 215; @position = 18; @symbol_constdef = [background,215,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 218; @symbol_moduledef = [system_loc__subwindow,218,15,36]; ]
+        module system_loc__subwindow {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 218; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 219; @position = 18; @symbol_constdef = [exclude,219,18,25]; @symbol_type<0> = [Boolean,219,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 222; @symbol_moduledef = [system_icon_light__warning,222,15,41]; ]
+        module system_icon_light__warning {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 222; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 223; @position = 18; @symbol_constdef = [filename,223,18,26]; @symbol_type<0> = [String,223,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/system_icon_light__warning.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 224; @position = 18; @symbol_constdef = [compress,224,18,26]; @symbol_type<0> = [String,224,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 225; @position = 18; @symbol_constdef = [dithering,225,18,27]; @symbol_type<0> = [String,225,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 226; @position = 18; @symbol_constdef = [automaticPalette,226,18,34]; @symbol_type<0> = [String,226,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 227; @position = 18; @symbol_constdef = [packingFormat,227,18,31]; @symbol_type<0> = [String,227,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 230; @symbol_moduledef = [confirmation_color_light__body,230,15,45]; ]
+        module confirmation_color_light__body {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 230; ]
+            <init> {
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 232 18 ]
+                symbol [ Graphics %tmp.46 232 31 39 ];
+                %tmp.46 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.47 232 40 57 ];
+                %tmp.47 = getv %tmp.46 :COLOR_TRANSPARENT;
+                putv self :background %tmp.47;
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 231; @position = 18; @symbol_constdef = [color,231,18,23]; @symbol_type<0> = [Number,231,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 232; @position = 18; @symbol_constdef = [background,232,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 235; @symbol_moduledef = [confirmation_icon_light__hint_keep,235,15,49]; ]
+        module confirmation_icon_light__hint_keep {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 235; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 236; @position = 18; @symbol_constdef = [filename,236,18,26]; @symbol_type<0> = [String,236,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/confirmation_icon__hint_keep.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 237; @position = 18; @symbol_constdef = [dithering,237,18,27]; @symbol_type<0> = [String,237,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 238; @position = 18; @symbol_constdef = [packingFormat,238,18,31]; @symbol_type<0> = [String,238,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 241; @symbol_moduledef = [activity_color_light__background,241,15,47]; ]
+        module activity_color_light__background {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 241; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 242; @position = 18; @symbol_constdef = [color,242,18,23]; @symbol_type<0> = [Number,242,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 243; @position = 18; @symbol_constdef = [background,243,18,28]; @symbol_type<0> = [Number,243,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 246; @symbol_moduledef = [system_icon_positive__hint_button_right_top,246,15,58]; ]
+        module system_icon_positive__hint_button_right_top {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 246; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 247; @position = 18; @symbol_constdef = [filename,247,18,26]; @symbol_type<0> = [String,247,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/system_icon_positive__hint_button_right_top.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 248; @position = 18; @symbol_constdef = [dithering,248,18,27]; @symbol_type<0> = [String,248,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 251; @symbol_moduledef = [system_size__screen,251,15,34]; ]
+        module system_size__screen {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 251; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 252; @position = 18; @symbol_constdef = [width,252,18,23]; @symbol_type<0> = [Number,252,27,33]; ]
+            const width as Number = 448;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 253; @position = 18; @symbol_constdef = [height,253,18,24]; @symbol_type<0> = [Number,253,28,34]; ]
+            const height as Number = 486;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 256; @symbol_moduledef = [system_icon_destructive__hint_button_right_bottom,256,15,64]; ]
+        module system_icon_destructive__hint_button_right_bottom {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 256; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 257; @position = 18; @symbol_constdef = [filename,257,18,26]; @symbol_type<0> = [String,257,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/system_icon_light__hint_button_right_bottom.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 258; @position = 18; @symbol_constdef = [dithering,258,18,27]; @symbol_type<0> = [String,258,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 261; @symbol_moduledef = [system_color_light__background,261,15,45]; ]
+        module system_color_light__background {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 261; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 262; @position = 18; @symbol_constdef = [color,262,18,23]; @symbol_type<0> = [Number,262,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 263; @position = 18; @symbol_constdef = [background,263,18,28]; @symbol_type<0> = [Number,263,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 266; @symbol_moduledef = [system_icon_destructive__hint_button_right_top,266,15,61]; ]
+        module system_icon_destructive__hint_button_right_top {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 266; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 267; @position = 18; @symbol_constdef = [filename,267,18,26]; @symbol_type<0> = [String,267,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/system_icon_destructive__hint_button_right_top.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 268; @position = 18; @symbol_constdef = [dithering,268,18,27]; @symbol_type<0> = [String,268,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 271; @symbol_moduledef = [confirmation_loc__hint_confirm,271,15,45]; ]
+        module confirmation_loc__hint_confirm {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 271; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 272; @position = 18; @symbol_constdef = [x,272,18,19]; @symbol_type<0> = [Number,272,23,29]; ]
+            const x as Number = 224;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 273; @position = 18; @symbol_constdef = [horizontalJustification,273,18,41]; @symbol_type<0> = [String,273,45,51]; ]
+            const horizontalJustification as String = "center";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 274; @position = 18; @symbol_constdef = [y,274,18,19]; @symbol_type<0> = [Number,274,23,29]; ]
+            const y as Number = 151;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 277; @symbol_moduledef = [activity_color_dark__text,277,15,40]; ]
+        module activity_color_dark__text {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 277; ]
+            <init> {
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 279 18 ]
+                symbol [ Graphics %tmp.48 279 31 39 ];
+                %tmp.48 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.49 279 40 57 ];
+                %tmp.49 = getv %tmp.48 :COLOR_TRANSPARENT;
+                putv self :background %tmp.49;
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 278; @position = 18; @symbol_constdef = [color,278,18,23]; @symbol_type<0> = [Number,278,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 279; @position = 18; @symbol_constdef = [background,279,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 282; @symbol_moduledef = [confirmation_input__keep,282,15,39]; ]
+        module confirmation_input__keep {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 282; ]
+            <init> {
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 283 18 ]
+                symbol [ WatchUi %tmp.50 283 27 34 ];
+                %tmp.50 = getm $.Toybox.WatchUi;
+                symbol [ KEY_ESC %tmp.51 283 35 42 ];
+                %tmp.51 = getv %tmp.50 :KEY_ESC;
+                putv self :button %tmp.51;
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 283; @position = 18; @symbol_constdef = [button,283,18,24]; ]
+            const button;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 286; @symbol_moduledef = [prompt_loc__body_with_title,286,15,42]; ]
+        module prompt_loc__body_with_title {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 286; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 287; @position = 18; @symbol_constdef = [x,287,18,19]; @symbol_type<0> = [Number,287,23,29]; ]
+            const x as Number = 45;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 288; @position = 18; @symbol_constdef = [y,288,18,19]; @symbol_type<0> = [Number,288,23,29]; ]
+            const y as Number = 114;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 291; @symbol_moduledef = [system_icon_dark__search,291,15,39]; ]
+        module system_icon_dark__search {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 291; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 292; @position = 18; @symbol_constdef = [filename,292,18,26]; @symbol_type<0> = [String,292,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/system_icon_dark__search.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 293; @position = 18; @symbol_constdef = [compress,293,18,26]; @symbol_type<0> = [String,293,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 294; @position = 18; @symbol_constdef = [dithering,294,18,27]; @symbol_type<0> = [String,294,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 295; @position = 18; @symbol_constdef = [automaticPalette,295,18,34]; @symbol_type<0> = [String,295,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 296; @position = 18; @symbol_constdef = [packingFormat,296,18,31]; @symbol_type<0> = [String,296,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 299; @symbol_moduledef = [activity_color_light__text,299,15,41]; ]
+        module activity_color_light__text {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 299; ]
+            <init> {
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 301 18 ]
+                symbol [ Graphics %tmp.52 301 31 39 ];
+                %tmp.52 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.53 301 40 57 ];
+                %tmp.53 = getv %tmp.52 :COLOR_TRANSPARENT;
+                putv self :background %tmp.53;
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 300; @position = 18; @symbol_constdef = [color,300,18,23]; @symbol_type<0> = [Number,300,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 301; @position = 18; @symbol_constdef = [background,301,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 304; @symbol_moduledef = [confirmation_icon__hint_keep,304,15,43]; ]
+        module confirmation_icon__hint_keep {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 304; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 305; @position = 18; @symbol_constdef = [filename,305,18,26]; @symbol_type<0> = [String,305,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/confirmation_icon__hint_keep.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 306; @position = 18; @symbol_constdef = [dithering,306,18,27]; @symbol_type<0> = [String,306,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 307; @position = 18; @symbol_constdef = [packingFormat,307,18,31]; @symbol_type<0> = [String,307,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 310; @symbol_moduledef = [system_icon_dark__save,310,15,37]; ]
+        module system_icon_dark__save {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 310; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 311; @position = 18; @symbol_constdef = [filename,311,18,26]; @symbol_type<0> = [String,311,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/system_icon_dark__save.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 312; @position = 18; @symbol_constdef = [compress,312,18,26]; @symbol_type<0> = [String,312,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 313; @position = 18; @symbol_constdef = [dithering,313,18,27]; @symbol_type<0> = [String,313,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 314; @position = 18; @symbol_constdef = [automaticPalette,314,18,34]; @symbol_type<0> = [String,314,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 315; @position = 18; @symbol_constdef = [packingFormat,315,18,31]; @symbol_type<0> = [String,315,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 318; @symbol_moduledef = [system_icon_destructive__hint_button_left_middle,318,15,63]; ]
+        module system_icon_destructive__hint_button_left_middle {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 318; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 319; @position = 18; @symbol_constdef = [exclude,319,18,25]; @symbol_type<0> = [Boolean,319,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 322; @symbol_moduledef = [system_icon_light__search,322,15,40]; ]
+        module system_icon_light__search {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 322; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 323; @position = 18; @symbol_constdef = [filename,323,18,26]; @symbol_type<0> = [String,323,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/system_icon_light__search.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 324; @position = 18; @symbol_constdef = [compress,324,18,26]; @symbol_type<0> = [String,324,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 325; @position = 18; @symbol_constdef = [dithering,325,18,27]; @symbol_type<0> = [String,325,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 326; @position = 18; @symbol_constdef = [automaticPalette,326,18,34]; @symbol_type<0> = [String,326,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 327; @position = 18; @symbol_constdef = [packingFormat,327,18,31]; @symbol_type<0> = [String,327,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 330; @symbol_moduledef = [system_icon_dark__hint_button_left_bottom,330,15,56]; ]
+        module system_icon_dark__hint_button_left_bottom {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 330; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 331; @position = 18; @symbol_constdef = [exclude,331,18,25]; @symbol_type<0> = [Boolean,331,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 334; @symbol_moduledef = [system_icon_positive__hint_button_left_top,334,15,57]; ]
+        module system_icon_positive__hint_button_left_top {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 334; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 335; @position = 18; @symbol_constdef = [exclude,335,18,25]; @symbol_type<0> = [Boolean,335,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 338; @symbol_moduledef = [system_loc__hint_button_right_bottom,338,15,51]; ]
+        module system_loc__hint_button_right_bottom {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 338; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 339; @position = 18; @symbol_constdef = [x,339,18,19]; @symbol_type<0> = [Number,339,23,29]; ]
+            const x as Number = 389;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 340; @position = 18; @symbol_constdef = [y,340,18,19]; @symbol_type<0> = [Number,340,23,29]; ]
+            const y as Number = 325;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 343; @symbol_moduledef = [confirmation_icon_dark__hint_reject,343,15,50]; ]
+        module confirmation_icon_dark__hint_reject {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 343; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 344; @position = 18; @symbol_constdef = [filename,344,18,26]; @symbol_type<0> = [String,344,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/confirmation_icon__hint_reject.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 345; @position = 18; @symbol_constdef = [dithering,345,18,27]; @symbol_type<0> = [String,345,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 346; @position = 18; @symbol_constdef = [packingFormat,346,18,31]; @symbol_type<0> = [String,346,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 349; @symbol_moduledef = [confirmation_color_dark__body,349,15,44]; ]
+        module confirmation_color_dark__body {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 349; ]
+            <init> {
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 351 18 ]
+                symbol [ Graphics %tmp.54 351 31 39 ];
+                %tmp.54 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.55 351 40 57 ];
+                %tmp.55 = getv %tmp.54 :COLOR_TRANSPARENT;
+                putv self :background %tmp.55;
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 350; @position = 18; @symbol_constdef = [color,350,18,23]; @symbol_type<0> = [Number,350,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 351; @position = 18; @symbol_constdef = [background,351,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 354; @symbol_moduledef = [confirmation_icon_light__hint_confirm,354,15,52]; ]
+        module confirmation_icon_light__hint_confirm {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 354; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 355; @position = 18; @symbol_constdef = [filename,355,18,26]; @symbol_type<0> = [String,355,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/confirmation_icon__hint_completion.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 356; @position = 18; @symbol_constdef = [dithering,356,18,27]; @symbol_type<0> = [String,356,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 357; @position = 18; @symbol_constdef = [packingFormat,357,18,31]; @symbol_type<0> = [String,357,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 360; @symbol_moduledef = [prompt_color_dark__title,360,15,39]; ]
+        module prompt_color_dark__title {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 360; ]
+            <init> {
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 362 18 ]
+                symbol [ Graphics %tmp.56 362 31 39 ];
+                %tmp.56 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.57 362 40 57 ];
+                %tmp.57 = getv %tmp.56 :COLOR_TRANSPARENT;
+                putv self :background %tmp.57;
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 361; @position = 18; @symbol_constdef = [color,361,18,23]; @symbol_type<0> = [Number,361,27,33]; ]
+            const color as Number = 0xB3B3B3;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 362; @position = 18; @symbol_constdef = [background,362,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 365; @symbol_moduledef = [system_icon_destructive__cancel,365,15,46]; ]
+        module system_icon_destructive__cancel {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 365; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 366; @position = 18; @symbol_constdef = [filename,366,18,26]; @symbol_type<0> = [String,366,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/system_icon_destructive__cancel.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 367; @position = 18; @symbol_constdef = [dithering,367,18,27]; @symbol_type<0> = [String,367,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 368; @position = 18; @symbol_constdef = [packingFormat,368,18,31]; @symbol_type<0> = [String,368,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 371; @symbol_moduledef = [system_icon_light__hint_button_right_bottom,371,15,58]; ]
+        module system_icon_light__hint_button_right_bottom {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 371; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 372; @position = 18; @symbol_constdef = [filename,372,18,26]; @symbol_type<0> = [String,372,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/system_icon_light__hint_button_right_bottom.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 373; @position = 18; @symbol_constdef = [dithering,373,18,27]; @symbol_type<0> = [String,373,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 376; @symbol_moduledef = [prompt_loc__title,376,15,32]; ]
+        module prompt_loc__title {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 376; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 377; @position = 18; @symbol_constdef = [x,377,18,19]; @symbol_type<0> = [Number,377,23,29]; ]
+            const x as Number = 138;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 378; @position = 18; @symbol_constdef = [y,378,18,19]; @symbol_type<0> = [Number,378,23,29]; ]
+            const y as Number = 20;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 381; @symbol_moduledef = [confirmation_font_enhanced_readability__body,381,15,59]; ]
+        module confirmation_font_enhanced_readability__body {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 381; ]
+            <init> {
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 382 18 ]
+                symbol [ Graphics %tmp.58 382 34 42 ];
+                %tmp.58 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.59 382 43 62 ];
+                %tmp.59 = getv %tmp.58 :TEXT_JUSTIFY_CENTER;
+                symbol [ Graphics %tmp.60 382 63 71 ];
+                %tmp.60 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_VCENTER %tmp.61 382 72 92 ];
+                %tmp.61 = getv %tmp.60 :TEXT_JUSTIFY_VCENTER;
+                %tmp.62 = bitor %tmp.59 %tmp.61;
+                putv self :justification %tmp.62;
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 383 18 ]
+                symbol [ Graphics %tmp.63 383 25 33 ];
+                %tmp.63 = getm $.Toybox.Graphics;
+                symbol [ FONT_SMALL %tmp.64 383 34 44 ];
+                %tmp.64 = getv %tmp.63 :FONT_SMALL;
+                putv self :font %tmp.64;
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 382; @position = 18; @symbol_constdef = [justification,382,18,31]; ]
+            const justification;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 383; @position = 18; @symbol_constdef = [font,383,18,22]; ]
+            const font;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 386; @symbol_moduledef = [prompt_color_light__title,386,15,40]; ]
+        module prompt_color_light__title {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 386; ]
+            <init> {
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 388 18 ]
+                symbol [ Graphics %tmp.65 388 31 39 ];
+                %tmp.65 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.66 388 40 57 ];
+                %tmp.66 = getv %tmp.65 :COLOR_TRANSPARENT;
+                putv self :background %tmp.66;
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 387; @position = 18; @symbol_constdef = [color,387,18,23]; @symbol_type<0> = [Number,387,27,33]; ]
+            const color as Number = 0xB3B3B3;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 388; @position = 18; @symbol_constdef = [background,388,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 391; @symbol_moduledef = [system_icon_dark__hint_button_right_top,391,15,54]; ]
+        module system_icon_dark__hint_button_right_top {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 391; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 392; @position = 18; @symbol_constdef = [filename,392,18,26]; @symbol_type<0> = [String,392,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/system_icon_dark__hint_button_right_top.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 393; @position = 18; @symbol_constdef = [dithering,393,18,27]; @symbol_type<0> = [String,393,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 396; @symbol_moduledef = [system_icon_dark__hint_button_left_middle,396,15,56]; ]
+        module system_icon_dark__hint_button_left_middle {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 396; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 397; @position = 18; @symbol_constdef = [exclude,397,18,25]; @symbol_type<0> = [Boolean,397,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 400; @symbol_moduledef = [confirmation_icon_dark__hint_keep,400,15,48]; ]
+        module confirmation_icon_dark__hint_keep {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 400; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 401; @position = 18; @symbol_constdef = [filename,401,18,26]; @symbol_type<0> = [String,401,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/confirmation_icon__hint_keep.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 402; @position = 18; @symbol_constdef = [dithering,402,18,27]; @symbol_type<0> = [String,402,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 403; @position = 18; @symbol_constdef = [packingFormat,403,18,31]; @symbol_type<0> = [String,403,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 406; @symbol_moduledef = [system_icon_light__cancel,406,15,40]; ]
+        module system_icon_light__cancel {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 406; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 407; @position = 18; @symbol_constdef = [filename,407,18,26]; @symbol_type<0> = [String,407,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/system_icon_light__cancel.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 408; @position = 18; @symbol_constdef = [compress,408,18,26]; @symbol_type<0> = [String,408,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 409; @position = 18; @symbol_constdef = [dithering,409,18,27]; @symbol_type<0> = [String,409,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 410; @position = 18; @symbol_constdef = [automaticPalette,410,18,34]; @symbol_type<0> = [String,410,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 411; @position = 18; @symbol_constdef = [packingFormat,411,18,31]; @symbol_type<0> = [String,411,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 414; @symbol_moduledef = [confirmation_icon_light__hint_reject,414,15,51]; ]
+        module confirmation_icon_light__hint_reject {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 414; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 415; @position = 18; @symbol_constdef = [filename,415,18,26]; @symbol_type<0> = [String,415,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/confirmation_icon__hint_reject.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 416; @position = 18; @symbol_constdef = [dithering,416,18,27]; @symbol_type<0> = [String,416,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 417; @position = 18; @symbol_constdef = [packingFormat,417,18,31]; @symbol_type<0> = [String,417,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 420; @symbol_moduledef = [system_icon_light__about,420,15,39]; ]
+        module system_icon_light__about {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 420; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 421; @position = 18; @symbol_constdef = [filename,421,18,26]; @symbol_type<0> = [String,421,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/system_icon_light__about.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 422; @position = 18; @symbol_constdef = [compress,422,18,26]; @symbol_type<0> = [String,422,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 423; @position = 18; @symbol_constdef = [dithering,423,18,27]; @symbol_type<0> = [String,423,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 424; @position = 18; @symbol_constdef = [automaticPalette,424,18,34]; @symbol_type<0> = [String,424,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 425; @position = 18; @symbol_constdef = [packingFormat,425,18,31]; @symbol_type<0> = [String,425,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 428; @symbol_moduledef = [system_size__toast_icon,428,15,38]; ]
+        module system_size__toast_icon {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 428; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 429; @position = 18; @symbol_constdef = [scaleX,429,18,24]; @symbol_type<0> = [Number,429,28,34]; ]
+            const scaleX as Number = 57;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 430; @position = 18; @symbol_constdef = [scaleY,430,18,24]; @symbol_type<0> = [Number,430,28,34]; ]
+            const scaleY as Number = 57;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 431; @position = 18; @symbol_constdef = [scaleRelativeTo,431,18,33]; @symbol_type<0> = [String,431,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 434; @symbol_moduledef = [system_icon_dark__hint_button_right_middle,434,15,57]; ]
+        module system_icon_dark__hint_button_right_middle {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 434; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 435; @position = 18; @symbol_constdef = [exclude,435,18,25]; @symbol_type<0> = [Boolean,435,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 438; @symbol_moduledef = [confirmation_icon__hint_reject,438,15,45]; ]
+        module confirmation_icon__hint_reject {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 438; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 439; @position = 18; @symbol_constdef = [filename,439,18,26]; @symbol_type<0> = [String,439,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/confirmation_icon__hint_reject.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 440; @position = 18; @symbol_constdef = [dithering,440,18,27]; @symbol_type<0> = [String,440,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 441; @position = 18; @symbol_constdef = [packingFormat,441,18,31]; @symbol_type<0> = [String,441,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 444; @symbol_moduledef = [system_icon_light__hint_action_menu,444,15,50]; ]
+        module system_icon_light__hint_action_menu {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 444; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 445; @position = 18; @symbol_constdef = [exclude,445,18,25]; @symbol_type<0> = [Boolean,445,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 448; @symbol_moduledef = [system_icon_light__hint_button_right_middle,448,15,58]; ]
+        module system_icon_light__hint_button_right_middle {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 448; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 449; @position = 18; @symbol_constdef = [exclude,449,18,25]; @symbol_type<0> = [Boolean,449,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 452; @symbol_moduledef = [system_icon_destructive__hint_button_right_middle,452,15,64]; ]
+        module system_icon_destructive__hint_button_right_middle {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 452; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 453; @position = 18; @symbol_constdef = [exclude,453,18,25]; @symbol_type<0> = [Boolean,453,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 456; @symbol_moduledef = [confirmation_loc__hint_reject,456,15,44]; ]
+        module confirmation_loc__hint_reject {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 456; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 457; @position = 18; @symbol_constdef = [x,457,18,19]; @symbol_type<0> = [Number,457,23,29]; ]
+            const x as Number = 224;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 458; @position = 18; @symbol_constdef = [horizontalJustification,458,18,41]; @symbol_type<0> = [String,458,45,51]; ]
+            const horizontalJustification as String = "center";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 459; @position = 18; @symbol_constdef = [y,459,18,19]; @symbol_type<0> = [Number,459,23,29]; ]
+            const y as Number = 0;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 462; @symbol_moduledef = [confirmation_icon_dark__hint_delete,462,15,50]; ]
+        module confirmation_icon_dark__hint_delete {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 462; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 463; @position = 18; @symbol_constdef = [filename,463,18,26]; @symbol_type<0> = [String,463,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/confirmation_icon__hint_delete.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 464; @position = 18; @symbol_constdef = [dithering,464,18,27]; @symbol_type<0> = [String,464,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 465; @position = 18; @symbol_constdef = [packingFormat,465,18,31]; @symbol_type<0> = [String,465,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 468; @symbol_moduledef = [activity_color_dark__background,468,15,46]; ]
+        module activity_color_dark__background {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 468; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 469; @position = 18; @symbol_constdef = [color,469,18,23]; @symbol_type<0> = [Number,469,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 470; @position = 18; @symbol_constdef = [background,470,18,28]; @symbol_type<0> = [Number,470,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 473; @symbol_moduledef = [system_icon_light__hint_button_left_bottom,473,15,57]; ]
+        module system_icon_light__hint_button_left_bottom {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 473; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 474; @position = 18; @symbol_constdef = [exclude,474,18,25]; @symbol_type<0> = [Boolean,474,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 477; @symbol_moduledef = [system_icon_positive__hint_button_left_middle,477,15,60]; ]
+        module system_icon_positive__hint_button_left_middle {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 477; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 478; @position = 18; @symbol_constdef = [exclude,478,18,25]; @symbol_type<0> = [Boolean,478,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 481; @symbol_moduledef = [system_size__menu_icon,481,15,37]; ]
+        module system_size__menu_icon {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 481; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 482; @position = 18; @symbol_constdef = [scaleX,482,18,24]; @symbol_type<0> = [Number,482,28,34]; ]
+            const scaleX as Number = 55;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 483; @position = 18; @symbol_constdef = [scaleY,483,18,24]; @symbol_type<0> = [Number,483,28,34]; ]
+            const scaleY as Number = 55;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 484; @position = 18; @symbol_constdef = [scaleRelativeTo,484,18,33]; @symbol_type<0> = [String,484,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 487; @symbol_moduledef = [system_icon_destructive__warning,487,15,47]; ]
+        module system_icon_destructive__warning {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 487; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 488; @position = 18; @symbol_constdef = [filename,488,18,26]; @symbol_type<0> = [String,488,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/system_icon_destructive__warning.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 489; @position = 18; @symbol_constdef = [dithering,489,18,27]; @symbol_type<0> = [String,489,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 490; @position = 18; @symbol_constdef = [packingFormat,490,18,31]; @symbol_type<0> = [String,490,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 493; @symbol_moduledef = [system_loc__hint_button_right_middle,493,15,51]; ]
+        module system_loc__hint_button_right_middle {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 493; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 494; @position = 18; @symbol_constdef = [exclude,494,18,25]; @symbol_type<0> = [Boolean,494,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 497; @symbol_moduledef = [system_icon_dark__cancel,497,15,39]; ]
+        module system_icon_dark__cancel {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 497; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 498; @position = 18; @symbol_constdef = [filename,498,18,26]; @symbol_type<0> = [String,498,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/system_icon_dark__cancel.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 499; @position = 18; @symbol_constdef = [compress,499,18,26]; @symbol_type<0> = [String,499,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 500; @position = 18; @symbol_constdef = [dithering,500,18,27]; @symbol_type<0> = [String,500,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 501; @position = 18; @symbol_constdef = [automaticPalette,501,18,34]; @symbol_type<0> = [String,501,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 502; @position = 18; @symbol_constdef = [packingFormat,502,18,31]; @symbol_type<0> = [String,502,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 505; @symbol_moduledef = [prompt_size__body_with_title,505,15,43]; ]
+        module prompt_size__body_with_title {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 505; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 506; @position = 18; @symbol_constdef = [width,506,18,23]; @symbol_type<0> = [Number,506,27,33]; ]
+            const width as Number = 363;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 507; @position = 18; @symbol_constdef = [height,507,18,24]; @symbol_type<0> = [Number,507,28,34]; ]
+            const height as Number = 250;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 510; @symbol_moduledef = [system_loc__hint_button_right_top,510,15,48]; ]
+        module system_loc__hint_button_right_top {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 510; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 511; @position = 18; @symbol_constdef = [x,511,18,19]; @symbol_type<0> = [Number,511,23,29]; ]
+            const x as Number = 389;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 512; @position = 18; @symbol_constdef = [y,512,18,19]; @symbol_type<0> = [Number,512,23,29]; ]
+            const y as Number = 80;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 515; @symbol_moduledef = [system_color_light__text,515,15,39]; ]
+        module system_color_light__text {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 515; ]
+            <init> {
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 517 18 ]
+                symbol [ Graphics %tmp.67 517 31 39 ];
+                %tmp.67 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.68 517 40 57 ];
+                %tmp.68 = getv %tmp.67 :COLOR_TRANSPARENT;
+                putv self :background %tmp.68;
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 516; @position = 18; @symbol_constdef = [color,516,18,23]; @symbol_type<0> = [Number,516,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 517; @position = 18; @symbol_constdef = [background,517,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 520; @symbol_moduledef = [system_icon_light__check,520,15,39]; ]
+        module system_icon_light__check {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 520; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 521; @position = 18; @symbol_constdef = [filename,521,18,26]; @symbol_type<0> = [String,521,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/system_icon_light__check.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 522; @position = 18; @symbol_constdef = [compress,522,18,26]; @symbol_type<0> = [String,522,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 523; @position = 18; @symbol_constdef = [dithering,523,18,27]; @symbol_type<0> = [String,523,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 524; @position = 18; @symbol_constdef = [automaticPalette,524,18,34]; @symbol_type<0> = [String,524,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 525; @position = 18; @symbol_constdef = [packingFormat,525,18,31]; @symbol_type<0> = [String,525,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 528; @symbol_moduledef = [confirmation_input__reject,528,15,41]; ]
+        module confirmation_input__reject {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 528; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 529; @position = 18; @symbol_constdef = [y1,529,18,20]; @symbol_type<0> = [Number,529,24,30]; ]
+            const y1 as Number = 0;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 530; @position = 18; @symbol_constdef = [x1,530,18,20]; @symbol_type<0> = [Number,530,24,30]; ]
+            const x1 as Number = 113;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 531; @position = 18; @symbol_constdef = [y2,531,18,20]; @symbol_type<0> = [Number,531,24,30]; ]
+            const y2 as Number = 88;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 532; @position = 18; @symbol_constdef = [x2,532,18,20]; @symbol_type<0> = [Number,532,24,30]; ]
+            const x2 as Number = 341;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 535; @symbol_moduledef = [system_icon_light__revert,535,15,40]; ]
+        module system_icon_light__revert {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 535; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 536; @position = 18; @symbol_constdef = [filename,536,18,26]; @symbol_type<0> = [String,536,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/system_icon_light__revert.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 537; @position = 18; @symbol_constdef = [compress,537,18,26]; @symbol_type<0> = [String,537,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 538; @position = 18; @symbol_constdef = [dithering,538,18,27]; @symbol_type<0> = [String,538,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 539; @position = 18; @symbol_constdef = [automaticPalette,539,18,34]; @symbol_type<0> = [String,539,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 540; @position = 18; @symbol_constdef = [packingFormat,540,18,31]; @symbol_type<0> = [String,540,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 543; @symbol_moduledef = [system_size__subwindow,543,15,37]; ]
+        module system_size__subwindow {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 543; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 544; @position = 18; @symbol_constdef = [exclude,544,18,25]; @symbol_type<0> = [Boolean,544,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 547; @symbol_moduledef = [system_icon_positive__hint_button_left_bottom,547,15,60]; ]
+        module system_icon_positive__hint_button_left_bottom {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 547; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 548; @position = 18; @symbol_constdef = [exclude,548,18,25]; @symbol_type<0> = [Boolean,548,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 551; @symbol_moduledef = [system_icon_dark__check,551,15,38]; ]
+        module system_icon_dark__check {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 551; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 552; @position = 18; @symbol_constdef = [filename,552,18,26]; @symbol_type<0> = [String,552,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/system_icon_dark__check.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 553; @position = 18; @symbol_constdef = [compress,553,18,26]; @symbol_type<0> = [String,553,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 554; @position = 18; @symbol_constdef = [dithering,554,18,27]; @symbol_type<0> = [String,554,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 555; @position = 18; @symbol_constdef = [automaticPalette,555,18,34]; @symbol_type<0> = [String,555,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 556; @position = 18; @symbol_constdef = [packingFormat,556,18,31]; @symbol_type<0> = [String,556,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 559; @symbol_moduledef = [confirmation_loc__hint_keep,559,15,42]; ]
+        module confirmation_loc__hint_keep {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 559; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 560; @position = 18; @symbol_constdef = [x,560,18,19]; @symbol_type<0> = [Number,560,23,29]; ]
+            const x as Number = 387;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 561; @position = 18; @symbol_constdef = [y,561,18,19]; @symbol_type<0> = [Number,561,23,29]; ]
+            const y as Number = 330;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 564; @symbol_moduledef = [confirmation_loc__hint_delete,564,15,44]; ]
+        module confirmation_loc__hint_delete {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 564; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 565; @position = 18; @symbol_constdef = [x,565,18,19]; @symbol_type<0> = [Number,565,23,29]; ]
+            const x as Number = 389;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 566; @position = 18; @symbol_constdef = [y,566,18,19]; @symbol_type<0> = [Number,566,23,29]; ]
+            const y as Number = 82;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 569; @symbol_moduledef = [system_icon_positive__hint_action_menu,569,15,53]; ]
+        module system_icon_positive__hint_action_menu {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 569; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 570; @position = 18; @symbol_constdef = [exclude,570,18,25]; @symbol_type<0> = [Boolean,570,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 573; @symbol_moduledef = [system_icon_positive__hint_button_right_middle,573,15,61]; ]
+        module system_icon_positive__hint_button_right_middle {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 573; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 574; @position = 18; @symbol_constdef = [exclude,574,18,25]; @symbol_type<0> = [Boolean,574,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 577; @symbol_moduledef = [system_icon_light__hint_button_left_middle,577,15,57]; ]
+        module system_icon_light__hint_button_left_middle {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 577; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 578; @position = 18; @symbol_constdef = [exclude,578,18,25]; @symbol_type<0> = [Boolean,578,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 581; @symbol_moduledef = [system_icon_dark__hint_button_right_bottom,581,15,57]; ]
+        module system_icon_dark__hint_button_right_bottom {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 581; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 582; @position = 18; @symbol_constdef = [filename,582,18,26]; @symbol_type<0> = [String,582,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/system_icon_dark__hint_button_right_bottom.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 583; @position = 18; @symbol_constdef = [dithering,583,18,27]; @symbol_type<0> = [String,583,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 586; @symbol_moduledef = [system_icon_positive__hint_button_right_bottom,586,15,61]; ]
+        module system_icon_positive__hint_button_right_bottom {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 586; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 587; @position = 18; @symbol_constdef = [filename,587,18,26]; @symbol_type<0> = [String,587,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/system_icon_positive__hint_button_right_bottom.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 588; @position = 18; @symbol_constdef = [dithering,588,18,27]; @symbol_type<0> = [String,588,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 591; @symbol_moduledef = [system_icon_dark__revert,591,15,39]; ]
+        module system_icon_dark__revert {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 591; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 592; @position = 18; @symbol_constdef = [filename,592,18,26]; @symbol_type<0> = [String,592,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/system_icon_dark__revert.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 593; @position = 18; @symbol_constdef = [compress,593,18,26]; @symbol_type<0> = [String,593,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 594; @position = 18; @symbol_constdef = [dithering,594,18,27]; @symbol_type<0> = [String,594,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 595; @position = 18; @symbol_constdef = [automaticPalette,595,18,34]; @symbol_type<0> = [String,595,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 596; @position = 18; @symbol_constdef = [packingFormat,596,18,31]; @symbol_type<0> = [String,596,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 599; @symbol_moduledef = [confirmation_icon_light__hint_delete,599,15,51]; ]
+        module confirmation_icon_light__hint_delete {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 599; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 600; @position = 18; @symbol_constdef = [filename,600,18,26]; @symbol_type<0> = [String,600,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/confirmation_icon__hint_delete.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 601; @position = 18; @symbol_constdef = [dithering,601,18,27]; @symbol_type<0> = [String,601,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 602; @position = 18; @symbol_constdef = [packingFormat,602,18,31]; @symbol_type<0> = [String,602,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 605; @symbol_moduledef = [system_icon_dark__question,605,15,41]; ]
+        module system_icon_dark__question {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 605; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 606; @position = 18; @symbol_constdef = [filename,606,18,26]; @symbol_type<0> = [String,606,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/system_icon_dark__question.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 607; @position = 18; @symbol_constdef = [compress,607,18,26]; @symbol_type<0> = [String,607,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 608; @position = 18; @symbol_constdef = [dithering,608,18,27]; @symbol_type<0> = [String,608,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 609; @position = 18; @symbol_constdef = [automaticPalette,609,18,34]; @symbol_type<0> = [String,609,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 610; @position = 18; @symbol_constdef = [packingFormat,610,18,31]; @symbol_type<0> = [String,610,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 613; @symbol_moduledef = [system_icon_light__discard,613,15,41]; ]
+        module system_icon_light__discard {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 613; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 614; @position = 18; @symbol_constdef = [filename,614,18,26]; @symbol_type<0> = [String,614,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/system_icon_light__discard.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 615; @position = 18; @symbol_constdef = [compress,615,18,26]; @symbol_type<0> = [String,615,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 616; @position = 18; @symbol_constdef = [dithering,616,18,27]; @symbol_type<0> = [String,616,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 617; @position = 18; @symbol_constdef = [automaticPalette,617,18,34]; @symbol_type<0> = [String,617,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 618; @position = 18; @symbol_constdef = [packingFormat,618,18,31]; @symbol_type<0> = [String,618,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 621; @symbol_moduledef = [device_info,621,15,26]; ]
+        module device_info {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 621; ]
+            <init> {
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 623 18 ]
+                symbol [ Toybox %tmp.70 623 32 38 ];
+                %tmp.70 = getv ? :Toybox;
+                symbol [ System %tmp.71 623 39 45 ];
+                %tmp.71 = getv %tmp.70 :System;
+                symbol [ SCREEN_SHAPE_RECTANGLE %tmp.72 623 46 68 ];
+                %tmp.72 = getv %tmp.71 :SCREEN_SHAPE_RECTANGLE;
+                putv self :screenShape %tmp.72;
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 622; @position = 18; @symbol_constdef = [screenWidth,622,18,29]; @symbol_type<0> = [Number,622,33,39]; ]
+            const screenWidth as Number = 448;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 623; @position = 18; @symbol_constdef = [screenShape,623,18,29]; ]
+            const screenShape;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 624; @position = 18; @symbol_constdef = [hasNightMode,624,18,30]; @symbol_type<0> = [Boolean,624,34,41]; ]
+            const hasNightMode as Boolean = false;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 625; @position = 18; @symbol_constdef = [hasGpu,625,18,24]; @symbol_type<0> = [Boolean,625,28,35]; ]
+            const hasGpu as Boolean = true;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 626; @position = 18; @symbol_constdef = [screenHeight,626,18,30]; @symbol_type<0> = [Number,626,34,40]; ]
+            const screenHeight as Number = 486;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 627; @position = 18; @symbol_constdef = [hasTouchScreen,627,18,32]; @symbol_type<0> = [Boolean,627,36,43]; ]
+            const hasTouchScreen as Boolean = true;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 628; @position = 18; @symbol_constdef = [hasEnhancedReadabilityMode,628,18,44]; @symbol_type<0> = [Boolean,628,48,55]; ]
+            const hasEnhancedReadabilityMode as Boolean = true;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 631; @symbol_moduledef = [confirmation_icon_dark__hint_confirm,631,15,51]; ]
+        module confirmation_icon_dark__hint_confirm {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 631; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 632; @position = 18; @symbol_constdef = [filename,632,18,26]; @symbol_type<0> = [String,632,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/confirmation_icon__hint_completion.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 633; @position = 18; @symbol_constdef = [dithering,633,18,27]; @symbol_type<0> = [String,633,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 634; @position = 18; @symbol_constdef = [packingFormat,634,18,31]; @symbol_type<0> = [String,634,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 637; @symbol_moduledef = [prompt_font__body_no_title,637,15,41]; ]
+        module prompt_font__body_no_title {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 637; ]
+            <init> {
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 638 18 ]
+                symbol [ Graphics %tmp.73 638 34 42 ];
+                %tmp.73 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.74 638 43 62 ];
+                %tmp.74 = getv %tmp.73 :TEXT_JUSTIFY_CENTER;
+                symbol [ Graphics %tmp.75 638 63 71 ];
+                %tmp.75 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_VCENTER %tmp.76 638 72 92 ];
+                %tmp.76 = getv %tmp.75 :TEXT_JUSTIFY_VCENTER;
+                %tmp.77 = bitor %tmp.74 %tmp.76;
+                putv self :justification %tmp.77;
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 639 18 ]
+                symbol [ Graphics %tmp.78 639 25 33 ];
+                %tmp.78 = getm $.Toybox.Graphics;
+                symbol [ FONT_TINY %tmp.79 639 34 43 ];
+                %tmp.79 = getv %tmp.78 :FONT_TINY;
+                putv self :font %tmp.79;
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 638; @position = 18; @symbol_constdef = [justification,638,18,31]; ]
+            const justification;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 639; @position = 18; @symbol_constdef = [font,639,18,22]; ]
+            const font;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 642; @symbol_moduledef = [prompt_size__title_icon,642,15,38]; ]
+        module prompt_size__title_icon {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 642; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 643; @position = 18; @symbol_constdef = [scaleX,643,18,24]; @symbol_type<0> = [Float,643,28,33]; ]
+            const scaleX as Float = 0.14;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 644; @position = 18; @symbol_constdef = [scaleRelativeTo,644,18,33]; @symbol_type<0> = [String,644,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 647; @symbol_moduledef = [system_icon_dark__warning,647,15,40]; ]
+        module system_icon_dark__warning {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 647; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 648; @position = 18; @symbol_constdef = [filename,648,18,26]; @symbol_type<0> = [String,648,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/system_icon_dark__warning.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 649; @position = 18; @symbol_constdef = [compress,649,18,26]; @symbol_type<0> = [String,649,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 650; @position = 18; @symbol_constdef = [dithering,650,18,27]; @symbol_type<0> = [String,650,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 651; @position = 18; @symbol_constdef = [automaticPalette,651,18,34]; @symbol_type<0> = [String,651,38,44]; ]
+            const automaticPalette as String = "true";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 652; @position = 18; @symbol_constdef = [packingFormat,652,18,31]; @symbol_type<0> = [String,652,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 655; @symbol_moduledef = [prompt_loc__title_icon,655,15,37]; ]
+        module prompt_loc__title_icon {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 655; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 656; @position = 18; @symbol_constdef = [x,656,18,19]; @symbol_type<0> = [Number,656,23,29]; ]
+            const x as Number = 227;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 657; @position = 18; @symbol_constdef = [y,657,18,19]; @symbol_type<0> = [Number,657,23,29]; ]
+            const y as Number = 45;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 658; @position = 18; @symbol_constdef = [horizontalJustification,658,18,41]; @symbol_type<0> = [String,658,45,51]; ]
+            const horizontalJustification as String = "center";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 659; @position = 18; @symbol_constdef = [verticalJustification,659,18,39]; @symbol_type<0> = [String,659,43,49]; ]
+            const verticalJustification as String = "center";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 662; @symbol_moduledef = [prompt_font_enhanced_readability__title,662,15,54]; ]
+        module prompt_font_enhanced_readability__title {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 662; ]
+            <init> {
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 663 18 ]
+                symbol [ Graphics %tmp.80 663 34 42 ];
+                %tmp.80 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.81 663 43 62 ];
+                %tmp.81 = getv %tmp.80 :TEXT_JUSTIFY_CENTER;
+                symbol [ Graphics %tmp.82 663 63 71 ];
+                %tmp.82 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_VCENTER %tmp.83 663 72 92 ];
+                %tmp.83 = getv %tmp.82 :TEXT_JUSTIFY_VCENTER;
+                %tmp.84 = bitor %tmp.81 %tmp.83;
+                putv self :justification %tmp.84;
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 664 18 ]
+                symbol [ Graphics %tmp.85 664 25 33 ];
+                %tmp.85 = getm $.Toybox.Graphics;
+                symbol [ FONT_XTINY %tmp.86 664 34 44 ];
+                %tmp.86 = getv %tmp.85 :FONT_XTINY;
+                putv self :font %tmp.86;
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 663; @position = 18; @symbol_constdef = [justification,663,18,31]; ]
+            const justification;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 664; @position = 18; @symbol_constdef = [font,664,18,22]; ]
+            const font;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 667; @symbol_moduledef = [prompt_color_dark__body,667,15,38]; ]
+        module prompt_color_dark__body {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 667; ]
+            <init> {
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen" 669 18 ]
+                symbol [ Graphics %tmp.87 669 31 39 ];
+                %tmp.87 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.88 669 40 57 ];
+                %tmp.88 = getv %tmp.87 :COLOR_TRANSPARENT;
+                putv self :background %tmp.88;
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 668; @position = 18; @symbol_constdef = [color,668,18,23]; @symbol_type<0> = [Number,668,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 669; @position = 18; @symbol_constdef = [background,669,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 672; @symbol_moduledef = [confirmation_icon__hint_delete,672,15,45]; ]
+        module confirmation_icon__hint_delete {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 672; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 673; @position = 18; @symbol_constdef = [filename,673,18,26]; @symbol_type<0> = [String,673,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/confirmation_icon__hint_delete.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 674; @position = 18; @symbol_constdef = [dithering,674,18,27]; @symbol_type<0> = [String,674,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 675; @position = 18; @symbol_constdef = [packingFormat,675,18,31]; @symbol_type<0> = [String,675,35,41]; ]
+            const packingFormat as String = "png";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 678; @symbol_moduledef = [system_icon_light__hint_button_right_top,678,15,55]; ]
+        module system_icon_light__hint_button_right_top {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 678; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 679; @position = 18; @symbol_constdef = [filename,679,18,26]; @symbol_type<0> = [String,679,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/system_icon_light__hint_button_right_top.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 680; @position = 18; @symbol_constdef = [dithering,680,18,27]; @symbol_type<0> = [String,680,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 683; @symbol_moduledef = [confirmation_size__body,683,15,38]; ]
+        module confirmation_size__body {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 683; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 684; @position = 18; @symbol_constdef = [width,684,18,23]; @symbol_type<0> = [Number,684,27,33]; ]
+            const width as Number = 269;
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 685; @position = 18; @symbol_constdef = [height,685,18,24]; @symbol_type<0> = [Number,685,28,34]; ]
+            const height as Number = 272;
+        }
+        [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 688; @symbol_moduledef = [system_icon_positive__check,688,15,42]; ]
+        module system_icon_positive__check {
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 688; ]
+            <init> {
+            }
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 689; @position = 18; @symbol_constdef = [filename,689,18,26]; @symbol_type<0> = [String,689,30,36]; ]
+            const filename as String = "/Users/nirbejerano/Library/Application Support/Garmin/ConnectIQ/Devices/venux1/system_icon_positive__check.svg";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 690; @position = 18; @symbol_constdef = [dithering,690,18,27]; @symbol_type<0> = [String,690,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 691; @position = 18; @symbol_constdef = [packingFormat,691,18,31]; @symbol_type<0> = [String,691,35,41]; ]
+            const packingFormat as String = "png";
+        }
+    }
+}
+[ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/gen/006-B4603-00/source/Rez.mcgen"; @line = 1; ]
+<init> {
+}

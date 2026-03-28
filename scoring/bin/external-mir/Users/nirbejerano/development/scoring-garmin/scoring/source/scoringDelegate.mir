@@ -1,0 +1,89 @@
+[ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringDelegate.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Lang,1,14,18]; ]
+import Toybox.Lang;
+[ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringDelegate.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [WatchUi,2,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringDelegate.mc"; @line = 5; @symbol_classdef = [scoringDelegate,5,6,21]; @symbol_extends<0> = [WatchUi,5,30,37]; @symbol_extends<1> = [BehaviorDelegate,5,38,54]; ]
+class scoringDelegate extends WatchUi.BehaviorDelegate {
+    [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringDelegate.mc"; @line = 5; ]
+    <init> {
+    }
+    [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringDelegate.mc"; @line = 5; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringDelegate.mc"; @line = 7; @symbol_functiondef = [initialize,7,13,23]; ]
+    function initialize() as Void {
+_Users_nirbejerano_development_scoring_garmin_scoring_source_scoringDelegate_mc_7_26_9_4_start:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringDelegate.mc" 8 8 ]
+        symbol [ BehaviorDelegate %tmp.2 8 8 24 ];
+        %tmp.2 = getv ? :BehaviorDelegate;
+        symbol [ initialize %tmp.3 8 25 35 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+_Users_nirbejerano_development_scoring_garmin_scoring_source_scoringDelegate_mc_7_26_9_4_stop:
+    }
+    [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringDelegate.mc"; @line = 12; @symbol_functiondef = [onTap,12,13,18]; @symbol_param<0> = [clickEvent,12,19,29]; @symbol_param<0>_type<0> = [WatchUi,12,33,40]; @symbol_param<0>_type<1> = [ClickEvent,12,41,51]; @symbol_return<0> = [Boolean,12,56,63]; ]
+    function onTap(clickEvent as WatchUi.ClickEvent) as Boolean {
+_Users_nirbejerano_development_scoring_garmin_scoring_source_scoringDelegate_mc_12_64_15_4_start:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringDelegate.mc" 13 8 ]
+        %tmp.1 = self;
+        symbol [ startGame %tmp.2 13 8 17 ];
+        %tmp.2 = getv function %tmp.1 :startGame;
+        invoke %tmp.1 %tmp.2();
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringDelegate.mc" 14 8 ]
+        %tmp.3 = true;
+        ret %tmp.3;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_scoringDelegate_mc_12_64_15_4_stop:
+    }
+    [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringDelegate.mc"; @line = 18; @symbol_functiondef = [onSelect,18,13,21]; @symbol_return<0> = [Boolean,18,27,34]; ]
+    function onSelect() as Boolean {
+_Users_nirbejerano_development_scoring_garmin_scoring_source_scoringDelegate_mc_18_35_21_4_start:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringDelegate.mc" 19 8 ]
+        %tmp.1 = self;
+        symbol [ startGame %tmp.2 19 8 17 ];
+        %tmp.2 = getv function %tmp.1 :startGame;
+        invoke %tmp.1 %tmp.2();
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringDelegate.mc" 20 8 ]
+        %tmp.3 = true;
+        ret %tmp.3;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_scoringDelegate_mc_18_35_21_4_stop:
+    }
+    [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringDelegate.mc"; @line = 23; @symbol_functiondef = [startGame,23,20,29]; ]
+    protected
+    function startGame() as Void {
+_Users_nirbejerano_development_scoring_garmin_scoring_source_scoringDelegate_mc_23_40_26_4_start:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringDelegate.mc" 24 8 ]
+        [ "_Users_nirbejerano_development_scoring_garmin_scoring_source_scoringDelegate_mc_23_40_26_4_start" "_Users_nirbejerano_development_scoring_garmin_scoring_source_scoringDelegate_mc_23_40_26_4_stop" ]
+        %game.1 = local;
+        symbol [ game %game.1 24 12 16 ];
+        symbol [ PadelGame %tmp.4 24 23 32 ];
+        %tmp.4 = getv ? :PadelGame;
+        %tmp.1 = newc %tmp.4 ();
+        lputv %game.1 %tmp.1;
+        symbol [ game %game.1 24 12 16 ];
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringDelegate.mc" 25 8 ]
+        symbol [ WatchUi %tmp.5 25 8 15 ];
+        %tmp.5 = getm $.Toybox.WatchUi;
+        symbol [ pushView %tmp.6 25 16 24 ];
+        %tmp.6 = getv function %tmp.5 :pushView;
+        symbol [ GameView %tmp.10 25 29 37 ];
+        %tmp.10 = getv ? :GameView;
+        %tmp.11 = lgetv %game.1;
+        symbol [ game %tmp.11 25 38 42 ];
+        %tmp.7 = newc %tmp.10 (%tmp.11);
+        symbol [ GameDelegate %tmp.15 25 49 61 ];
+        %tmp.15 = getv ? :GameDelegate;
+        %tmp.16 = lgetv %game.1;
+        symbol [ game %tmp.16 25 62 66 ];
+        %tmp.12 = newc %tmp.15 (%tmp.16);
+        symbol [ WatchUi %tmp.17 25 69 76 ];
+        %tmp.17 = getm $.Toybox.WatchUi;
+        symbol [ SLIDE_LEFT %tmp.18 25 77 87 ];
+        %tmp.18 = getv %tmp.17 :SLIDE_LEFT;
+        invoke %tmp.5 %tmp.6(%tmp.7, %tmp.12, %tmp.18);
+_Users_nirbejerano_development_scoring_garmin_scoring_source_scoringDelegate_mc_23_40_26_4_stop:
+    }
+}
+[ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringDelegate.mc"; @line = 1; ]
+<init> {
+}

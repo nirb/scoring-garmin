@@ -1,0 +1,1041 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+    <manifest filename="/Users/nirbejerano/development/scoring-garmin/scoring/manifest.xml"/>
+    <pcToLineNum>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringDelegate.mc" id="1" lineNum="5" parent="globals/scoringDelegate" pc="268435460" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringApp.mc" id="2" lineNum="26" parent="globals" pc="268435472" symbol="getApp"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringApp.mc" id="2" lineNum="27" parent="globals" pc="268435482" symbol="getApp"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="3" lineNum="9" parent="globals/EndMatchMenuDelegate" pc="268435493" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/bin/gen/006-B4603-00/source/Rez.mcgen" id="4" lineNum="7" parent="globals/Rez" pc="268435505" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringMenuDelegate.mc" id="5" lineNum="5" parent="globals/scoringMenuDelegate" pc="268435525" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="6" lineNum="11" parent="globals/GameDelegate" pc="268435537" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringView.mc" id="7" lineNum="5" parent="globals/scoringView" pc="268435549" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" id="8" lineNum="6" parent="globals/SummaryDelegate" pc="268435561" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringApp.mc" id="9" lineNum="5" parent="globals/scoringApp" pc="268435573" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="10" lineNum="9" parent="globals/SummaryView" pc="268435585" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="11" lineNum="39" parent="globals/PostMatchMenuDelegate" pc="268435597" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="12" lineNum="8" parent="globals/GameView" pc="268435609" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringDelegate.mc" id="13" lineNum="7" parent="globals/scoringDelegate" pc="268435621" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringDelegate.mc" id="13" lineNum="8" parent="globals/scoringDelegate" pc="268435623" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringDelegate.mc" id="14" lineNum="12" parent="globals/scoringDelegate" pc="268435636" symbol="onTap"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringDelegate.mc" id="14" lineNum="13" parent="globals/scoringDelegate" pc="268435638" symbol="onTap"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringDelegate.mc" id="14" lineNum="14" parent="globals/scoringDelegate" pc="268435645" symbol="onTap"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringDelegate.mc" id="15" lineNum="23" parent="globals/scoringDelegate" pc="268435647" symbol="startGame"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringDelegate.mc" id="15" lineNum="24" parent="globals/scoringDelegate" pc="268435650" symbol="startGame"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringDelegate.mc" id="15" lineNum="25" parent="globals/scoringDelegate" pc="268435670" symbol="startGame"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringDelegate.mc" id="16" lineNum="18" parent="globals/scoringDelegate" pc="268435726" symbol="onSelect"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringDelegate.mc" id="16" lineNum="19" parent="globals/scoringDelegate" pc="268435728" symbol="onSelect"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringDelegate.mc" id="16" lineNum="20" parent="globals/scoringDelegate" pc="268435735" symbol="onSelect"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="17" lineNum="33" parent="globals/EndMatchMenuDelegate" pc="268435737" symbol="onBack"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="17" lineNum="34" parent="globals/EndMatchMenuDelegate" pc="268435739" symbol="onBack"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="18" lineNum="12" parent="globals/EndMatchMenuDelegate" pc="268435755" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="18" lineNum="13" parent="globals/EndMatchMenuDelegate" pc="268435757" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="18" lineNum="14" parent="globals/EndMatchMenuDelegate" pc="268435769" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="19" lineNum="17" parent="globals/EndMatchMenuDelegate" pc="268435779" symbol="onSelect"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="19" lineNum="18" parent="globals/EndMatchMenuDelegate" pc="268435782" symbol="onSelect"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="19" lineNum="19" parent="globals/EndMatchMenuDelegate" pc="268435791" symbol="onSelect"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="19" lineNum="20" parent="globals/EndMatchMenuDelegate" pc="268435802" symbol="onSelect"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="19" lineNum="22" parent="globals/EndMatchMenuDelegate" pc="268435814" symbol="onSelect"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="19" lineNum="23" parent="globals/EndMatchMenuDelegate" pc="268435829" symbol="onSelect"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="19" lineNum="24" parent="globals/EndMatchMenuDelegate" pc="268435869" symbol="onSelect"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="19" lineNum="25" parent="globals/EndMatchMenuDelegate" pc="268435914" symbol="onSelect"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="19" lineNum="26" parent="globals/EndMatchMenuDelegate" pc="268435959" symbol="onSelect"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="19" lineNum="29" parent="globals/EndMatchMenuDelegate" pc="268436002" symbol="onSelect"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringMenuDelegate.mc" id="20" lineNum="11" parent="globals/scoringMenuDelegate" pc="268436018" symbol="onMenuItem"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringMenuDelegate.mc" id="20" lineNum="12" parent="globals/scoringMenuDelegate" pc="268436020" symbol="onMenuItem"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringMenuDelegate.mc" id="20" lineNum="13" parent="globals/scoringMenuDelegate" pc="268436031" symbol="onMenuItem"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringMenuDelegate.mc" id="20" lineNum="14" parent="globals/scoringMenuDelegate" pc="268436052" symbol="onMenuItem"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringMenuDelegate.mc" id="20" lineNum="15" parent="globals/scoringMenuDelegate" pc="268436063" symbol="onMenuItem"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringMenuDelegate.mc" id="21" lineNum="7" parent="globals/scoringMenuDelegate" pc="268436085" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringMenuDelegate.mc" id="21" lineNum="8" parent="globals/scoringMenuDelegate" pc="268436087" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="22" lineNum="32" parent="globals/GameDelegate" pc="268436100" symbol="onTapTimeout"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="22" lineNum="33" parent="globals/GameDelegate" pc="268436103" symbol="onTapTimeout"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="22" lineNum="34" parent="globals/GameDelegate" pc="268436110" symbol="onTapTimeout"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="22" lineNum="35" parent="globals/GameDelegate" pc="268436118" symbol="onTapTimeout"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="22" lineNum="37" parent="globals/GameDelegate" pc="268436145" symbol="onTapTimeout"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="22" lineNum="38" parent="globals/GameDelegate" pc="268436153" symbol="onTapTimeout"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="22" lineNum="39" parent="globals/GameDelegate" pc="268436172" symbol="onTapTimeout"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="22" lineNum="40" parent="globals/GameDelegate" pc="268436180" symbol="onTapTimeout"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="22" lineNum="41" parent="globals/GameDelegate" pc="268436199" symbol="onTapTimeout"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="22" lineNum="42" parent="globals/GameDelegate" pc="268436207" symbol="onTapTimeout"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="22" lineNum="44" parent="globals/GameDelegate" pc="268436222" symbol="onTapTimeout"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="23" lineNum="67" parent="globals/GameDelegate" pc="268436234" symbol="showEndConfirmation"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="23" lineNum="68" parent="globals/GameDelegate" pc="268436237" symbol="showEndConfirmation"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="23" lineNum="69" parent="globals/GameDelegate" pc="268436277" symbol="showEndConfirmation"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="23" lineNum="70" parent="globals/GameDelegate" pc="268436322" symbol="showEndConfirmation"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="23" lineNum="71" parent="globals/GameDelegate" pc="268436367" symbol="showEndConfirmation"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="24" lineNum="58" parent="globals/GameDelegate" pc="268436408" symbol="onSwipe"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="24" lineNum="59" parent="globals/GameDelegate" pc="268436411" symbol="onSwipe"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="24" lineNum="60" parent="globals/GameDelegate" pc="268436420" symbol="onSwipe"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="24" lineNum="61" parent="globals/GameDelegate" pc="268436428" symbol="onSwipe"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="24" lineNum="62" parent="globals/GameDelegate" pc="268436435" symbol="onSwipe"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="24" lineNum="64" parent="globals/GameDelegate" pc="268436440" symbol="onSwipe"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="25" lineNum="16" parent="globals/GameDelegate" pc="268436442" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="25" lineNum="17" parent="globals/GameDelegate" pc="268436444" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="25" lineNum="18" parent="globals/GameDelegate" pc="268436456" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="25" lineNum="19" parent="globals/GameDelegate" pc="268436465" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="26" lineNum="23" parent="globals/GameDelegate" pc="268436495" symbol="onTap"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="26" lineNum="24" parent="globals/GameDelegate" pc="268436497" symbol="onTap"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="26" lineNum="25" parent="globals/GameDelegate" pc="268436512" symbol="onTap"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="26" lineNum="26" parent="globals/GameDelegate" pc="268436536" symbol="onTap"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="26" lineNum="27" parent="globals/GameDelegate" pc="268436548" symbol="onTap"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="26" lineNum="28" parent="globals/GameDelegate" pc="268436579" symbol="onTap"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="27" lineNum="48" parent="globals/GameDelegate" pc="268436581" symbol="onKey"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="27" lineNum="49" parent="globals/GameDelegate" pc="268436584" symbol="onKey"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="27" lineNum="50" parent="globals/GameDelegate" pc="268436593" symbol="onKey"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="27" lineNum="51" parent="globals/GameDelegate" pc="268436601" symbol="onKey"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="27" lineNum="52" parent="globals/GameDelegate" pc="268436608" symbol="onKey"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameDelegate.mc" id="27" lineNum="54" parent="globals/GameDelegate" pc="268436613" symbol="onKey"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringView.mc" id="29" lineNum="7" parent="globals/scoringView" pc="268436615" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringView.mc" id="29" lineNum="8" parent="globals/scoringView" pc="268436617" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringView.mc" id="31" lineNum="14" parent="globals/scoringView" pc="268436630" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringView.mc" id="31" lineNum="15" parent="globals/scoringView" pc="268436633" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringView.mc" id="31" lineNum="16" parent="globals/scoringView" pc="268436645" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringView.mc" id="31" lineNum="18" parent="globals/scoringView" pc="268436653" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringView.mc" id="31" lineNum="19" parent="globals/scoringView" pc="268436662" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringView.mc" id="31" lineNum="20" parent="globals/scoringView" pc="268436671" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringView.mc" id="31" lineNum="21" parent="globals/scoringView" pc="268436678" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringView.mc" id="31" lineNum="24" parent="globals/scoringView" pc="268436685" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringView.mc" id="31" lineNum="25" parent="globals/scoringView" pc="268436702" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringView.mc" id="31" lineNum="28" parent="globals/scoringView" pc="268436728" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringView.mc" id="31" lineNum="29" parent="globals/scoringView" pc="268436745" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringView.mc" id="31" lineNum="32" parent="globals/scoringView" pc="268436768" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringView.mc" id="31" lineNum="33" parent="globals/scoringView" pc="268436784" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" id="32" lineNum="13" parent="globals/SummaryDelegate" pc="268436811" symbol="onSwipe"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" id="32" lineNum="14" parent="globals/SummaryDelegate" pc="268436814" symbol="onSwipe"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" id="32" lineNum="15" parent="globals/SummaryDelegate" pc="268436823" symbol="onSwipe"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" id="32" lineNum="16" parent="globals/SummaryDelegate" pc="268436835" symbol="onSwipe"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" id="32" lineNum="17" parent="globals/SummaryDelegate" pc="268436848" symbol="onSwipe"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" id="32" lineNum="18" parent="globals/SummaryDelegate" pc="268436854" symbol="onSwipe"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" id="32" lineNum="19" parent="globals/SummaryDelegate" pc="268436861" symbol="onSwipe"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" id="32" lineNum="20" parent="globals/SummaryDelegate" pc="268436869" symbol="onSwipe"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" id="32" lineNum="21" parent="globals/SummaryDelegate" pc="268436874" symbol="onSwipe"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" id="32" lineNum="22" parent="globals/SummaryDelegate" pc="268436882" symbol="onSwipe"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" id="32" lineNum="23" parent="globals/SummaryDelegate" pc="268436890" symbol="onSwipe"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" id="32" lineNum="26" parent="globals/SummaryDelegate" pc="268436898" symbol="onSwipe"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" id="32" lineNum="27" parent="globals/SummaryDelegate" pc="268436906" symbol="onSwipe"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" id="32" lineNum="28" parent="globals/SummaryDelegate" pc="268436921" symbol="onSwipe"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" id="32" lineNum="30" parent="globals/SummaryDelegate" pc="268436926" symbol="onSwipe"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" id="33" lineNum="8" parent="globals/SummaryDelegate" pc="268436928" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" id="33" lineNum="9" parent="globals/SummaryDelegate" pc="268436930" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" id="34" lineNum="34" parent="globals/SummaryDelegate" pc="268436943" symbol="onKey"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" id="34" lineNum="35" parent="globals/SummaryDelegate" pc="268436946" symbol="onKey"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" id="34" lineNum="36" parent="globals/SummaryDelegate" pc="268436955" symbol="onKey"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" id="34" lineNum="37" parent="globals/SummaryDelegate" pc="268436963" symbol="onKey"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" id="34" lineNum="38" parent="globals/SummaryDelegate" pc="268436978" symbol="onKey"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" id="34" lineNum="40" parent="globals/SummaryDelegate" pc="268436983" symbol="onKey"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringApp.mc" id="35" lineNum="12" parent="globals/scoringApp" pc="268436985" symbol="onStart"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringApp.mc" id="36" lineNum="20" parent="globals/scoringApp" pc="268436988" symbol="getInitialView"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringApp.mc" id="36" lineNum="21" parent="globals/scoringApp" pc="268436990" symbol="getInitialView"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringApp.mc" id="37" lineNum="7" parent="globals/scoringApp" pc="268437037" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringApp.mc" id="37" lineNum="8" parent="globals/scoringApp" pc="268437039" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/scoringApp.mc" id="38" lineNum="16" parent="globals/scoringApp" pc="268437052" symbol="onStop"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="39" lineNum="110" parent="globals/SummaryView" pc="268437055" symbol="scrollDown"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="39" lineNum="111" parent="globals/SummaryView" pc="268437057" symbol="scrollDown"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="39" lineNum="112" parent="globals/SummaryView" pc="268437072" symbol="scrollDown"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="40" lineNum="13" parent="globals/SummaryView" pc="268437084" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="40" lineNum="14" parent="globals/SummaryView" pc="268437086" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="40" lineNum="15" parent="globals/SummaryView" pc="268437098" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="18" parent="globals/SummaryView" pc="268437108" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="19" parent="globals/SummaryView" pc="268437111" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="20" parent="globals/SummaryView" pc="268437123" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="22" parent="globals/SummaryView" pc="268437131" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="23" parent="globals/SummaryView" pc="268437140" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="24" parent="globals/SummaryView" pc="268437149" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="25" parent="globals/SummaryView" pc="268437156" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="28" parent="globals/SummaryView" pc="268437166" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="29" parent="globals/SummaryView" pc="268437183" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="30" parent="globals/SummaryView" pc="268437206" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="33" parent="globals/SummaryView" pc="268437213" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="34" parent="globals/SummaryView" pc="268437230" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="35" parent="globals/SummaryView" pc="268437262" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="36" parent="globals/SummaryView" pc="268437282" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="39" parent="globals/SummaryView" pc="268437289" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="40" parent="globals/SummaryView" pc="268437305" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="41" parent="globals/SummaryView" pc="268437321" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="42" parent="globals/SummaryView" pc="268437347" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="43" parent="globals/SummaryView" pc="268437363" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="44" parent="globals/SummaryView" pc="268437380" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="46" parent="globals/SummaryView" pc="268437406" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="49" parent="globals/SummaryView" pc="268437413" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="50" parent="globals/SummaryView" pc="268437429" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="51" parent="globals/SummaryView" pc="268437453" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="54" parent="globals/SummaryView" pc="268437460" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="55" parent="globals/SummaryView" pc="268437472" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="56" parent="globals/SummaryView" pc="268437483" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="57" parent="globals/SummaryView" pc="268437500" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="58" parent="globals/SummaryView" pc="268437563" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="59" parent="globals/SummaryView" pc="268437583" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="62" parent="globals/SummaryView" pc="268437590" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="63" parent="globals/SummaryView" pc="268437605" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="64" parent="globals/SummaryView" pc="268437622" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="65" parent="globals/SummaryView" pc="268437660" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="68" parent="globals/SummaryView" pc="268437667" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="69" parent="globals/SummaryView" pc="268437670" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="70" parent="globals/SummaryView" pc="268437695" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="71" parent="globals/SummaryView" pc="268437710" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="72" parent="globals/SummaryView" pc="268437720" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="73" parent="globals/SummaryView" pc="268437728" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="74" parent="globals/SummaryView" pc="268437735" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="75" parent="globals/SummaryView" pc="268437745" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="76" parent="globals/SummaryView" pc="268437755" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="77" parent="globals/SummaryView" pc="268437765" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="79" parent="globals/SummaryView" pc="268437775" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="80" parent="globals/SummaryView" pc="268437783" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="82" parent="globals/SummaryView" pc="268437802" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="85" parent="globals/SummaryView" pc="268437819" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="86" parent="globals/SummaryView" pc="268437875" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="87" parent="globals/SummaryView" pc="268437894" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="90" parent="globals/SummaryView" pc="268437914" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="94" parent="globals/SummaryView" pc="268437931" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="95" parent="globals/SummaryView" pc="268437947" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="96" parent="globals/SummaryView" pc="268437971" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="99" parent="globals/SummaryView" pc="268437978" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="100" parent="globals/SummaryView" pc="268437994" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="41" lineNum="101" parent="globals/SummaryView" pc="268438016" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="42" lineNum="104" parent="globals/SummaryView" pc="268438042" symbol="scrollUp"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="42" lineNum="105" parent="globals/SummaryView" pc="268438044" symbol="scrollUp"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="42" lineNum="106" parent="globals/SummaryView" pc="268438059" symbol="scrollUp"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="42" lineNum="106" parent="globals/SummaryView" pc="268438069" symbol="scrollUp"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryView.mc" id="42" lineNum="107" parent="globals/SummaryView" pc="268438080" symbol="scrollUp"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="43" lineNum="72" parent="globals/PadelGame" pc="268438092" symbol="restoreState"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="43" lineNum="73" parent="globals/PadelGame" pc="268438095" symbol="restoreState"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="43" lineNum="74" parent="globals/PadelGame" pc="268438110" symbol="restoreState"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="43" lineNum="75" parent="globals/PadelGame" pc="268438125" symbol="restoreState"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="43" lineNum="76" parent="globals/PadelGame" pc="268438140" symbol="restoreState"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="43" lineNum="77" parent="globals/PadelGame" pc="268438156" symbol="restoreState"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="43" lineNum="78" parent="globals/PadelGame" pc="268438172" symbol="restoreState"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="43" lineNum="79" parent="globals/PadelGame" pc="268438187" symbol="restoreState"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="43" lineNum="80" parent="globals/PadelGame" pc="268438203" symbol="restoreState"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="43" lineNum="81" parent="globals/PadelGame" pc="268438219" symbol="restoreState"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="43" lineNum="82" parent="globals/PadelGame" pc="268438234" symbol="restoreState"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="43" lineNum="83" parent="globals/PadelGame" pc="268438249" symbol="restoreState"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="43" lineNum="84" parent="globals/PadelGame" pc="268438264" symbol="restoreState"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="43" lineNum="85" parent="globals/PadelGame" pc="268438279" symbol="restoreState"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="43" lineNum="86" parent="globals/PadelGame" pc="268438294" symbol="restoreState"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="43" lineNum="87" parent="globals/PadelGame" pc="268438310" symbol="restoreState"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="43" lineNum="89" parent="globals/PadelGame" pc="268438326" symbol="restoreState"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="43" lineNum="90" parent="globals/PadelGame" pc="268438336" symbol="restoreState"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="43" lineNum="91" parent="globals/PadelGame" pc="268438353" symbol="restoreState"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="43" lineNum="94" parent="globals/PadelGame" pc="268438391" symbol="restoreState"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="43" lineNum="95" parent="globals/PadelGame" pc="268438408" symbol="restoreState"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="43" lineNum="96" parent="globals/PadelGame" pc="268438425" symbol="restoreState"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="44" lineNum="315" parent="globals/PadelGame" pc="268438434" symbol="getTheirSetsWon"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="44" lineNum="316" parent="globals/PadelGame" pc="268438437" symbol="getTheirSetsWon"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="44" lineNum="317" parent="globals/PadelGame" pc="268438440" symbol="getTheirSetsWon"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="44" lineNum="318" parent="globals/PadelGame" pc="268438454" symbol="getTheirSetsWon"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="44" lineNum="318" parent="globals/PadelGame" pc="268438474" symbol="getTheirSetsWon"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="44" lineNum="320" parent="globals/PadelGame" pc="268438494" symbol="getTheirSetsWon"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="45" lineNum="57" parent="globals/PadelGame" pc="268438497" symbol="saveState"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="45" lineNum="58" parent="globals/PadelGame" pc="268438499" symbol="saveState"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="46" lineNum="112" parent="globals/PadelGame" pc="268438711" symbol="scoreNormalPoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="46" lineNum="113" parent="globals/PadelGame" pc="268438713" symbol="scoreNormalPoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="46" lineNum="114" parent="globals/PadelGame" pc="268438721" symbol="scoreNormalPoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="46" lineNum="116" parent="globals/PadelGame" pc="268438743" symbol="scoreNormalPoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="46" lineNum="118" parent="globals/PadelGame" pc="268438754" symbol="scoreNormalPoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="46" lineNum="119" parent="globals/PadelGame" pc="268438768" symbol="scoreNormalPoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="46" lineNum="121" parent="globals/PadelGame" pc="268438779" symbol="scoreNormalPoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="46" lineNum="124" parent="globals/PadelGame" pc="268438791" symbol="scoreNormalPoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="46" lineNum="126" parent="globals/PadelGame" pc="268438803" symbol="scoreNormalPoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="46" lineNum="128" parent="globals/PadelGame" pc="268438814" symbol="scoreNormalPoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="46" lineNum="130" parent="globals/PadelGame" pc="268438828" symbol="scoreNormalPoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="46" lineNum="133" parent="globals/PadelGame" pc="268438846" symbol="scoreNormalPoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="46" lineNum="134" parent="globals/PadelGame" pc="268438868" symbol="scoreNormalPoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="46" lineNum="135" parent="globals/PadelGame" pc="268438879" symbol="scoreNormalPoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="46" lineNum="136" parent="globals/PadelGame" pc="268438893" symbol="scoreNormalPoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="46" lineNum="137" parent="globals/PadelGame" pc="268438904" symbol="scoreNormalPoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="46" lineNum="139" parent="globals/PadelGame" pc="268438916" symbol="scoreNormalPoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="46" lineNum="141" parent="globals/PadelGame" pc="268438928" symbol="scoreNormalPoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="46" lineNum="142" parent="globals/PadelGame" pc="268438939" symbol="scoreNormalPoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="46" lineNum="144" parent="globals/PadelGame" pc="268438953" symbol="scoreNormalPoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="47" lineNum="102" parent="globals/PadelGame" pc="268438969" symbol="scorePoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="47" lineNum="103" parent="globals/PadelGame" pc="268438971" symbol="scorePoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="47" lineNum="103" parent="globals/PadelGame" pc="268438979" symbol="scorePoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="47" lineNum="104" parent="globals/PadelGame" pc="268438983" symbol="scorePoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="47" lineNum="105" parent="globals/PadelGame" pc="268439003" symbol="scorePoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="47" lineNum="106" parent="globals/PadelGame" pc="268439011" symbol="scorePoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="47" lineNum="108" parent="globals/PadelGame" pc="268439025" symbol="scorePoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="48" lineNum="159" parent="globals/PadelGame" pc="268439037" symbol="winGame"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="48" lineNum="161" parent="globals/PadelGame" pc="268439040" symbol="winGame"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="48" lineNum="162" parent="globals/PadelGame" pc="268439043" symbol="winGame"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="48" lineNum="163" parent="globals/PadelGame" pc="268439052" symbol="winGame"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="48" lineNum="164" parent="globals/PadelGame" pc="268439077" symbol="winGame"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="48" lineNum="167" parent="globals/PadelGame" pc="268439089" symbol="winGame"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="48" lineNum="168" parent="globals/PadelGame" pc="268439097" symbol="winGame"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="48" lineNum="170" parent="globals/PadelGame" pc="268439125" symbol="winGame"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="48" lineNum="172" parent="globals/PadelGame" pc="268439150" symbol="winGame"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="48" lineNum="173" parent="globals/PadelGame" pc="268439158" symbol="winGame"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="48" lineNum="176" parent="globals/PadelGame" pc="268439166" symbol="winGame"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="48" lineNum="185" parent="globals/PadelGame" pc="268439246" symbol="winGame"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="48" lineNum="187" parent="globals/PadelGame" pc="268439263" symbol="winGame"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="48" lineNum="188" parent="globals/PadelGame" pc="268439276" symbol="winGame"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="48" lineNum="190" parent="globals/PadelGame" pc="268439289" symbol="winGame"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="48" lineNum="191" parent="globals/PadelGame" pc="268439308" symbol="winGame"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="48" lineNum="192" parent="globals/PadelGame" pc="268439322" symbol="winGame"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="48" lineNum="193" parent="globals/PadelGame" pc="268439341" symbol="winGame"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="48" lineNum="194" parent="globals/PadelGame" pc="268439355" symbol="winGame"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="48" lineNum="195" parent="globals/PadelGame" pc="268439371" symbol="winGame"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="48" lineNum="197" parent="globals/PadelGame" pc="268439382" symbol="winGame"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="49" lineNum="232" parent="globals/PadelGame" pc="268439391" symbol="undo"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="49" lineNum="233" parent="globals/PadelGame" pc="268439393" symbol="undo"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="49" lineNum="234" parent="globals/PadelGame" pc="268439409" symbol="undo"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="49" lineNum="235" parent="globals/PadelGame" pc="268439438" symbol="undo"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="49" lineNum="236" parent="globals/PadelGame" pc="268439473" symbol="undo"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="49" lineNum="238" parent="globals/PadelGame" pc="268439478" symbol="undo"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="50" lineNum="244" parent="globals/PadelGame" pc="268439480" symbol="getPointStr"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="50" lineNum="245" parent="globals/PadelGame" pc="268439482" symbol="getPointStr"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="50" lineNum="245" parent="globals/PadelGame" pc="268439490" symbol="getPointStr"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="50" lineNum="246" parent="globals/PadelGame" pc="268439501" symbol="getPointStr"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="50" lineNum="246" parent="globals/PadelGame" pc="268439508" symbol="getPointStr"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="50" lineNum="247" parent="globals/PadelGame" pc="268439517" symbol="getPointStr"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="50" lineNum="247" parent="globals/PadelGame" pc="268439525" symbol="getPointStr"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="50" lineNum="248" parent="globals/PadelGame" pc="268439534" symbol="getPointStr"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="50" lineNum="248" parent="globals/PadelGame" pc="268439542" symbol="getPointStr"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="50" lineNum="249" parent="globals/PadelGame" pc="268439551" symbol="getPointStr"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="50" lineNum="249" parent="globals/PadelGame" pc="268439559" symbol="getPointStr"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="50" lineNum="250" parent="globals/PadelGame" pc="268439568" symbol="getPointStr"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="50" lineNum="250" parent="globals/PadelGame" pc="268439576" symbol="getPointStr"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="50" lineNum="251" parent="globals/PadelGame" pc="268439585" symbol="getPointStr"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="51" lineNum="307" parent="globals/PadelGame" pc="268439593" symbol="getMySetsWon"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="51" lineNum="308" parent="globals/PadelGame" pc="268439596" symbol="getMySetsWon"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="51" lineNum="309" parent="globals/PadelGame" pc="268439599" symbol="getMySetsWon"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="51" lineNum="310" parent="globals/PadelGame" pc="268439613" symbol="getMySetsWon"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="51" lineNum="310" parent="globals/PadelGame" pc="268439633" symbol="getMySetsWon"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="51" lineNum="312" parent="globals/PadelGame" pc="268439653" symbol="getMySetsWon"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="52" lineNum="258" parent="globals/PadelGame" pc="268439656" symbol="getElapsedTime"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="52" lineNum="259" parent="globals/PadelGame" pc="268439659" symbol="getElapsedTime"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="52" lineNum="259" parent="globals/PadelGame" pc="268439668" symbol="getElapsedTime"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="52" lineNum="260" parent="globals/PadelGame" pc="268439677" symbol="getElapsedTime"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="52" lineNum="261" parent="globals/PadelGame" pc="268439706" symbol="getElapsedTime"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="52" lineNum="262" parent="globals/PadelGame" pc="268439722" symbol="getElapsedTime"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="52" lineNum="263" parent="globals/PadelGame" pc="268439731" symbol="getElapsedTime"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="52" lineNum="264" parent="globals/PadelGame" pc="268439738" symbol="getElapsedTime"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="52" lineNum="265" parent="globals/PadelGame" pc="268439745" symbol="getElapsedTime"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="53" lineNum="268" parent="globals/PadelGame" pc="268439801" symbol="getTotalSeconds"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="53" lineNum="269" parent="globals/PadelGame" pc="268439804" symbol="getTotalSeconds"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="53" lineNum="269" parent="globals/PadelGame" pc="268439813" symbol="getTotalSeconds"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="53" lineNum="270" parent="globals/PadelGame" pc="268439818" symbol="getTotalSeconds"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="53" lineNum="271" parent="globals/PadelGame" pc="268439847" symbol="getTotalSeconds"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="53" lineNum="272" parent="globals/PadelGame" pc="268439863" symbol="getTotalSeconds"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="54" lineNum="201" parent="globals/PadelGame" pc="268439871" symbol="winSet"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="54" lineNum="202" parent="globals/PadelGame" pc="268439874" symbol="winSet"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="54" lineNum="205" parent="globals/PadelGame" pc="268439882" symbol="winSet"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="54" lineNum="206" parent="globals/PadelGame" pc="268439891" symbol="winSet"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="54" lineNum="207" parent="globals/PadelGame" pc="268439916" symbol="winSet"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="54" lineNum="209" parent="globals/PadelGame" pc="268439937" symbol="winSet"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="54" lineNum="212" parent="globals/PadelGame" pc="268439954" symbol="winSet"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="54" lineNum="213" parent="globals/PadelGame" pc="268439957" symbol="winSet"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="54" lineNum="214" parent="globals/PadelGame" pc="268439960" symbol="winSet"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="54" lineNum="215" parent="globals/PadelGame" pc="268439974" symbol="winSet"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="54" lineNum="216" parent="globals/PadelGame" pc="268439994" symbol="winSet"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="54" lineNum="217" parent="globals/PadelGame" pc="268440004" symbol="winSet"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="54" lineNum="218" parent="globals/PadelGame" pc="268440024" symbol="winSet"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="54" lineNum="221" parent="globals/PadelGame" pc="268440044" symbol="winSet"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="54" lineNum="222" parent="globals/PadelGame" pc="268440060" symbol="winSet"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="54" lineNum="223" parent="globals/PadelGame" pc="268440068" symbol="winSet"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="54" lineNum="224" parent="globals/PadelGame" pc="268440077" symbol="winSet"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="54" lineNum="226" parent="globals/PadelGame" pc="268440097" symbol="winSet"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="54" lineNum="226" parent="globals/PadelGame" pc="268440108" symbol="winSet"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="55" lineNum="149" parent="globals/PadelGame" pc="268440127" symbol="scoreTiebreakPoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="55" lineNum="150" parent="globals/PadelGame" pc="268440129" symbol="scoreTiebreakPoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="55" lineNum="150" parent="globals/PadelGame" pc="268440137" symbol="scoreTiebreakPoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="55" lineNum="150" parent="globals/PadelGame" pc="268440155" symbol="scoreTiebreakPoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="55" lineNum="152" parent="globals/PadelGame" pc="268440170" symbol="scoreTiebreakPoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="55" lineNum="153" parent="globals/PadelGame" pc="268440198" symbol="scoreTiebreakPoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="55" lineNum="154" parent="globals/PadelGame" pc="268440212" symbol="scoreTiebreakPoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="55" lineNum="155" parent="globals/PadelGame" pc="268440240" symbol="scoreTiebreakPoint"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="324" parent="globals/PadelGame" pc="268440255" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="325" parent="globals/PadelGame" pc="268440258" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="326" parent="globals/PadelGame" pc="268440265" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="327" parent="globals/PadelGame" pc="268440275" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="330" parent="globals/PadelGame" pc="268440303" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="331" parent="globals/PadelGame" pc="268440314" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="332" parent="globals/PadelGame" pc="268440330" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="333" parent="globals/PadelGame" pc="268440341" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="335" parent="globals/PadelGame" pc="268440357" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="338" parent="globals/PadelGame" pc="268440364" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="339" parent="globals/PadelGame" pc="268440374" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="340" parent="globals/PadelGame" pc="268440388" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="340" parent="globals/PadelGame" pc="268440395" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="341" parent="globals/PadelGame" pc="268440408" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="343" parent="globals/PadelGame" pc="268440458" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="346" parent="globals/PadelGame" pc="268440468" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="347" parent="globals/PadelGame" pc="268440482" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="348" parent="globals/PadelGame" pc="268440510" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="349" parent="globals/PadelGame" pc="268440550" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="352" parent="globals/PadelGame" pc="268440586" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="353" parent="globals/PadelGame" pc="268440589" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="354" parent="globals/PadelGame" pc="268440609" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="355" parent="globals/PadelGame" pc="268440619" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="356" parent="globals/PadelGame" pc="268440633" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="357" parent="globals/PadelGame" pc="268440640" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="358" parent="globals/PadelGame" pc="268440650" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="359" parent="globals/PadelGame" pc="268440660" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="360" parent="globals/PadelGame" pc="268440670" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="361" parent="globals/PadelGame" pc="268440699" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="362" parent="globals/PadelGame" pc="268440745" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="365" parent="globals/PadelGame" pc="268440797" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="56" lineNum="368" parent="globals/PadelGame" pc="268440814" symbol="buildSummaryText"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="57" lineNum="254" parent="globals/PadelGame" pc="268440817" symbol="isDeuce"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="57" lineNum="255" parent="globals/PadelGame" pc="268440819" symbol="isDeuce"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="58" lineNum="301" parent="globals/PadelGame" pc="268440854" symbol="formatDuration"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="58" lineNum="302" parent="globals/PadelGame" pc="268440857" symbol="formatDuration"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="58" lineNum="303" parent="globals/PadelGame" pc="268440864" symbol="formatDuration"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="58" lineNum="304" parent="globals/PadelGame" pc="268440871" symbol="formatDuration"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="59" lineNum="276" parent="globals/PadelGame" pc="268440927" symbol="endMatch"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="59" lineNum="277" parent="globals/PadelGame" pc="268440930" symbol="endMatch"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="59" lineNum="278" parent="globals/PadelGame" pc="268440939" symbol="endMatch"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="59" lineNum="279" parent="globals/PadelGame" pc="268440947" symbol="endMatch"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="59" lineNum="281" parent="globals/PadelGame" pc="268440964" symbol="endMatch"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="59" lineNum="282" parent="globals/PadelGame" pc="268440973" symbol="endMatch"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="59" lineNum="283" parent="globals/PadelGame" pc="268440998" symbol="endMatch"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="59" lineNum="286" parent="globals/PadelGame" pc="268441019" symbol="endMatch"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="59" lineNum="287" parent="globals/PadelGame" pc="268441027" symbol="endMatch"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="59" lineNum="288" parent="globals/PadelGame" pc="268441035" symbol="endMatch"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="59" lineNum="289" parent="globals/PadelGame" pc="268441043" symbol="endMatch"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="59" lineNum="290" parent="globals/PadelGame" pc="268441055" symbol="endMatch"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="59" lineNum="291" parent="globals/PadelGame" pc="268441063" symbol="endMatch"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="59" lineNum="294" parent="globals/PadelGame" pc="268441075" symbol="endMatch"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="59" lineNum="295" parent="globals/PadelGame" pc="268441088" symbol="endMatch"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="59" lineNum="296" parent="globals/PadelGame" pc="268441101" symbol="endMatch"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="60" lineNum="44" parent="globals/PadelGame" pc="268441127" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="60" lineNum="45" parent="globals/PadelGame" pc="268441129" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="60" lineNum="46" parent="globals/PadelGame" pc="268441141" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="60" lineNum="47" parent="globals/PadelGame" pc="268441153" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="60" lineNum="48" parent="globals/PadelGame" pc="268441162" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="60" lineNum="49" parent="globals/PadelGame" pc="268441171" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="60" lineNum="50" parent="globals/PadelGame" pc="268441183" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="60" lineNum="51" parent="globals/PadelGame" pc="268441200" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/PadelGame.mc" id="60" lineNum="52" parent="globals/PadelGame" pc="268441217" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="61" lineNum="61" parent="globals/PostMatchMenuDelegate" pc="268441235" symbol="onBack"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="61" lineNum="63" parent="globals/PostMatchMenuDelegate" pc="268441237" symbol="onBack"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="61" lineNum="64" parent="globals/PostMatchMenuDelegate" pc="268441252" symbol="onBack"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="62" lineNum="67" parent="globals/PostMatchMenuDelegate" pc="268441268" symbol="shareViaWhatsApp"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="62" lineNum="68" parent="globals/PostMatchMenuDelegate" pc="268441271" symbol="shareViaWhatsApp"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="62" lineNum="70" parent="globals/PostMatchMenuDelegate" pc="268441284" symbol="shareViaWhatsApp"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="62" lineNum="71" parent="globals/PostMatchMenuDelegate" pc="268441300" symbol="shareViaWhatsApp"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="62" lineNum="72" parent="globals/PostMatchMenuDelegate" pc="268441310" symbol="shareViaWhatsApp"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="62" lineNum="73" parent="globals/PostMatchMenuDelegate" pc="268441331" symbol="shareViaWhatsApp"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="63" lineNum="42" parent="globals/PostMatchMenuDelegate" pc="268441350" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="63" lineNum="43" parent="globals/PostMatchMenuDelegate" pc="268441352" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="63" lineNum="44" parent="globals/PostMatchMenuDelegate" pc="268441364" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="64" lineNum="47" parent="globals/PostMatchMenuDelegate" pc="268441374" symbol="onSelect"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="64" lineNum="48" parent="globals/PostMatchMenuDelegate" pc="268441377" symbol="onSelect"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="64" lineNum="49" parent="globals/PostMatchMenuDelegate" pc="268441386" symbol="onSelect"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="64" lineNum="50" parent="globals/PostMatchMenuDelegate" pc="268441397" symbol="onSelect"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="64" lineNum="52" parent="globals/PostMatchMenuDelegate" pc="268441404" symbol="onSelect"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="64" lineNum="53" parent="globals/PostMatchMenuDelegate" pc="268441419" symbol="onSelect"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="64" lineNum="56" parent="globals/PostMatchMenuDelegate" pc="268441437" symbol="onSelect"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/EndMatchConfirmDelegate.mc" id="64" lineNum="57" parent="globals/PostMatchMenuDelegate" pc="268441452" symbol="onSelect"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="65" lineNum="17" parent="globals/GameView" pc="268441468" symbol="onShow"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="65" lineNum="18" parent="globals/GameView" pc="268441470" symbol="onShow"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="65" lineNum="19" parent="globals/GameView" pc="268441499" symbol="onShow"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="66" lineNum="22" parent="globals/GameView" pc="268441531" symbol="onRefresh"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="66" lineNum="23" parent="globals/GameView" pc="268441533" symbol="onRefresh"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="67" lineNum="12" parent="globals/GameView" pc="268441545" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="67" lineNum="13" parent="globals/GameView" pc="268441547" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="67" lineNum="14" parent="globals/GameView" pc="268441559" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="68" lineNum="26" parent="globals/GameView" pc="268441569" symbol="onHide"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="68" lineNum="27" parent="globals/GameView" pc="268441571" symbol="onHide"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="68" lineNum="28" parent="globals/GameView" pc="268441580" symbol="onHide"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="68" lineNum="29" parent="globals/GameView" pc="268441592" symbol="onHide"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="69" lineNum="105" parent="globals/GameView" pc="268441604" symbol="drawMatchOver"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="69" lineNum="106" parent="globals/GameView" pc="268441607" symbol="drawMatchOver"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="69" lineNum="108" parent="globals/GameView" pc="268441638" symbol="drawMatchOver"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="69" lineNum="109" parent="globals/GameView" pc="268441655" symbol="drawMatchOver"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="69" lineNum="110" parent="globals/GameView" pc="268441678" symbol="drawMatchOver"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="69" lineNum="112" parent="globals/GameView" pc="268441701" symbol="drawMatchOver"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="69" lineNum="113" parent="globals/GameView" pc="268441717" symbol="drawMatchOver"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="69" lineNum="116" parent="globals/GameView" pc="268441743" symbol="drawMatchOver"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="69" lineNum="117" parent="globals/GameView" pc="268441748" symbol="drawMatchOver"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="69" lineNum="118" parent="globals/GameView" pc="268441765" symbol="drawMatchOver"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="69" lineNum="119" parent="globals/GameView" pc="268441784" symbol="drawMatchOver"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="69" lineNum="120" parent="globals/GameView" pc="268441847" symbol="drawMatchOver"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="69" lineNum="121" parent="globals/GameView" pc="268441867" symbol="drawMatchOver"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="69" lineNum="124" parent="globals/GameView" pc="268441884" symbol="drawMatchOver"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="69" lineNum="125" parent="globals/GameView" pc="268441900" symbol="drawMatchOver"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="35" parent="globals/GameView" pc="268441926" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="36" parent="globals/GameView" pc="268441929" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="37" parent="globals/GameView" pc="268441941" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="39" parent="globals/GameView" pc="268441949" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="40" parent="globals/GameView" pc="268441958" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="41" parent="globals/GameView" pc="268441967" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="42" parent="globals/GameView" pc="268441974" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="45" parent="globals/GameView" pc="268441981" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="46" parent="globals/GameView" pc="268441998" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="48" parent="globals/GameView" pc="268442026" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="49" parent="globals/GameView" pc="268442039" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="50" parent="globals/GameView" pc="268442056" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="54" parent="globals/GameView" pc="268442060" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="55" parent="globals/GameView" pc="268442067" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="56" parent="globals/GameView" pc="268442074" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="58" parent="globals/GameView" pc="268442078" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="59" parent="globals/GameView" pc="268442094" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="60" parent="globals/GameView" pc="268442117" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="61" parent="globals/GameView" pc="268442134" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="64" parent="globals/GameView" pc="268442157" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="65" parent="globals/GameView" pc="268442164" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="66" parent="globals/GameView" pc="268442171" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="67" parent="globals/GameView" pc="268442190" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="67" parent="globals/GameView" pc="268442197" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="68" parent="globals/GameView" pc="268442210" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="70" parent="globals/GameView" pc="268442270" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="71" parent="globals/GameView" pc="268442287" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="74" parent="globals/GameView" pc="268442307" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="75" parent="globals/GameView" pc="268442311" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="76" parent="globals/GameView" pc="268442321" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="77" parent="globals/GameView" pc="268442335" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="78" parent="globals/GameView" pc="268442352" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="79" parent="globals/GameView" pc="268442375" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="80" parent="globals/GameView" pc="268442392" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="82" parent="globals/GameView" pc="268442421" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="83" parent="globals/GameView" pc="268442456" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="85" parent="globals/GameView" pc="268442491" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="86" parent="globals/GameView" pc="268442507" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="87" parent="globals/GameView" pc="268442527" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="88" parent="globals/GameView" pc="268442544" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="89" parent="globals/GameView" pc="268442570" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="90" parent="globals/GameView" pc="268442587" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="94" parent="globals/GameView" pc="268442607" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="95" parent="globals/GameView" pc="268442620" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="96" parent="globals/GameView" pc="268442637" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="100" parent="globals/GameView" pc="268442665" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/source/GameView.mc" id="70" lineNum="101" parent="globals/GameView" pc="268442681" symbol="onUpdate"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/bin/gen/006-B4603-00/source/Rez.mcgen" id="71" lineNum="13" parent="globals/Rez/Layouts" pc="268442707" symbol="MainLayout"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/bin/gen/006-B4603-00/source/Rez.mcgen" id="71" lineNum="14" parent="globals/Rez/Layouts" pc="268442717" symbol="MainLayout"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/bin/gen/006-B4603-00/source/Rez.mcgen" id="72" lineNum="19" parent="globals/Rez/Menus/MainMenu" pc="268442720" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/bin/gen/006-B4603-00/source/Rez.mcgen" id="73" lineNum="20" parent="globals/Rez/Menus/MainMenu" pc="268442732" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/bin/gen/006-B4603-00/source/Rez.mcgen" id="73" lineNum="21" parent="globals/Rez/Menus/MainMenu" pc="268442734" symbol="initialize"/>
+        <entry filename="/Users/nirbejerano/development/scoring-garmin/scoring/bin/gen/006-B4603-00/source/Rez.mcgen" id="73" lineNum="22" parent="globals/Rez/Menus/MainMenu" pc="268442746" symbol="initialize"/>
+    </pcToLineNum>
+    <symbolTable>
+        <entry id="8388639" module="true" symbol="Graphics"/>
+        <entry field="true" id="53" symbol="setDurations"/>
+        <entry id="58" method="true" symbol="winGame"/>
+        <entry id="40" method="true" symbol="getTotalSeconds"/>
+        <entry id="24" method="true" symbol="showEndConfirmation"/>
+        <entry field="true" id="45" symbol="matchWinner"/>
+        <entry field="true" id="64" symbol="refreshTimer"/>
+        <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+        <entry id="6" module="true" symbol="globals/Rez/Menus"/>
+        <entry id="73" symbol="continueMatch"/>
+        <entry field="true" id="8388731" symbol="startTime"/>
+        <entry id="52" method="true" symbol="scoreTiebreakPoint"/>
+        <entry id="66" method="true" symbol="MainLayout"/>
+        <entry id="50" method="true" symbol="scoreNormalPoint"/>
+        <entry id="2" module="true" symbol="globals/PadelGame/&lt;statics&gt;"/>
+        <entry id="69" symbol="share"/>
+        <entry id="16" object="true" symbol="scoringDelegate"/>
+        <entry id="59" method="true" symbol="winSet"/>
+        <entry id="36" method="true" symbol="getElapsedTime"/>
+        <entry field="true" id="8388611" module="true" symbol="Toybox"/>
+        <entry field="true" id="35" symbol="gameStartTime"/>
+        <entry id="63" method="true" symbol="onRefresh"/>
+        <entry field="true" id="41" symbol="history"/>
+        <entry field="true" id="68" symbol="AppName"/>
+        <entry id="37" method="true" symbol="getMySetsWon"/>
+        <entry id="7" module="true" symbol="globals/Rez/Strings"/>
+        <entry field="true" id="31" symbol="currentSet"/>
+        <entry field="true" id="43" symbol="isTiebreak"/>
+        <entry id="8388648" module="true" symbol="WatchUi"/>
+        <entry id="8389081" method="true" symbol="onBack"/>
+        <entry id="51" method="true" symbol="scorePoint"/>
+        <entry id="3" module="true" symbol="globals/Rez"/>
+        <entry id="32" method="true" symbol="endMatch"/>
+        <entry id="12" object="true" symbol="PostMatchMenuDelegate"/>
+        <entry id="8389124" method="true" symbol="onUpdate"/>
+        <entry id="49" method="true" symbol="saveState"/>
+        <entry id="19" method="true" symbol="startGame"/>
+        <entry id="8388771" module="true" object="true" symbol="Drawables"/>
+        <entry id="72" symbol="item_2"/>
+        <entry id="71" symbol="item_1"/>
+        <entry id="22" module="true" symbol="Menus"/>
+        <entry id="8389275" method="true" symbol="getApp"/>
+        <entry id="5" module="true" symbol="globals/Rez/Layouts"/>
+        <entry id="11" object="true" symbol="PadelGame"/>
+        <entry id="15" object="true" symbol="scoringApp"/>
+        <entry id="39" method="true" symbol="getTheirSetsWon"/>
+        <entry id="8389098" method="true" symbol="onTap"/>
+        <entry id="42" method="true" symbol="isDeuce"/>
+        <entry id="60" method="true" symbol="formatDuration"/>
+        <entry id="9" object="true" symbol="GameDelegate"/>
+        <entry id="8" object="true" symbol="EndMatchMenuDelegate"/>
+        <entry id="8388637" module="true" symbol="Communications"/>
+        <entry id="4" module="true" symbol="globals/Rez/Drawables"/>
+        <entry id="27" method="true" symbol="scrollDown"/>
+        <entry field="true" id="55" symbol="theirGames"/>
+        <entry id="67" object="true" symbol="MainMenu"/>
+        <entry field="true" id="26" symbol="tapTimer"/>
+        <entry id="70" symbol="dismiss"/>
+        <entry id="18" object="true" symbol="scoringView"/>
+        <entry id="14" object="true" symbol="SummaryView"/>
+        <entry id="8388644" module="true" symbol="System"/>
+        <entry id="8389619" method="true" symbol="onSelect"/>
+        <entry id="8388645" module="true" symbol="Time"/>
+        <entry id="8388769" module="true" object="true" symbol="Rez"/>
+        <entry id="38" method="true" symbol="getPointStr"/>
+        <entry id="10" object="true" symbol="GameView"/>
+        <entry id="8388640" module="true" symbol="Lang"/>
+        <entry id="23" method="true" symbol="onTapTimeout"/>
+        <entry field="true" id="56" symbol="theirPoints"/>
+        <entry id="17" object="true" symbol="scoringMenuDelegate"/>
+        <entry field="true" id="65" symbol="LauncherIcon"/>
+        <entry id="8388610" symbol="statics"/>
+        <entry id="8389123" method="true" symbol="onShow"/>
+        <entry id="13" object="true" symbol="SummaryDelegate"/>
+        <entry field="true" id="44" symbol="matchOver"/>
+        <entry id="8389350" module="true" symbol="globals"/>
+        <entry field="true" id="20" symbol="game"/>
+        <entry id="8388770" module="true" object="true" symbol="Strings"/>
+        <entry id="8388702" method="true" symbol="initialize"/>
+        <entry id="8389279" method="true" symbol="onStart"/>
+        <entry id="74" symbol="item_reset"/>
+        <entry id="48" method="true" symbol="restoreState"/>
+        <entry id="8389280" method="true" symbol="getInitialView"/>
+        <entry id="8389281" method="true" symbol="onStop"/>
+        <entry id="8389109" method="true" symbol="onMenuItem"/>
+        <entry id="8389097" method="true" symbol="onKey"/>
+        <entry id="57" method="true" symbol="undo"/>
+        <entry field="true" id="34" symbol="gameLog"/>
+        <entry id="8388646" module="true" object="true" symbol="Timer"/>
+        <entry field="true" id="54" symbol="setStartTime"/>
+        <entry id="21" module="true" symbol="Layouts"/>
+        <entry field="true" id="25" symbol="tapCount"/>
+        <entry id="30" method="true" symbol="buildSummaryText"/>
+        <entry field="true" id="33" symbol="endTime"/>
+        <entry field="true" id="46" symbol="myGames"/>
+        <entry id="8389125" method="true" symbol="onHide"/>
+        <entry id="62" method="true" symbol="drawMatchOver"/>
+        <entry field="true" id="47" symbol="myPoints"/>
+        <entry id="8388635" module="true" symbol="Application"/>
+        <entry field="true" id="8389642" symbol="title"/>
+        <entry field="true" id="28" symbol="scrollOffset"/>
+        <entry id="61" method="true" symbol="shareViaWhatsApp"/>
+        <entry id="8389101" method="true" symbol="onSwipe"/>
+        <entry id="29" method="true" symbol="scrollUp"/>
+    </symbolTable>
+    <localVars>
+        <entry arg="true" endPc="268435646" name="clickEvent" stackId="1" startPc="268435636"/>
+        <entry endPc="268435724" name="game" stackId="1" startPc="268435650"/>
+        <entry arg="true" endPc="268435778" name="g" stackId="1" startPc="268435755"/>
+        <entry arg="true" endPc="268436017" name="item" stackId="1" startPc="268435779"/>
+        <entry endPc="268436016" name="id" stackId="2" startPc="268435782"/>
+        <entry endPc="268435998" name="menu" stackId="3" startPc="268435802"/>
+        <entry arg="true" endPc="268436084" name="item" stackId="1" startPc="268436018"/>
+        <entry endPc="268436232" name="count" stackId="1" startPc="268436103"/>
+        <entry endPc="268436406" name="menu" stackId="1" startPc="268436237"/>
+        <entry arg="true" endPc="268436441" name="swipeEvent" stackId="1" startPc="268436408"/>
+        <entry endPc="268436441" name="dir" stackId="2" startPc="268436411"/>
+        <entry arg="true" endPc="268436494" name="g" stackId="1" startPc="268436442"/>
+        <entry arg="true" endPc="268436580" name="clickEvent" stackId="1" startPc="268436495"/>
+        <entry arg="true" endPc="268436614" name="keyEvent" stackId="1" startPc="268436581"/>
+        <entry endPc="268436614" name="key" stackId="2" startPc="268436584"/>
+        <entry arg="true" endPc="268436810" name="dc" stackId="1" startPc="268436630"/>
+        <entry endPc="268436809" name="w" stackId="2" startPc="268436633"/>
+        <entry endPc="268436809" name="h" stackId="3" startPc="268436633"/>
+        <entry endPc="268436809" name="cx" stackId="4" startPc="268436633"/>
+        <entry endPc="268436809" name="cy" stackId="5" startPc="268436633"/>
+        <entry arg="true" endPc="268436927" name="swipeEvent" stackId="1" startPc="268436811"/>
+        <entry endPc="268436927" name="dir" stackId="2" startPc="268436814"/>
+        <entry endPc="268436927" name="view" stackId="3" startPc="268436814"/>
+        <entry endPc="268436894" name="sv" stackId="4" startPc="268436848"/>
+        <entry arg="true" endPc="268436984" name="keyEvent" stackId="1" startPc="268436943"/>
+        <entry endPc="268436984" name="key" stackId="2" startPc="268436946"/>
+        <entry arg="true" endPc="268437107" name="g" stackId="1" startPc="268437084"/>
+        <entry arg="true" endPc="268438041" name="dc" stackId="1" startPc="268437108"/>
+        <entry endPc="268438040" name="w" stackId="2" startPc="268437111"/>
+        <entry endPc="268438040" name="h" stackId="3" startPc="268437111"/>
+        <entry endPc="268438040" name="cx" stackId="4" startPc="268437111"/>
+        <entry endPc="268438040" name="y" stackId="5" startPc="268437111"/>
+        <entry endPc="268438040" name="totalStr" stackId="6" startPc="268437111"/>
+        <entry endPc="268438040" name="lastSet" stackId="7" startPc="268437111"/>
+        <entry endPc="268437930" name="s" stackId="8" startPc="268437483"/>
+        <entry endPc="268437920" name="setScore" stackId="9" startPc="268437483"/>
+        <entry endPc="268437920" name="sd" stackId="10" startPc="268437483"/>
+        <entry endPc="268437920" name="gameNum" stackId="11" startPc="268437483"/>
+        <entry endPc="268437913" name="g" stackId="12" startPc="268437695"/>
+        <entry endPc="268437903" name="entry" stackId="13" startPc="268437695"/>
+        <entry endPc="268437903" name="entrySet" stackId="14" startPc="268437695"/>
+        <entry endPc="268437900" name="my" stackId="15" startPc="268437728"/>
+        <entry endPc="268437900" name="their" stackId="16" startPc="268437728"/>
+        <entry endPc="268437900" name="dur" stackId="17" startPc="268437728"/>
+        <entry endPc="268437900" name="winner" stackId="18" startPc="268437728"/>
+        <entry endPc="268437900" name="line" stackId="19" startPc="268437728"/>
+        <entry arg="true" endPc="268438433" name="s" stackId="1" startPc="268438092"/>
+        <entry endPc="268438432" name="targetSize" stackId="2" startPc="268438095"/>
+        <entry endPc="268438496" name="c" stackId="1" startPc="268438437"/>
+        <entry endPc="268438493" name="i" stackId="2" startPc="268438454"/>
+        <entry arg="true" endPc="268438968" name="team" stackId="1" startPc="268438711"/>
+        <entry arg="true" endPc="268439036" name="team" stackId="1" startPc="268438969"/>
+        <entry arg="true" endPc="268439390" name="team" stackId="1" startPc="268439037"/>
+        <entry endPc="268439389" name="gameDur" stackId="2" startPc="268439040"/>
+        <entry endPc="268439085" name="elapsed" stackId="3" startPc="268439052"/>
+        <entry endPc="268439389" name="mg" stackId="4" startPc="268439040"/>
+        <entry endPc="268439389" name="tg" stackId="5" startPc="268439040"/>
+        <entry arg="true" endPc="268439592" name="points" stackId="1" startPc="268439480"/>
+        <entry arg="true" endPc="268439592" name="otherPoints" stackId="2" startPc="268439480"/>
+        <entry endPc="268439655" name="c" stackId="1" startPc="268439596"/>
+        <entry endPc="268439652" name="i" stackId="2" startPc="268439613"/>
+        <entry endPc="268439800" name="now" stackId="1" startPc="268439659"/>
+        <entry endPc="268439800" name="elapsed" stackId="2" startPc="268439659"/>
+        <entry endPc="268439800" name="totalSecs" stackId="3" startPc="268439659"/>
+        <entry endPc="268439800" name="mins" stackId="4" startPc="268439659"/>
+        <entry endPc="268439800" name="secs" stackId="5" startPc="268439659"/>
+        <entry endPc="268439870" name="now" stackId="1" startPc="268439804"/>
+        <entry endPc="268439870" name="elapsed" stackId="2" startPc="268439804"/>
+        <entry arg="true" endPc="268440126" name="team" stackId="1" startPc="268439871"/>
+        <entry endPc="268439933" name="elapsed" stackId="2" startPc="268439891"/>
+        <entry endPc="268440125" name="mySets" stackId="3" startPc="268439874"/>
+        <entry endPc="268440125" name="theirSets" stackId="4" startPc="268439874"/>
+        <entry endPc="268440043" name="i" stackId="5" startPc="268439974"/>
+        <entry arg="true" endPc="268440254" name="team" stackId="1" startPc="268440127"/>
+        <entry endPc="268440816" name="nl" stackId="1" startPc="268440258"/>
+        <entry endPc="268440816" name="msg" stackId="2" startPc="268440258"/>
+        <entry endPc="268440457" name="i" stackId="3" startPc="268440388"/>
+        <entry endPc="268440813" name="s" stackId="4" startPc="268440482"/>
+        <entry endPc="268440803" name="gameNum" stackId="5" startPc="268440482"/>
+        <entry endPc="268440796" name="g" stackId="6" startPc="268440609"/>
+        <entry endPc="268440786" name="entry" stackId="7" startPc="268440609"/>
+        <entry endPc="268440783" name="my" stackId="8" startPc="268440633"/>
+        <entry endPc="268440783" name="their" stackId="9" startPc="268440633"/>
+        <entry endPc="268440783" name="dur" stackId="10" startPc="268440633"/>
+        <entry endPc="268440783" name="w" stackId="11" startPc="268440633"/>
+        <entry arg="true" endPc="268440926" name="secs" stackId="1" startPc="268440854"/>
+        <entry endPc="268440926" name="m" stackId="2" startPc="268440857"/>
+        <entry endPc="268440926" name="s" stackId="3" startPc="268440857"/>
+        <entry endPc="268441015" name="elapsed" stackId="1" startPc="268440973"/>
+        <entry endPc="268441122" name="mySets" stackId="2" startPc="268440939"/>
+        <entry endPc="268441122" name="theirSets" stackId="3" startPc="268440939"/>
+        <entry endPc="268441122" name="mg" stackId="4" startPc="268441075"/>
+        <entry endPc="268441122" name="tg" stackId="5" startPc="268441075"/>
+        <entry endPc="268441348" name="text" stackId="1" startPc="268441271"/>
+        <entry endPc="268441348" name="encoded" stackId="2" startPc="268441271"/>
+        <entry endPc="268441348" name="url" stackId="3" startPc="268441271"/>
+        <entry arg="true" endPc="268441373" name="g" stackId="1" startPc="268441350"/>
+        <entry arg="true" endPc="268441467" name="item" stackId="1" startPc="268441374"/>
+        <entry endPc="268441466" name="id" stackId="2" startPc="268441377"/>
+        <entry arg="true" endPc="268441568" name="g" stackId="1" startPc="268441545"/>
+        <entry arg="true" endPc="268441925" name="dc" stackId="1" startPc="268441604"/>
+        <entry arg="true" endPc="268441925" name="cx" stackId="2" startPc="268441604"/>
+        <entry arg="true" endPc="268441925" name="w" stackId="3" startPc="268441604"/>
+        <entry arg="true" endPc="268441925" name="h" stackId="4" startPc="268441604"/>
+        <entry endPc="268441924" name="winner" stackId="5" startPc="268441607"/>
+        <entry endPc="268441924" name="y" stackId="6" startPc="268441607"/>
+        <entry endPc="268441883" name="i" stackId="7" startPc="268441784"/>
+        <entry endPc="268441873" name="score" stackId="8" startPc="268441784"/>
+        <entry arg="true" endPc="268442706" name="dc" stackId="1" startPc="268441926"/>
+        <entry endPc="268442705" name="w" stackId="2" startPc="268441929"/>
+        <entry endPc="268442705" name="h" stackId="3" startPc="268441929"/>
+        <entry endPc="268442705" name="cx" stackId="4" startPc="268441929"/>
+        <entry endPc="268442705" name="cy" stackId="5" startPc="268441929"/>
+        <entry endPc="268442705" name="colLeft" stackId="6" startPc="268441929"/>
+        <entry endPc="268442705" name="colRight" stackId="7" startPc="268441929"/>
+        <entry endPc="268442705" name="headerY" stackId="8" startPc="268441929"/>
+        <entry endPc="268442705" name="setsY" stackId="9" startPc="268441929"/>
+        <entry endPc="268442705" name="setsStr" stackId="10" startPc="268441929"/>
+        <entry endPc="268442269" name="i" stackId="11" startPc="268442190"/>
+        <entry endPc="268442705" name="scoreBlockHeight" stackId="12" startPc="268441929"/>
+        <entry endPc="268442705" name="ptY" stackId="13" startPc="268441929"/>
+        <entry endPc="268442606" name="myPtStr" stackId="14" startPc="268442421"/>
+        <entry endPc="268442606" name="theirPtStr" stackId="15" startPc="268442421"/>
+        <entry arg="true" endPc="268442719" name="dc" stackId="1" startPc="268442707"/>
+    </localVars>
+    <deviceInfo deviceVersion="64e9a617e9472a32c43687e18cd12264b67a820e" partNumber="006-B4603-00"/>
+    <annotations>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
+    </annotations>
+    <dataEntryOffsetMappings>
+        <dataEntry label="globals" offset="76" parentId="" symbolId="globals" type="module"/>
+        <dataEntry label="globals/scoringDelegate" offset="224" parentId="globals" symbolId="scoringDelegate" type="class"/>
+        <dataEntry label="globals/EndMatchMenuDelegate" offset="295" parentId="globals" symbolId="EndMatchMenuDelegate" type="class"/>
+        <dataEntry label="globals/Rez" offset="366" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/scoringMenuDelegate" offset="428" parentId="globals" symbolId="scoringMenuDelegate" type="class"/>
+        <dataEntry label="globals/GameDelegate" offset="481" parentId="globals" symbolId="GameDelegate" type="class"/>
+        <dataEntry label="globals/scoringView" offset="597" parentId="globals" symbolId="scoringView" type="class"/>
+        <dataEntry label="globals/SummaryDelegate" offset="668" parentId="globals" symbolId="SummaryDelegate" type="class"/>
+        <dataEntry label="globals/scoringApp" offset="730" parentId="globals" symbolId="scoringApp" type="class"/>
+        <dataEntry label="globals/SummaryView" offset="801" parentId="globals" symbolId="SummaryView" type="class"/>
+        <dataEntry label="globals/PadelGame" offset="890" parentId="globals" symbolId="PadelGame" type="class"/>
+        <dataEntry label="globals/PadelGame/&lt;statics&gt;" offset="1217" parentId="PadelGame" symbolId="&lt;statics&gt;" type="module"/>
+        <dataEntry label="globals/PostMatchMenuDelegate" offset="1248" parentId="globals" symbolId="PostMatchMenuDelegate" type="class"/>
+        <dataEntry label="globals/GameView" offset="1328" parentId="globals" symbolId="GameView" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="1435" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Layouts" offset="1470" parentId="Rez" symbolId="Layouts" type="module"/>
+        <dataEntry label="globals/Rez/Menus" offset="1505" parentId="Rez" symbolId="Menus" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="1540" parentId="Rez" symbolId="Strings" type="module"/>
+        <dataEntry label="globals/Rez/Menus/MainMenu" offset="1575" parentId="Menus" symbolId="MainMenu" type="class"/>
+    </dataEntryOffsetMappings>
+    <functions>
+        <functionEntry accessMode="public" endPc="268435471" name="&lt;init&gt;" parent="scoringDelegate" startPc="268435460">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435492" name="getApp" startPc="268435472">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435504" name="&lt;init&gt;" parent="EndMatchMenuDelegate" startPc="268435493">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435524" name="&lt;init&gt;" parent="Rez" startPc="268435505">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435536" name="&lt;init&gt;" parent="scoringMenuDelegate" startPc="268435525">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435548" name="&lt;init&gt;" parent="GameDelegate" startPc="268435537">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435560" name="&lt;init&gt;" parent="scoringView" startPc="268435549">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435572" name="&lt;init&gt;" parent="SummaryDelegate" startPc="268435561">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435584" name="&lt;init&gt;" parent="scoringApp" startPc="268435573">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435596" name="&lt;init&gt;" parent="SummaryView" startPc="268435585">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="PadelGame">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="globals/PadelGame">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435608" name="&lt;init&gt;" parent="PostMatchMenuDelegate" startPc="268435597">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435620" name="&lt;init&gt;" parent="GameView" startPc="268435609">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435635" name="initialize" parent="scoringDelegate" startPc="268435621">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435646" name="onTap" parent="scoringDelegate" startPc="268435636">
+            <param id="clickEvent"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="protected" endPc="268435725" name="startGame" parent="scoringDelegate" startPc="268435647">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435736" name="onSelect" parent="scoringDelegate" startPc="268435726">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435754" name="onBack" parent="EndMatchMenuDelegate" startPc="268435737">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435778" name="initialize" parent="EndMatchMenuDelegate" startPc="268435755">
+            <param id="g"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436017" name="onSelect" parent="EndMatchMenuDelegate" startPc="268435779">
+            <param id="item"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Layouts">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Menus">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436084" name="onMenuItem" parent="scoringMenuDelegate" startPc="268436018">
+            <param id="item"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436099" name="initialize" parent="scoringMenuDelegate" startPc="268436085">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436233" name="onTapTimeout" parent="GameDelegate" startPc="268436100">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="protected" endPc="268436407" name="showEndConfirmation" parent="GameDelegate" startPc="268436234">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436441" name="onSwipe" parent="GameDelegate" startPc="268436408">
+            <param id="swipeEvent"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436494" name="initialize" parent="GameDelegate" startPc="268436442">
+            <param id="g"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436580" name="onTap" parent="GameDelegate" startPc="268436495">
+            <param id="clickEvent"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436614" name="onKey" parent="GameDelegate" startPc="268436581">
+            <param id="keyEvent"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="onShow" parent="scoringView">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436629" name="initialize" parent="scoringView" startPc="268436615">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="onHide" parent="scoringView">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436810" name="onUpdate" parent="scoringView" startPc="268436630">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436927" name="onSwipe" parent="SummaryDelegate" startPc="268436811">
+            <param id="swipeEvent"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436942" name="initialize" parent="SummaryDelegate" startPc="268436928">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436984" name="onKey" parent="SummaryDelegate" startPc="268436943">
+            <param id="keyEvent"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436987" name="onStart" parent="scoringApp" startPc="268436985">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437036" name="getInitialView" parent="scoringApp" startPc="268436988">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437051" name="initialize" parent="scoringApp" startPc="268437037">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437054" name="onStop" parent="scoringApp" startPc="268437052">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437083" name="scrollDown" parent="SummaryView" startPc="268437055">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437107" name="initialize" parent="SummaryView" startPc="268437084">
+            <param id="g"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438041" name="onUpdate" parent="SummaryView" startPc="268437108">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438091" name="scrollUp" parent="SummaryView" startPc="268438042">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="protected" endPc="268438433" name="restoreState" parent="PadelGame" startPc="268438092">
+            <param id="s"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438496" name="getTheirSetsWon" parent="PadelGame" startPc="268438434">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="protected" endPc="268438710" name="saveState" parent="PadelGame" startPc="268438497">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="protected" endPc="268438968" name="scoreNormalPoint" parent="PadelGame" startPc="268438711">
+            <param id="team"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439036" name="scorePoint" parent="PadelGame" startPc="268438969">
+            <param id="team"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="protected" endPc="268439390" name="winGame" parent="PadelGame" startPc="268439037">
+            <param id="team"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439479" name="undo" parent="PadelGame" startPc="268439391">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439592" name="getPointStr" parent="PadelGame" startPc="268439480">
+            <param id="points"/>
+            <param id="otherPoints"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439655" name="getMySetsWon" parent="PadelGame" startPc="268439593">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439800" name="getElapsedTime" parent="PadelGame" startPc="268439656">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439870" name="getTotalSeconds" parent="PadelGame" startPc="268439801">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="protected" endPc="268440126" name="winSet" parent="PadelGame" startPc="268439871">
+            <param id="team"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="protected" endPc="268440254" name="scoreTiebreakPoint" parent="PadelGame" startPc="268440127">
+            <param id="team"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440816" name="buildSummaryText" parent="PadelGame" startPc="268440255">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440853" name="isDeuce" parent="PadelGame" startPc="268440817">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440926" name="formatDuration" parent="PadelGame" startPc="268440854">
+            <param id="secs"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441126" name="endMatch" parent="PadelGame" startPc="268440927">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441234" name="initialize" parent="PadelGame" startPc="268441127">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441267" name="onBack" parent="PostMatchMenuDelegate" startPc="268441235">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="protected" endPc="268441349" name="shareViaWhatsApp" parent="PostMatchMenuDelegate" startPc="268441268">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441373" name="initialize" parent="PostMatchMenuDelegate" startPc="268441350">
+            <param id="g"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441467" name="onSelect" parent="PostMatchMenuDelegate" startPc="268441374">
+            <param id="item"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441530" name="onShow" parent="GameView" startPc="268441468">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441544" name="onRefresh" parent="GameView" startPc="268441531">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441568" name="initialize" parent="GameView" startPc="268441545">
+            <param id="g"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441603" name="onHide" parent="GameView" startPc="268441569">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="protected" endPc="268441925" name="drawMatchOver" parent="GameView" startPc="268441604">
+            <param id="dc"/>
+            <param id="cx"/>
+            <param id="w"/>
+            <param id="h"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442706" name="onUpdate" parent="GameView" startPc="268441926">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442719" name="MainLayout" parent="Layouts" startPc="268442707">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442731" name="&lt;init&gt;" parent="MainMenu" startPc="268442720">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442765" name="initialize" parent="MainMenu" startPc="268442732">
+            <documentation/>
+        </functionEntry>
+    </functions>
+</debugInfo>

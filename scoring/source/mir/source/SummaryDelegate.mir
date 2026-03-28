@@ -1,0 +1,209 @@
+[ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [WatchUi,1,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [Lang,2,14,18]; ]
+import Toybox.Lang;
+[ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc"; @line = 6; @symbol_classdef = [SummaryDelegate,6,6,21]; @symbol_extends<0> = [WatchUi,6,30,37]; @symbol_extends<1> = [InputDelegate,6,38,51]; ]
+class SummaryDelegate extends WatchUi.InputDelegate {
+    [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc"; @line = 6; ]
+    <init> {
+    }
+    [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc"; @line = 6; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc"; @line = 8; @symbol_functiondef = [initialize,8,13,23]; ]
+    function initialize() as Void {
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_8_26_10_4_start:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" 9 8 ]
+        symbol [ InputDelegate %tmp.2 9 8 21 ];
+        %tmp.2 = getv ? :InputDelegate;
+        symbol [ initialize %tmp.3 9 22 32 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_8_26_10_4_stop:
+    }
+    [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc"; @line = 13; @symbol_functiondef = [onSwipe,13,13,20]; @symbol_param<0> = [swipeEvent,13,21,31]; @symbol_param<0>_type<0> = [WatchUi,13,35,42]; @symbol_param<0>_type<1> = [SwipeEvent,13,43,53]; @symbol_return<0> = [Boolean,13,58,65]; ]
+    function onSwipe(swipeEvent as WatchUi.SwipeEvent) as Boolean {
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_13_66_31_4_start:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" 14 8 ]
+        [ "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_13_66_31_4_start" "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_13_66_31_4_stop" ]
+        %dir.1 = local;
+        symbol [ dir %dir.1 14 12 15 ];
+        %tmp.1 = lgetv %swipeEvent;
+        symbol [ swipeEvent %tmp.1 14 18 28 ];
+        symbol [ getDirection %tmp.2 14 29 41 ];
+        %tmp.2 = getv function %tmp.1 :getDirection;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %dir.1 %tmp.3;
+        symbol [ dir %dir.1 14 12 15 ];
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" 15 8 ]
+        [ "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_13_66_31_4_start" "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_13_66_31_4_stop" ]
+        %view.2 = local;
+        symbol [ view %view.2 15 12 16 ];
+        symbol [ WatchUi %tmp.4 15 19 26 ];
+        %tmp.4 = getm $.Toybox.WatchUi;
+        symbol [ getCurrentView %tmp.5 15 27 41 ];
+        %tmp.5 = getv function %tmp.4 :getCurrentView;
+        %tmp.6 = invoke %tmp.4 %tmp.5();
+        lputv %view.2 %tmp.6;
+        symbol [ view %view.2 15 12 16 ];
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" 16 8 ]
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_16_8_25_8_if_stmt:
+        %tmp.7 = lgetv %view.2;
+        symbol [ view %tmp.7 16 12 16 ];
+        %tmp.8 = 0;
+        %tmp.9 = agetv %tmp.7 %tmp.8;
+        symbol [ SummaryView %tmp.11 16 31 42 ];
+        %tmp.11 = getv ? :SummaryView;
+        %tmp.12 = isa %tmp.9 %tmp.11;
+        bf %tmp.12 @_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_16_8_25_8_if_end;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_16_8_25_8_if_true:
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_16_44_25_8_start:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" 17 12 ]
+        [ "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_16_44_25_8_start" "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_16_44_25_8_stop" ]
+        %sv.3 = local;
+        symbol [ sv %sv.3 17 16 18 ];
+        %tmp.13 = lgetv %view.2;
+        symbol [ view %tmp.13 17 21 25 ];
+        %tmp.14 = 0;
+        %tmp.15 = agetv %tmp.13 %tmp.14;
+        %tmp.16 = as %tmp.15 SummaryView;
+        symbol [ SummaryView %tmp.16 17 32 43 ];
+        lputv %sv.3 %tmp.16;
+        symbol [ sv %sv.3 17 16 18 ];
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" 18 12 ]
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_18_12_24_12_if_stmt:
+        %tmp.17 = lgetv %dir.1;
+        symbol [ dir %tmp.17 18 16 19 ];
+        symbol [ WatchUi %tmp.18 18 23 30 ];
+        %tmp.18 = getm $.Toybox.WatchUi;
+        symbol [ SWIPE_UP %tmp.19 18 31 39 ];
+        %tmp.19 = getv %tmp.18 :SWIPE_UP;
+        %tmp.20 = eq %tmp.17 %tmp.19;
+        bf %tmp.20 @_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_18_12_24_12_if_false;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_18_12_24_12_if_true:
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_18_41_21_12_start:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" 19 16 ]
+        %tmp.21 = lgetv %sv.3;
+        symbol [ sv %tmp.21 19 16 18 ];
+        symbol [ scrollDown %tmp.22 19 19 29 ];
+        %tmp.22 = getv function %tmp.21 :scrollDown;
+        invoke %tmp.21 %tmp.22();
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" 20 16 ]
+        %tmp.23 = true;
+        ret %tmp.23;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_18_41_21_12_stop:
+        goto @_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_18_12_24_12_if_end;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_18_12_24_12_if_false:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" 21 19 ]
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_21_19_24_12_if_stmt:
+        %tmp.24 = lgetv %dir.1;
+        symbol [ dir %tmp.24 21 23 26 ];
+        symbol [ WatchUi %tmp.25 21 30 37 ];
+        %tmp.25 = getm $.Toybox.WatchUi;
+        symbol [ SWIPE_DOWN %tmp.26 21 38 48 ];
+        %tmp.26 = getv %tmp.25 :SWIPE_DOWN;
+        %tmp.27 = eq %tmp.24 %tmp.26;
+        bf %tmp.27 @_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_21_19_24_12_if_end;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_21_19_24_12_if_true:
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_21_50_24_12_start:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" 22 16 ]
+        %tmp.28 = lgetv %sv.3;
+        symbol [ sv %tmp.28 22 16 18 ];
+        symbol [ scrollUp %tmp.29 22 19 27 ];
+        %tmp.29 = getv function %tmp.28 :scrollUp;
+        invoke %tmp.28 %tmp.29();
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" 23 16 ]
+        %tmp.30 = true;
+        ret %tmp.30;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_21_50_24_12_stop:
+        goto @_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_21_19_24_12_if_end;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_21_19_24_12_if_end:
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_18_12_24_12_if_end:
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_16_44_25_8_stop:
+        goto @_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_16_8_25_8_if_end;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_16_8_25_8_if_end:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" 26 8 ]
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_26_8_29_8_if_stmt:
+        %tmp.31 = lgetv %dir.1;
+        symbol [ dir %tmp.31 26 12 15 ];
+        symbol [ WatchUi %tmp.32 26 19 26 ];
+        %tmp.32 = getm $.Toybox.WatchUi;
+        symbol [ SWIPE_RIGHT %tmp.33 26 27 38 ];
+        %tmp.33 = getv %tmp.32 :SWIPE_RIGHT;
+        %tmp.34 = eq %tmp.31 %tmp.33;
+        bf %tmp.34 @_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_26_8_29_8_if_end;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_26_8_29_8_if_true:
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_26_40_29_8_start:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" 27 12 ]
+        symbol [ WatchUi %tmp.35 27 12 19 ];
+        %tmp.35 = getm $.Toybox.WatchUi;
+        symbol [ popView %tmp.36 27 20 27 ];
+        %tmp.36 = getv function %tmp.35 :popView;
+        symbol [ WatchUi %tmp.37 27 28 35 ];
+        %tmp.37 = getm $.Toybox.WatchUi;
+        symbol [ SLIDE_RIGHT %tmp.38 27 36 47 ];
+        %tmp.38 = getv %tmp.37 :SLIDE_RIGHT;
+        invoke %tmp.35 %tmp.36(%tmp.38);
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" 28 12 ]
+        %tmp.39 = true;
+        ret %tmp.39;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_26_40_29_8_stop:
+        goto @_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_26_8_29_8_if_end;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_26_8_29_8_if_end:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" 30 8 ]
+        %tmp.40 = false;
+        ret %tmp.40;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_13_66_31_4_stop:
+    }
+    [ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc"; @line = 34; @symbol_functiondef = [onKey,34,13,18]; @symbol_param<0> = [keyEvent,34,19,27]; @symbol_param<0>_type<0> = [WatchUi,34,31,38]; @symbol_param<0>_type<1> = [KeyEvent,34,39,47]; @symbol_return<0> = [Boolean,34,52,59]; ]
+    function onKey(keyEvent as WatchUi.KeyEvent) as Boolean {
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_34_60_41_4_start:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" 35 8 ]
+        [ "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_34_60_41_4_start" "_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_34_60_41_4_stop" ]
+        %key.1 = local;
+        symbol [ key %key.1 35 12 15 ];
+        %tmp.1 = lgetv %keyEvent;
+        symbol [ keyEvent %tmp.1 35 18 26 ];
+        symbol [ getKey %tmp.2 35 27 33 ];
+        %tmp.2 = getv function %tmp.1 :getKey;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %key.1 %tmp.3;
+        symbol [ key %key.1 35 12 15 ];
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" 36 8 ]
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_36_8_39_8_if_stmt:
+        %tmp.4 = lgetv %key.1;
+        symbol [ key %tmp.4 36 12 15 ];
+        symbol [ WatchUi %tmp.5 36 19 26 ];
+        %tmp.5 = getm $.Toybox.WatchUi;
+        symbol [ KEY_ESC %tmp.6 36 27 34 ];
+        %tmp.6 = getv %tmp.5 :KEY_ESC;
+        %tmp.7 = eq %tmp.4 %tmp.6;
+        bf %tmp.7 @_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_36_8_39_8_if_end;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_36_8_39_8_if_true:
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_36_36_39_8_start:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" 37 12 ]
+        symbol [ WatchUi %tmp.8 37 12 19 ];
+        %tmp.8 = getm $.Toybox.WatchUi;
+        symbol [ popView %tmp.9 37 20 27 ];
+        %tmp.9 = getv function %tmp.8 :popView;
+        symbol [ WatchUi %tmp.10 37 28 35 ];
+        %tmp.10 = getm $.Toybox.WatchUi;
+        symbol [ SLIDE_RIGHT %tmp.11 37 36 47 ];
+        %tmp.11 = getv %tmp.10 :SLIDE_RIGHT;
+        invoke %tmp.8 %tmp.9(%tmp.11);
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" 38 12 ]
+        %tmp.12 = true;
+        ret %tmp.12;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_36_36_39_8_stop:
+        goto @_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_36_8_39_8_if_end;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_36_8_39_8_if_end:
+[ "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc" 40 8 ]
+        %tmp.13 = false;
+        ret %tmp.13;
+_Users_nirbejerano_development_scoring_garmin_scoring_source_SummaryDelegate_mc_34_60_41_4_stop:
+    }
+}
+[ @file = "/Users/nirbejerano/development/scoring-garmin/scoring/source/SummaryDelegate.mc"; @line = 1; ]
+<init> {
+}
